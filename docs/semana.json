@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:55:44Z",
+  "actualizado": "2026-11-28T22:32:22Z",
   "desde": "2026-11-21",
   "hasta": "2026-11-28",
   "destacadas": [
@@ -151,6 +151,18 @@
       ]
     },
     {
+      "titulo": "Triumph rompe las reglas: probamos su moto de alta gama más barata",
+      "link": "https://www.iprofesional.com/autos/468305-triumph-rompe-las-reglas-con-una-moto-de-alta-gama-accesible",
+      "fuente": "iProfesional",
+      "fecha": "2026-11-28T21:10:00Z",
+      "resumen": "Con ventas que crecen, las marcas apuntan a todos los segmentos, y la premium también pensó en usuarios que buscan lo clásico y piensan en el bolsillo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/629085.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
       "titulo": "Un taller de Brooklyn usaba los coches de sus clientes como rehenes: los retenían y luego intentaban extorsionarles",
       "link": "https://www.motorpasion.com/otros/taller-brooklyn-usaba-coches-sus-clientes-como-rehenes-retenian-luego-intentaban-extorsionarles",
       "fuente": "Motorpasión (ES)",
@@ -293,18 +305,6 @@
       "fuentes": [
         "Diariomotor (ES)",
         "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Europa se carga el diésel y llega General Motors para montar un diésel V8 de 8.3 litros, propio de un tractor, que alcanza 1.668 Nm a solo 1.400 rpm y 563 CV",
-      "link": "https://www.diariomotor.com/noticia/general-motors-diesel-v8-bajo-regimen/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-11-28T14:00:10Z",
-      "resumen": "Downsizing, ¿quién dijo downsizing? General Motors renueva sus motores de ocho cilindros, con un nuevo diésel de 8,3 litros y un gasolina de 6,6 litros mejorado. El nuevo diésel permitirá remolcar más de 17 toneladas. Aumentando la cilindrada, General Motors ha conseguido más potencia y par motor a un régimen de revoluciones aún más bajo. En Europa nos conminaron a comprar coches con motores cada…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/11/motor-v8-general-motors-1-6aacf321cae7e-6b07e4b1de249.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
       ]
     }
   ]
