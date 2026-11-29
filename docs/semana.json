@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T00:50:49Z",
+  "actualizado": "2026-11-29T21:17:47Z",
   "desde": "2026-11-22",
   "hasta": "2026-11-29",
   "destacadas": [
@@ -19,12 +19,12 @@
       ]
     },
     {
-      "titulo": "La industria empeñada en vendernos más coches chinos y SUV híbridos de 2.500 kg cuando lo que España necesita es el Skoda Octavia de Dacia, un familiar de 26.000 € con 155 CV, etiqueta ECO y 4,2 l/100 km",
-      "link": "https://www.diariomotor.com/noticia/oferta-dacia-striker-noviembre-2026/",
+      "titulo": "Todos en España comprando SUV como locos y llegan los italianos y ofrecen, por 21.000 €, 5,3 l/100 km, 1.000 km de autonomía y 775 l de maletero en esta perfecta alternativa Made in Spain",
+      "link": "https://www.diariomotor.com/noticia/oferta-fiat-qubo-noviembre-2026/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-11-28T20:53:24Z",
-      "resumen": "Seamos francos: no necesitamos ni más coches chinos -ya hay suficiente oferta- ni SUV PHEV enormes y pesados. Lo que España necesita ya existe, está a la venta y es el Skoda Octavia de Dacia, un coche lógico que nos ofrece, por 26.820 euros , 155 CV, etiqueta ECO y un consumo de 4,2 l/100 km. Dacia ofrece todo lo que España necesita Es uno de los coches más sensatos a la venta . Tiene 155 CV…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/03/Dacia-Striker-23-69afe6ad9cddd.jpg?class=OG",
+      "fecha": "2026-11-29T19:20:44Z",
+      "resumen": "Los SUV se han convertido en la elección de muchos a la hora de buscar un coche práctico, pero ello no quiere decir que no existan más alternativas. Y así lo demuestran los italianos con este coche que, por 21.542,50 euros , ofrece 5,3 l/100 km, 1.000 km de autonomía y 775 litros de maletero que además se fabrica en España. Fiat fabrica en España a la alternativa definitiva a los SUV El Fiat Qubo…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/03/fiat-qubo-l-2026-10-69ba6a3a2d41a.jpg?class=OG",
       "menciones": 12,
       "fuentes": [
         "Autotest",
@@ -47,13 +47,39 @@
       ]
     },
     {
-      "titulo": "Chasis de Hilux, siete airbags y tracción 4×4: así es el nuevo SUV de Toyota",
-      "link": "https://autotest.com.ar/noticias/chasis-de-hilux-siete-airbags-y-traccion-4x4-asi-es-el-nuevo-suv-de-toyota/",
+      "titulo": "La pick up japonesa que desafía a Toyota Hilux: motor turbodiésel, más de 200 CV y siete años de garantía",
+      "link": "https://autotest.com.ar/noticias/la-pick-up-japonesa-que-desafia-a-toyota-hilux-motor-turbodiesel-mas-de-200-cv-y-siete-anos-de-garantia/",
       "fuente": "Autotest",
-      "fecha": "2026-11-28T17:12:35Z",
-      "resumen": "Toyota ya vende en Venezuela el Land Cruiser FJ, un nuevo 4x4 que expande su línea todoterreno, con chasis de Hilux, siete airbags y tracción 4x4.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/toyota-land-cruiser-fj3.jpg",
+      "fecha": "2026-11-29T17:23:11Z",
+      "resumen": "La pickup japonesa llega importada de Tailandia con opciones gasolina y diésel, tracción 4x4 y garantía de siete años.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/mitsubishi-l200-pick-up2-1.jpg",
       "menciones": 31,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Michael Schumacher se saltó las normas de Ferrari para tener este Porsche Carrera GT: ahora alguien podrá conducirlo",
+      "link": "https://www.motorpasion.com/porsche/michael-schumacher-se-salto-normas-ferrari-para-tener-este-porsche-carrera-gt-ahora-alguien-podra-conducirlo",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-11-29T14:00:29Z",
+      "resumen": "Este Porsche Carrera GT de 2004 fue encargado para el siete veces campeón del mundo de Fórmula 1 , pero acabó registrado a nombre de Willi Weber: su fiel representante. Prácticamente nadie lo sabía, pero ahora sale a subasta con fotografías, documentos y detalles que acreditan su relación con Schumacher. Ferrari no debía enterarse de que conducía este Porsche, y nunca lo hizo Michael Schumacher…",
+      "imagen": "https://i.blogs.es/22437e/portada-mop-1795958162137/1024_2000.jpeg",
+      "menciones": 2,
+      "fuentes": [
+        "Diariomotor (ES)",
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Ford Nugget Hochdach: baño, cama y cocina fijas en 5,4 metros y más barata que la Mercedes Marco Polo",
+      "link": "https://autotest.com.ar/noticias/ford-nugget-hochdach-bano-cama-y-cocina-fijas-en-5-4-metros-y-mas-barata-que-la-mercedes-marco-polo/",
+      "fuente": "Autotest",
+      "fecha": "2026-11-29T11:10:16Z",
+      "resumen": "Una camper de estas características mantiene el peso máximo autorizado dentro de los 3.500 kilos en la mayoría de las configuraciones europeas.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/ford-nugget-hochdach-ba-o-cama-y-cocina-1200x740-1.jpg",
+      "menciones": 2,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -86,19 +112,6 @@
       ]
     },
     {
-      "titulo": "El SUV híbrido de 544 CV y 760 Nm que remolcó un Boeing 747 de 180 toneladas sobre dos ruedas",
-      "link": "https://autotest.com.ar/noticias/el-suv-hibrido-de-544-cv-y-760-nm-que-remolco-un-boeing-747-de-180-toneladas-sobre-dos-ruedas/",
-      "fuente": "Autotest",
-      "fecha": "2026-11-28T11:06:51Z",
-      "resumen": "También instalaron un enganche reforzado para conectar el SUV al tren de aterrizaje del avión y pequeños soportes estabilizadores en los ejes para compensar las ruedas que dejaban de tocar el suelo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/el-suv-h-brido-de-544-cv-y-760-nm-que-re-1200x740-1.jpg",
-      "menciones": 3,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
       "titulo": "El sedán que desafía a los SUV: Hyundai Elantra 2027 con 400 litros de baúl y la mira puesta en el Skoda Octavia",
       "link": "https://autotest.com.ar/noticias/el-sedan-que-desafia-a-los-suv-hyundai-elantra-2027-con-400-litros-de-baul-y-la-mira-puesta-en-el-skoda-octavia/",
       "fuente": "Autotest",
@@ -109,6 +122,66 @@
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Este SUV con casi 10 años a sus espaldas es una alternativa a los chinos, tiene 521 litros de maletero y, aunque también una pega, costando 150 € al mes probablemente te de igual",
+      "link": "https://www.diariomotor.com/noticia/oferta-skoda-karoq-noviembre-2026/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-11-29T18:20:47Z",
+      "resumen": "¿Sabéis eso de más vale bueno conocido que malo por conocer? Pues se podría aplicar sobre nuestro protagonista. Hablamos de un SUV que se puso a la venta en el año 2017, pero que sigue siendo una alternativa muy fuerte a los chinos costando 150 euros al mes , aunque también tiene una pega. Este veterano SUV de Skoda sigue siendo una alternativa a los coches chinos El Skoda Karoq sigue siendo un…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/11/oferta-skoda-karoq-noviembre-2026-6b0c6a6c42c0a.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "El nuevo Nissan Terrano recorrerá 100 km sin parar a repostar, pero seguirá confiando en el diésel y la gasolina, para recuperar su fórmula todoterreno original",
+      "link": "https://www.diariomotor.com/noticia/nissan-terrano-2027-motores/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-11-29T18:00:06Z",
+      "resumen": "Sin duda es uno de los regresos más esperados. Si lo veremos en Europa o no ya es otra cuestión bien diferente. El Nissan Terrano recuperará la arquitectura de los todoterreno de toda la vida, con chasis de largueros y más de cinco metros de longitud. Su versión híbrida enchufable aspira a superar los 400 CV de potencia y los 100 kilómetros de autonomía eléctrica. Nissan también ha registrado…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/07/Nissan-Terrano-PHEV-2027-concept_12-6a61edbc558b5.jpg?class=OG",
+      "menciones": 2,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Kimi Antonelli destroza a George Russell en Catar y Fernando Alonso vuelve a abandonar",
+      "link": "https://www.motorpasion.com/formula1/kimi-antonelli-destroza-a-george-russell-catar-fernando-alonso-vuelve-a-abandonar",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-11-29T17:40:47Z",
+      "resumen": "Kimi Antonelli no cede ni un milímetro . El ya campeón del mundo ha ganado también el Gran Premio de Catar, y además machacando a su compañero de equipo, un George Russell que lideró buena parte de la prueba y que finalmente ha terminado a 31 segundos por culpa de que un trozo de corchopán bloqueó su aerodinámica. Fernando Alonso ha tenido otra carrera para olvidar . No solo ha tenido que rodar en…",
+      "imagen": "https://i.blogs.es/f1c317/antonelli-catar-f1-2026/1024_2000.jpeg",
+      "menciones": 2,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Solo 16 cm más largo que un RAV4, con hasta 8 plazas y 200 CV híbridos que gastan 4,4 l/100 km, así es el Toyota que tendría todo el sentido en España",
+      "link": "https://www.diariomotor.com/noticia/toyota-innova-hycross-monovolumen-ideal-espana/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-11-29T17:18:58Z",
+      "resumen": "Hay dos aspectos que son prácticamente fundamentales para casi todo español a la hora de comprar un coche nuevo: que sea práctico y que consuma poco. Muchas veces esto se puede conseguir por medio de los SUV, aunque no siempre son suficientes. Y es por eso que este monovolumen de Toyota con hasta 8 plazas, 200 CV, 4,4 l/100 km y 16 cm más largo que un RAV4 podría ser un coche ideal para España.…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/11/toyota-innova-hycross-monovolumen-ideal-espana-7-6b0c5e41192e9.png?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Despidieron a 1.800 trabajadores y estos descubrieron 122 Bugatti escondidos en la fábrica: la increíble historia de los Schlumpf",
+      "link": "https://www.motorpasion.com/clasicos/despidieron-a-1-800-trabajadores-estos-descubrieron-122-bugatti-escondidos-fabrica-increible-historia-schlumpf",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-11-29T17:00:26Z",
+      "resumen": "En 1977, los trabajadores de una fábrica textil de Mulhouse, en Francia, decidieron entrar en unas instalaciones que sus propietarios habían abandonado tras el cierre del negocio. Buscaban bienes con los que defender sus indemnizaciones y sus puestos de trabajo, pero se encontraron con cientos de coches clásicos de lujo, muchos de ellos Bugatti , cuidadosamente restaurados y dispuestos en una nave…",
+      "imagen": "https://i.blogs.es/76ade4/the-schlumpf-collection-bugatti/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
       ]
     },
     {
@@ -125,186 +198,111 @@
       ]
     },
     {
-      "titulo": "Descubrieron el interior de la nueva Volkswagen Amarok",
-      "link": "https://www.megautos.com/volkswagen-amarok-2027-interior/",
-      "fuente": "Megautos",
-      "fecha": "2026-11-24T23:19:56Z",
-      "resumen": "Fotografiaron el habitáculo de la pick up que será producida en Argentina. Las imágenes permiten confirmar que tendrá tres pantallas, incluyendo una para el acompañante. La entrada Descubrieron el interior de la nueva Volkswagen Amarok aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/11/Volkswagen-Amarok-2027-foto-interior.jpg",
-      "menciones": 2,
+      "titulo": "Mientras Europa sigue sin ponerse de acuerdo con el caza del futuro, España tiene un plan de 10.000 millones para sus Eurofighter",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/europa-sigue-ponerse-acuerdo-caza-futuro-espana-tiene-plan-10-000-millones-para-sus-eurofighter",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-11-29T16:00:24Z",
+      "resumen": "El futuro caza europeo de sexta generación se ha quedado en el limbo tras el divorcio entre Francia y Alemania, así que la piedra angular de nuestra defensa aérea siguen siendo los cazas Eurofighter Typhoon . También es uno de nuestros programas militares que más financiación ha recibido. Y su lluvia de millones continúa. Defensa prepara un ambicioso programa de modernización , siendo el de mayor…",
+      "imagen": "https://i.blogs.es/5e79f9/eurofighter-espana-03/1024_2000.jpeg",
+      "menciones": 1,
       "fuentes": [
-        "Autotest",
-        "Megautos"
+        "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Mercedes rechazó cheques en blanco por este prototipo de 350 CV: ahora sale a subasta por 25 millones de euros",
-      "link": "https://autotest.com.ar/noticias/mercedes-rechazo-cheques-en-blanco-por-este-prototipo-de-350-cv-ahora-sale-a-subasta-por-25-millones-de-euros/",
+      "titulo": "Con 810 km de autonomía y más tecnología que una nave espacial, ya hemos probado la peor pesadilla de Tesla… y también de Alemania",
+      "link": "https://www.diariomotor.com/noticia/prueba-volvo-ex60-2026/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-11-29T15:00:52Z",
+      "resumen": "Hace unas semanas, Volvo nos invitó a probar el nuevo EX60 de una forma un tanto especial. El EX60 es su apuesta de futuro más avanzada , un eléctrico puro de 4,80 metros que complementa al Volvo XC60 - que mantiene versiones térmicas e híbridas enchufables, esta última con hasta 200 km de autonomía eléctrica. Para comprobar la autonomía de récord del Volvo EX60 y sus cualidades como coche viajero…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/11/volvo-ex60-2027-prueba-7-6b0993a180bb9.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Marc Márquez se despide de MotoGP y Fonsi Nieto sueña con su reconciliación con Rossi: “Están condenados a entenderse”",
+      "link": "https://www.motorpasion.com/otras-competiciones/marc-marquez-se-despide-motogp-fonsi-nieto-suena-su-reconciliacion-rossi-estan-condenados-a-entenderse",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-11-29T14:25:41Z",
+      "resumen": "Marc Márquez ha disputado hoy, 29 de noviembre, su última carrera en MotoGP y lo ha hecho como mejor sabe: peleando por la victoria hasta el final, paseo lo que pase. El piloto español se ha despedido en el Circuit Ricardo Tormo de Cheste con una segunda posición, en una carrera ganada por Raúl Fernández y en la que Pedro Acosta ha completado el podio . Su retirada ha provocado estos días una…",
+      "imagen": "https://i.blogs.es/b64177/marc-rossi-ok/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Motor turbo y 120 CV: se lanzará una nueva versión del SUV que enfrenta a Toyota Yaris Cross",
+      "link": "https://autotest.com.ar/noticias/motor-turbo-y-120-cv-se-lanzara-una-nueva-version-del-suv-que-enfrenta-a-toyota-yaris-cross/",
       "fuente": "Autotest",
-      "fecha": "2026-11-24T20:18:34Z",
-      "resumen": "La saga C111 tuvo otras evoluciones: primero los Wankel, después el diésel de récord y más tarde el V8 de velocidad punta.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/mercedes-rechaz-cheques-en-blanco-por-es-1200x740-1.jpg",
-      "menciones": 2,
+      "fecha": "2026-11-29T14:01:29Z",
+      "resumen": "El Avenger, el SUV más compacto de Jeep y rival de Toyota Yaris Cross tendrá en Brasil una Serie Especial Marvel limitada a 400 unidades, con carrocería roja, detalles exclusivos y precio de 157.990 reales, equivalentes a 27768 dólares. La compañía estadounidense abrirá los pedidos el 1 de diciembre en su red de concesionarios del […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Jeep-Avenger-Serie-Especial-Marvel.jpg",
+      "menciones": 3,
       "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
+        "Autotest"
       ]
     },
     {
-      "titulo": "Triumph rompe las reglas: probamos su moto de alta gama más barata",
-      "link": "https://www.iprofesional.com/autos/468305-triumph-rompe-las-reglas-con-una-moto-de-alta-gama-accesible",
-      "fuente": "iProfesional",
-      "fecha": "2026-11-28T21:10:00Z",
-      "resumen": "Con ventas que crecen, las marcas apuntan a todos los segmentos, y la premium también pensó en usuarios que buscan lo clásico y piensan en el bolsillo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/629085.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Un taller de Brooklyn usaba los coches de sus clientes como rehenes: los retenían y luego intentaban extorsionarles",
-      "link": "https://www.motorpasion.com/otros/taller-brooklyn-usaba-coches-sus-clientes-como-rehenes-retenian-luego-intentaban-extorsionarles",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-11-28T20:00:24Z",
-      "resumen": "Cuando el periodismo de investigación es de calidad, pasan cosas como esta: una investigación de CBS News New York y que ha durado dos años ha culminado con un arresto y cargos penales. Se trata de un taller de reparación de coches en Brooklyn, Nueva York , que se ofrecía amablemente a remolcar vehículos que habían sufrido un accidente hasta el lugar, para luego retener los coches o aparcarlos de…",
-      "imagen": "https://i.blogs.es/61fce0/portada-mop-1795789739478/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Todos empeñados en buscar un Golf GTI de segunda mano cuando tenéis delante de vuestras narices un Brabus de 7.000 € con ADN japonés, 177 CV, cambio manual y un chasis delicioso",
-      "link": "https://www.diariomotor.com/noticia/segunda-mano-smart-forfour-brabus/",
+      "titulo": "Parece de juguete, pero es el primer eléctrico de Volvo, un coche adelantado a su tiempo que hoy celebra un aniversario difícil de creer",
+      "link": "https://www.diariomotor.com/noticia/volvo-elbil-1976/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-11-28T19:40:54Z",
-      "resumen": "Los compactos deportivos se han convertido en la solución para muchos, especialmente porque ofrecen diversión y versatilidad a partes iguales. Pero obsesionarnos con los modelos más míticos ha hecho no solo que se encarezcan, sino también que obviemos la posibilidad de tener un Brabus por 7.000 euros con 177 CV, cambio manual, un chasis delicioso y, además, ADN japonés. El GTI del que te habías…",
-      "imagen": "https://www.diariomotor.com/imagenes/2011/05/smart-forfour-brabus-11-dm.jpg?class=OG",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "George Russell enfada a Kimi Antonelli en Catar y el Aston Martin de Fernando Alonso da otro paso atrás",
-      "link": "https://www.motorpasion.com/formula1/george-russell-enfada-a-kimi-antonelli-catar-aston-martin-fernando-alonso-da-otro-paso-atras",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-11-28T19:17:15Z",
-      "resumen": "George Russell saldrá desde la pole position en el Gran Premio de Catar de Fórmula 1. El piloto británico buscará redimirse desde la primera posición después de haber parado el crono en 1:21.695, lo que ha supuesto un cabreo curioso de su compañero, el campeón Kimi Antonelli, enfadado por radio con su equipo. Lo de Aston Martin cada día es más difícil de entender . El coche de Fernando Alonso…",
-      "imagen": "https://i.blogs.es/1afad0/russell-catar-f1-2026/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Javier Sendín, mejor mecánico de España, sobre los recambios chinos: \"No podemos dejarle esta al cliente porque esto es chinorro y va a durar dos meses\"",
-      "link": "https://www.motorpasion.com/revision/javier-sendin-mejor-mecanico-espana-recambios-chinos-no-podemos-dejarle-esta-al-cliente-porque-esto-chinorro-va-a-durar-dos-meses",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-11-28T19:00:23Z",
-      "resumen": "La mala fama de los recambios chinos sigue muy presente en los talleres europeos, aunque su calidad ha mejorado en los últimos años (y muchos coches occidentales tengan componentes fabricados en China como primer equipamiento). Un caso reciente demuestra que las marcas tradicionales de recambio tampoco se libran de los fallos. Lo ha contado Javier Sendín , galardonado como 'mejor mecánico en 2023'…",
-      "imagen": "https://i.blogs.es/346667/javier-sendin-tdi/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Toyota Highlander 9X: el primer eléctrico de autonomía extendida de la marca",
-      "link": "https://www.megautos.com/toyota-highlander-9x-suv-electrico-autonomia-extendida/",
-      "fuente": "Megautos",
-      "fecha": "2026-11-28T18:16:21Z",
-      "resumen": "La automotriz japonesa anticipó una nueva generación del SUV, que combinará un sistema de propulsión eléctrico con un generador naftero, baterías de CATL y tecnología de Huawei. Tendría una autonomía total de 1.000 kilómetros. La entrada Toyota Highlander 9X: el primer eléctrico de autonomía extendida de la marca aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/11/toyota-highlander-9x-teaser.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Nissan NX7: un SUV híbrido enchufable con 1.666 kilómetros de autonomía",
-      "link": "https://www.megautos.com/nissan-nx7/",
-      "fuente": "Megautos",
-      "fecha": "2026-11-28T17:18:54Z",
-      "resumen": "La marca japonesa lanzó en China un nuevo SUV mediano con 231 CV, una batería de 40,95 kWh y hasta 320 kilómetros de autonomía eléctrica. La automotriz evalúa su comercialización en otros mercados. La entrada Nissan NX7: un SUV híbrido enchufable con 1.666 kilómetros de autonomía aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/11/261127-00_Nissan-NX7_04.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "El Vespino de 2027, según Toyota, podría ser su nueva moto, se pliega en 30 segundos y cabe en el maletero de un GR86",
-      "link": "https://www.diariomotor.com/noticia/toyota-bke-concept/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-11-28T17:00:52Z",
-      "resumen": "El mundo necesita soluciones de movilidad inteligentes, económicas, prácticas y, ante todo, eficientes. A lo largo de la historia ha habido vehículos que han revolucionado la movilidad, y han motorizado a varias generaciones. El 2CV, el Beetle, con cuatro ruedas. El Vespino con dos ruedas. Ahora es Toyota la que está preparando un arsenal de vehículos con el que dar rienda suelta a sus nuevas…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/11/scion-by-toyota-bke-2027-exterior-18-6b0546ef2b9f1.jpg?class=OG",
+      "fecha": "2026-11-29T14:00:57Z",
+      "resumen": "En España, y según datos del mes pasado, prácticamente 2 de cada 10 coches ya pueden conectarse a un enchufe. El coche eléctrico está plenamente normalizado, incluso en un país, como el nuestro, en el que la transición va mucho más lenta que en el resto de Europa. Volvo presentó su primer coche eléctrico hace exactamente medio siglo. Disponía de 13 CV de potencia, tracción trasera, cuatro plazas y…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/11/volvo-elbil-1976-exterior-08-6b07fafc73c39.jpg?class=OG",
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "La camper con alma de Toyota Land Cruiser: un overlander capaz de cruzar ríos y trepar por terrenos imposibles",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/camper-alma-toyota-land-cruiser-overlander-capaz-cruzar-rios-trepar-terrenos-imposibles",
+      "titulo": "Karl Lagerfeld pidió a BMW en 1992 un telefax en su Serie 7. Hoy hacer coches a medida es una de sus divisiones más rentable",
+      "link": "https://www.motorpasion.com/tuning-preparaciones/karl-lagerfeld-pidio-a-bmw-1992-telefax-su-serie-7-hoy-hacer-coches-a-medida-sus-divisiones-rentable",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-11-28T17:00:26Z",
-      "resumen": "Furgonetas como la Toyota Proace pueden convertirse en camper , pero nuestra hoy protagonista juega en otra liga: es un auténtico o verlander todoterreno . Concebida sobre la prima hermana de esta furgo, tiene bondades propias de Toyota Land Cruiser : suspensión reforzada, tracción 4x4, transmisión con reductora, tres bloqueos de diferencial, neumáticos todo terreno... Y además es una casa sobre…",
-      "imagen": "https://i.blogs.es/4fdffc/furgoenta-overlander-4x4-04/1024_2000.jpeg",
+      "fecha": "2026-11-29T13:00:27Z",
+      "resumen": "Hace ya más de 30 años que nació BMW Individual en Garching (cerca de Múnich, Alemania) y lo hizo con una petición igual de extravagante como curiosa del emblemático diseñador Karl Lagerfeld: un telefax para su preciado BMW Serie 7 L7 diseñado a medida . Y este no fue su único encargo. Tras alumbrar cientos de creaciones inéditas (algunas únicas en el mundo) para dar forma a los sueños más…",
+      "imagen": "https://i.blogs.es/296eb9/portada-mop-1795703260520/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Stellantis comenzó a fabricar motores turbodiésel en Argentina",
-      "link": "https://www.megautos.com/stellantis-motor-multijet-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-11-28T16:47:02Z",
-      "resumen": "El grupo automotor inauguró una nueva planta en Córdoba, donde producirá el Multijet 2.2 que utilizan las pick ups Fiat Titano y Ram Dakota, entre otros modelos. Tendrá una capacidad de 100.000 motores anuales. La entrada Stellantis comenzó a fabricar motores turbodiésel en Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/11/UnidadMotores-06586.jpg",
+      "titulo": "Golf GTI Rabbit: 265 CV y más barato que el GTI al que reemplaza",
+      "link": "https://autotest.com.ar/noticias/golf-gti-rabbit-265-cv-y-mas-barato-que-el-gti-al-que-reemplaza/",
+      "fuente": "Autotest",
+      "fecha": "2026-11-29T11:41:33Z",
+      "resumen": "Las prestaciones oficiales son las mismas: acelera de 0 a 100 km/h en 5,9 segundos y alcanza una velocidad máxima limitada electrónicamente a 250 km/h.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/golf-gti-rabbit-265-cv-y-m-s-barato-que-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
-        "Megautos"
+        "Autotest"
       ]
     },
     {
-      "titulo": "El nuevo Audi RS 5 Sedán ya se vende en Argentina",
-      "link": "https://www.megautos.com/nuevo-audi-rs-5-2026-sedan-precio/",
-      "fuente": "Megautos",
-      "fecha": "2026-11-28T16:29:54Z",
-      "resumen": "Tras la preventa iniciada en junio, el deportivo de la marca alemana comenzó su comercialización local. Posee un sistema híbrido enchufable con 639 CV, tracción integral y una aceleración de 0 a 100 km/h en 3,6 segundos. La entrada El nuevo Audi RS 5 Sedán ya se vende en Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/02/A260298_large.jpg",
+      "titulo": "Ineos Grenadier se fabricará en EE.UU.: adiós al arancel del 15% y a la planta francesa",
+      "link": "https://autotest.com.ar/noticias/ineos-grenadier-se-fabricara-en-ee-uu-adios-al-arancel-del-15-y-a-la-planta-francesa/",
+      "fuente": "Autotest",
+      "fecha": "2026-11-29T11:31:42Z",
+      "resumen": "La CEO Lynn Calder confirmó el plan ante la prensa especializada y subrayó que la prioridad es defender la posición de la marca en su principal mercado.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/ineos-grenadier-se-fabricar-en-ee-uu-adi-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
-        "Megautos"
+        "Autotest"
       ]
     },
     {
-      "titulo": "Con casi 5,5 metros y un motor diésel de 190 CV, esta bestia todoterreno ya se puede comprar en España y a buen precio",
-      "link": "https://www.diariomotor.com/noticia/baw-212-p01-pick-up-precio/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-11-28T15:21:06Z",
-      "resumen": "Los todoterrenos están de moda en Europa y por suerte cada vez hay más fabricantes dispuestos a apostar por vehículos con los que poder hacer algo más que subir un bordillo. La última novedad en llegar a España tiene una estética de lo más peculiar, unas dimensiones considerables y un precio bastante sensato teniendo en cuenta todo lo que ofrece. Con reductora y mecánica diésel Interior bien…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/10/BAW-212-Pick-UP21-6acbead636b3e.jpg?class=OG",
+      "titulo": "BYD Atto 2 DM-i: 212 CV, 90 km sin nafta y 2.000 euros menos que el Toyota C-HR",
+      "link": "https://autotest.com.ar/noticias/byd-atto-2-dm-i-212-cv-90-km-sin-nafta-y-2-000-euros-menos-que-el-toyota-c-hr/",
+      "fuente": "Autotest",
+      "fecha": "2026-11-29T11:19:04Z",
+      "resumen": "En términos de dimensiones, el Atto 2 se ubica en el segmento B de SUV, entre 4,2 y 4,4 metros, un tamaño pensado para la ciudad pero con espacio suficiente para un uso familiar.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/byd-atto-2-dm-i-212-cv-90-km-sin-nafta-y-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Europa prohíbe vender el BYD Ti7. No es una cuestión de seguridad, es que es igual que el Defender",
-      "link": "https://www.motorpasion.com/industria/europa-prohibe-vender-byd-ti7-no-cuestion-seguridad-que-igual-que-defender",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-11-24T11:00:50Z",
-      "resumen": "Europa acaba de prohibir la venta en su territorio de un nuevo modelo del fabricante chino BYD . No es por una cuestión de seguridad, sino por una cuestión de propiedad intelectual. El coche, el Fangchengbao Ti7 -BYD Ti7, para Europa- es un todoterreno similar al actual Defender. El problema es que es demasiado similar, según los tribunales europeos. En un procedimiento sumario, los jueces del…",
-      "imagen": "https://i.blogs.es/de6d95/byd-ti7-vs-defender/1024_2000.jpeg",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)",
-        "Motorpasión (ES)"
+        "Autotest"
       ]
     }
   ]
