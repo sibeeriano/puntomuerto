@@ -1,5 +1,645 @@
 [
   {
+    "titulo": "911 GT1 de Le Mans: 510 CV y 9.000 rpm en una única unidad que no copia al original",
+    "link": "https://autotest.com.ar/noticias/911-gt1-de-le-mans-510-cv-y-9-000-rpm-en-una-unica-unidad-que-no-copia-al-original/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T21:23:28Z",
+    "resumen": "El alerón trasero de cuello de cisne, las ruedas center-lock y los detalles en fibra de carbono completan el conjunto.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/911-gt1-de-le-mans-510-cv-y-9-000-rpm-en-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Novitec no le toca ni un caballo al Ferrari 296 Speciale: 867 CV intactos y solo baja la suspensión",
+    "link": "https://autotest.com.ar/noticias/novitec-no-le-toca-ni-un-caballo-al-ferrari-296-speciale-867-cv-intactos-y-solo-baja-la-suspension/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T21:21:28Z",
+    "resumen": "Tocar una edición Speciale es más delicado que preparar un 296 GTB común: cualquier cambio puede afectar la puesta a punto original y el valor de reventa.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/novitec-no-le-toca-ni-un-caballo-al-ferr-1200x740-1.jpg"
+  },
+  {
+    "titulo": "De Tomaso P72: 700 CV, V8 supercargado y caja manual de 6 velocidades para solo 72 dueños",
+    "link": "https://autotest.com.ar/noticias/de-tomaso-p72-700-cv-v8-supercargado-y-caja-manual-de-6-velocidades-para-solo-72-duenos/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T21:19:28Z",
+    "resumen": "El precio estimado al momento del lanzamiento se ubicó en el rango de los 750.000 a 800.000 euros, sin confirmación oficial y aplicable al mercado de origen.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/de-tomaso-p72-700-cv-v8-supercargado-y-c-1200x740-1.jpg"
+  },
+  {
+    "titulo": "McLaren demanda a su ex jefe de diseño Gordon Murray. Le acusa de copiar el McLaren F1 que él mismo diseñó para ellos hace 35 años",
+    "link": "https://www.motorpasion.com/industria/mclaren-demanda-a-su-ex-jefe-diseno-gordon-murray-le-acusa-copiar-mclaren-f1-que-diseno-para-ellos-hace-35-anos",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T20:02:22Z",
+    "resumen": "En 1992, McLaren lanzó uno de los coches más legendarios de la historia: el McLaren F1 . Su creador fue Gordon Murray, un ingeniero y diseñador que en ese momento era el jefe de diseño de McLaren. Más de 30 años después, Gordon Murray tiene su propia marca de coches y ha lanzado un coche tremendamente parecido al McLaren F1, hasta el punto de que todos lo consideramos su resurrección. McLaren lo…",
+    "imagen": "https://i.blogs.es/6848a4/mclaren-f1-0/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Cuela como deportivo con 223 CV y tracción trasera, pero con etiqueta ECO, fiabilidad Toyota y 6,2 l/100 km por 20.000 € es el daily premium definitivo",
+    "link": "https://www.diariomotor.com/noticia/segunda-mano-lexus-rc-300h/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T20:50:28Z",
+    "resumen": "Pensar en un coche híbrido no suele implicar deportividad. Sin embargo, los japoneses no pensaban eso por allá en 2013, año en el que pusieron a la vente a este coupé de 223 CV, propulsión y etiqueta ECO que consume 6,2 l/100 km y que hoy puede ser nuestro por 20.000 euros . Lexus creó un coupé híbrido que cuela como deportivo, pero en realidad es un daily premium perfecto Es uno de los deportivos…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/09/lexus-rc-segunda-mano-oferta-portada-6aa6c991a9606.png?class=OG"
+  },
+  {
+    "titulo": "Los patentamientos crecieron casi 10% en noviembre: cuáles fueron los modelos más vendidos",
+    "link": "https://www.iprofesional.com/autos/470561-los-patentamientos-crecieron-casi-10-en-noviembre-cuales-fueron-los-modelos-mas-vendidos",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T23:44:00Z",
+    "resumen": "Aumentaron las operaciones en los últimos meses y mejoró la demanda, pero la preocupación persiste por los números acumulados del año (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/07/622663.jpg"
+  },
+  {
+    "titulo": "El SUV más barato de Mercedes ya tiene precio: el nuevo GLA híbrido llega con motor de gasolina nuevo, techo panorámico de serie y etiqueta ECO",
+    "link": "https://autotest.com.ar/noticias/el-suv-mas-barato-de-mercedes-ya-tiene-precio-el-nuevo-gla-hibrido-llega-con-motor-de-gasolina-nuevo-techo-panoramico-de-serie-y-etiqueta-eco/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:27:28Z",
+    "resumen": "La combinación permite arranques más suaves y una reducción del consumo en tránsito urbano, donde el motor de combustión puede apagarse con asistencia del sistema eléctrico.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/el-suv-m-s-barato-de-mercedes-ya-tiene-p-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Dually: 6 neumáticos y 18.000 kg de remolque, pero no entra al supermercado",
+    "link": "https://autotest.com.ar/noticias/dually-6-neumaticos-y-18-000-kg-de-remolque-pero-no-entra-al-supermercado/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:26:28Z",
+    "resumen": "En uso dual, el número que publica el fabricante es menor al de uso simple: la fricción y el calor entre cubiertas gemelas exigen un margen de seguridad para evitar fallas.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/dually-6-neum-ticos-y-18-000-kg-de-remol-1200x740-1.jpg"
+  },
+  {
+    "titulo": "KGM Korando: 1.200 km con GLP de fábrica y 23.000 €, menos que un MG HS",
+    "link": "https://autotest.com.ar/noticias/kgm-korando-1-200-km-con-glp-de-fabrica-y-23-000-menos-que-un-mg-hs/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:26:28Z",
+    "resumen": "Ese vacío no cambia lo que representa el Korando en su mercado de origen: un SUV compacto racional, con etiqueta ECO sin electrificación y una autonomía pensada para viajar sin enchufes.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/kgm-korando-1-200-km-con-glp-de-f-brica-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Ford GT41: V8 Coyote 5.4 aspirado e híbrido para destronar al Ferrari 499P en Le Mans",
+    "link": "https://autotest.com.ar/carreras/ford-gt41-v8-coyote-5-4-aspirado-e-hibrido-para-destronar-al-ferrari-499p-en-le-mans/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:24:09Z",
+    "resumen": "En competición, un aspirado ofrece respuesta inmediata y una curva de potencia más lineal, aunque exige un trabajo fino de refrigeración y consumo para sobrevivir 24 horas.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/ford-gt41-v8-coyote-5-4-aspirado-e-h-bri-1200x740-1.jpg"
+  },
+  {
+    "titulo": "El Porsche Carrera GT de Michael Schumacher: 612 CV, V10 y caja manual que el alemán nunca manejó",
+    "link": "https://autotest.com.ar/noticias/el-porsche-carrera-gt-de-michael-schumacher-612-cv-v10-y-caja-manual-que-el-aleman-nunca-manejo/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:21:28Z",
+    "resumen": "El resultado fue un V10 5.7 litros aspirado de 612 caballos y 590 Nm de torque, acoplado a una caja manual de seis velocidades sin ningún tipo de filtro electrónico.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/el-porsche-carrera-gt-de-michael-schumac-1200x740-1.jpg"
+  },
+  {
+    "titulo": "525 CV y un solo ejemplar: el Porsche 911 GT3 RS que homenajea al GT1 de Le Mans y no se vende",
+    "link": "https://autotest.com.ar/noticias/525-cv-y-un-solo-ejemplar-el-porsche-911-gt3-rs-que-homenajea-al-gt1-de-le-mans-y-no-se-vende/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:20:28Z",
+    "resumen": "Puertas adentro aparecen los detalles Sonderwunsch: butacas bucket, fibra de carbono, costuras de contraste y bordados específicos en reposacabezas o umbrales.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/525-cv-y-un-solo-ejemplar-el-porsche-911-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Hyundai Ioniq V EREV: más de 1.000 km sin cargador y rival del Tesla Model 3",
+    "link": "https://autotest.com.ar/noticias/hyundai-ioniq-v-erev-mas-de-1-000-km-sin-cargador-y-rival-del-tesla-model-3/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:20:28Z",
+    "resumen": "Lo que sí está claro es el enfoque: una berlina que no obliga a elegir entre cable y nafta, y que apunta directo al corazón de la discusión sobre la movilidad eléctrica.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/hyundai-ioniq-v-erev-m-s-de-1-000-km-sin-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Nissan Terrano 2027: 5.098 mm, 303 mm más largo que la SW4 y hasta 272 CV híbrido enchufable",
+    "link": "https://autotest.com.ar/offroad/nissan-terrano-2027-5-098-mm-303-mm-mas-largo-que-la-sw4-y-hasta-272-cv-hibrido-enchufable/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:20:28Z",
+    "resumen": "Ese tamaño influye en el espacio interior y en la estabilidad en ruta, pero también plantea un desafío de maniobrabilidad urbana.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/nissan-terrano-2027-5-098-mm-303-mm-m-s-1200x740-1.jpg"
+  },
+  {
+    "titulo": "El «Defender de Temu» con bloqueo trasero y 247 CV que cuesta un tercio que un Defender",
+    "link": "https://autotest.com.ar/offroad/el-defender-de-temu-con-bloqueo-trasero-y-247-cv-que-cuesta-un-tercio-que-un-defender/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T20:17:28Z",
+    "resumen": "La motorización es híbrida, lo que le da derecho a la etiqueta ECO de la Dirección General de Tráfico.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/el-defender-de-temu-con-bloqueo-trasero-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Con piezas de un Fiat 600 y un motor de triciclo, fabricó un mini autobús para su nieta: tiene ocho asientos y recorre 600 metros a diario en Buenos Aires",
+    "link": "https://www.motorpasion.com/videos-de-coches/piezas-fiat-600-motor-triciclo-fabrico-mini-autobus-para-su-nieta-tiene-ocho-asientos-recorre-600-metros-a-diario-buenos-aires",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T19:00:27Z",
+    "resumen": "Jorge Oscar Ignacio, conocido en el barrio de Villa Real (Buenos Aires) como 'El Bocha', dedicó buena parte de su vida a reparar vehículos de transporte público, un oficio que siempre le apasionó. Tras jubilarse, fue su nieta Candela quien le dio una nueva oportunidad de volver a dedicarle tiempo a esa pasión. Ella, que había recibido un pequeño coche de Barbie como regalo, le propuso una idea: “…",
+    "imagen": "https://i.blogs.es/9b4307/mini-iveco-bus-2/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Los españoles locos con los chinos y con Toyota cuando por 26.611 € tienes un SUV fabricado en España que va muy bien, con un motor híbrido que solo gasta 4,6 l/100 km",
+    "link": "https://www.diariomotor.com/noticia/oferta-renault-symbioz-noviembre-2026/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T19:50:59Z",
+    "resumen": "Que España piense en Toyota o en las marcas chinas no es nada malo, especialmente cuando una da eficiencia y confianza y las otras una relación calidad-precio difícil de superar. Lo que ya me chirría un poco es que esto provoque que nos olvidemos de coches como este SUV de 26.611 euros que se fabrica en España , va muy bien y cuenta con un motor HEV que solo gasta 4,6 l/100 km. Renault tiene una…",
+    "imagen": "https://www.diariomotor.com/imagenes/2025/05/Renault_Symbioz_E-Tech_full_hybrid-19-6819c2d08d994.jpg?class=OG"
+  },
+  {
+    "titulo": "Marbella, la ciudad sumida en una crisis de infraestructuras y condenada a la A-7: lleva décadas esperando el tren",
+    "link": "https://www.motorpasion.com/industria/marbella-ciudad-sumida-crisis-infraestructuras-condenada-a-a-7-lleva-decadas-esperando-tren",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T18:30:27Z",
+    "resumen": "Una de las costas más pobladas de España depende de una autovía saturada mientras el tren lleva décadas en fase de estudio. Hablamos de la Costa del Sol, cuyo tren litoral figura en los Presupuestos Generales del Estado desde 2005, sin que se haya empezado a construir. Mientras tanto, cualquiera que haya pasado alguna vez por su arteria principal, la A-7 o la AP-7, sabrá que los atascos son el pan…",
+    "imagen": "https://i.blogs.es/6719ac/portada-mop-1796051678740/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Toyota convirtió la Hilux en un prototipo sin caja de carga: neumáticos 325/35, llantas de 22″ y downforce para volar en pista",
+    "link": "https://autotest.com.ar/offroad/toyota-convirtio-la-hilux-en-un-prototipo-sin-caja-de-carga-neumaticos-325-35-llantas-de-22-y-downforce-para-volar-en-pista/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T19:29:23Z",
+    "resumen": "En una pick-up pensada para el barro, un perfil 35 es casi una contradicción: deja poca goma para absorber impactos y reduce la capacidad de desinflar para ganar tracción en arena o ripio.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/toyota-convirti-la-hilux-en-un-prototipo-1200x740-1.jpg"
+  },
+  {
+    "titulo": "La verdadera amenaza china no son los coches: el gigante asiático ya fabrica 600.000 camiones más que Europa y EEUU juntos",
+    "link": "https://www.motorpasion.com/observatorio-motorpasion/verdadera-amenaza-china-no-coches-gigante-asiatico-fabrica-600-000-camiones-que-europa-eeuu-juntos",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T18:00:23Z",
+    "resumen": "A lo largo de los últimos años, especialmente a lo largo de los últimos meses, no paramos de hablar de los fabricantes de automóviles chinos . Es normal: en tiempo récord, han logrado un tremendo protagonismo en Europa (España incluida). Solo hay ver la cantidad de coches chinos que se ven en nuestras carreteras y ciudades, y se supone que esto solo acaba de empezar y que China nos invadirá mucho…",
+    "imagen": "https://i.blogs.es/15b93d/camiones-china-3/1024_2000.jpeg"
+  },
+  {
+    "titulo": "La pick up rival de Toyota Hilux con motor turbodiésel, 188 HP y casi una tonelada de carga",
+    "link": "https://autotest.com.ar/noticias/la-pick-up-rival-de-toyota-hilux-con-motor-turbodiesel-188-hp-y-casi-una-tonelada-de-carga/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T19:00:05Z",
+    "resumen": "La Mazda BT-50 2025 es una pick-up mediana para trabajo y uso personal, con motor turbodiésel y tracción 4x4.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2024/10/Pick-up-Mazda-BT-50-trasera-1.jpg"
+  },
+  {
+    "titulo": "Todos comprando SUV cuando el Mercedes Clase C de Volvo lleva 8 años demostrando que, con etiqueta ECO, 519 l de maletero y costando 6.000 € menos, no hacen ninguna falta",
+    "link": "https://www.diariomotor.com/noticia/oferta-volvo-v60-noviembre-2026/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T18:48:58Z",
+    "resumen": "No seré yo quien lo niegue, puesto que los SUV tienen muchas ventajas. Pero ello no desmerece a los familiares, y menos cuando llevan el apellido Volvo. Y es que hablamos de un coche que lleva 8 años demostrando que no hacen falta SUV cuando nos ofrece etiqueta ECO y 519 litros de maletero por 6.000 euros menos que un Mercedes-Benz Clase Estate . Volvo lleva 8 años demostrando que los anti-SUV…",
+    "imagen": "https://www.diariomotor.com/imagenes/2018/02/volvo_v60_2018_58.jpg?class=OG"
+  },
+  {
+    "titulo": "Hyundai IONIQ 3",
+    "link": "https://www.diariomotor.com/coche/hyundai-ioniq-3/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T18:32:21Z",
+    "resumen": "El Hyundai IONIQ 3 es un SUV 100% eléctrico , del segmento EB, fabricado por el gigante coreano Hyundai . Actualmente se comercializa la primera generación del Hyundai IONIQ 6, presentada en 2026. El Hyundai IONIQ 3 se caracteriza por contar con un diseño muy personal y futurista en el que prima la eficiencia aerodinámica, inspirándose en este caso en las formas mostradas por el Hyundai Concept…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/07/Hyundai-Ioniq-3-EV4-6a455d98a2637.jpg?class=OG"
+  },
+  {
+    "titulo": "Cuánto cuesta la multa por mal estacionamiento en CABA y cómo pagarla con descuento",
+    "link": "https://www.iprofesional.com/autos/470531-cuanto-cuesta-multa-por-mal-estacionamiento-en-caba-y-como-pagarla-con-descuento",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T21:10:00Z",
+    "resumen": "Estacionar en una ochava, ocupar una senda peatonal o tapar una rampa genera sanciones y si interviene la grúa, se suman el acarreo. Valores vigentes (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/png/2024/05/574523.png"
+  },
+  {
+    "titulo": "“Es una máquina para la carretera”: Rubén fusionó un Volkswagen destrozado y una mítica Airstream de los 60 para viajar por América",
+    "link": "https://www.motorpasion.com/furgonetas-y-caravanas/maquina-para-carretera-ruben-fusiono-volkswagen-destrozado-mitica-airstream-60-para-viajar-america",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T17:00:23Z",
+    "resumen": "Rubén Martin, español afincado en EEUU, cortó en dos una Volkswagen Combi de 1956 y una caravana Airstream de 1960 para fusionarlos y convertirlos en una peculiar camper con la que está recorriendo América. La bautizó como ‘Nomad Armadillo’ y tardó dos años en construirla, prácticamente sin dejar de trabajar en ella. “Desde que empecé este proyecto, no paré. Trabajaba todos los días, de domingo a…",
+    "imagen": "https://i.blogs.es/908fca/portada-mop-1796056633110/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Superior a Duster: el SUV híbrido de Renault con 160 CV y amplio equipamiento que compite contra Toyota",
+    "link": "https://autotest.com.ar/noticias/superior-a-duster-el-suv-hibrido-de-renault-con-160-cv-y-amplio-equipamiento-que-compite-contra-toyota/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T18:00:03Z",
+    "resumen": "El Renault Symbioz híbrido ofrece una alternativa más económica frente al Toyota C-HR, destacándose en precio, potencia y consumo.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2024/05/Renault-Symbioz-teaser.jpg"
+  },
+  {
+    "titulo": "Multados 22 conductores por exceso de velocidad en menos de una hora por el nuevo radar móvil de Bétera",
+    "link": "https://www.motorpasion.com/seguridad/multados-22-conductores-exceso-velocidad-hora-nuevo-radar-movil-betera",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T16:30:24Z",
+    "resumen": "Límite a 30 km/h . Es el que tienen fijado no pocas calles urbanas: desde 2021, lo exige la DGT en todas las vías de un único carril por sentido. Pero que hay que ir a esa velocidad no siempre lo tenemos asimilado. En este barrio residencial de Bétera , un municipio cerca de Valencia capital, un radar móvil se ha puesto las botas: más de 20 conductores multados en menos de una hora . El…",
+    "imagen": "https://i.blogs.es/dea022/radar-movil-betera-valencia-multas-01/1024_2000.jpeg"
+  },
+  {
+    "titulo": "El nuevo sedán de Nissan que llegará en 2027: hasta 268 CV, 635 km de autonomía y mucho equipamiento",
+    "link": "https://autotest.com.ar/noticias/el-nuevo-sedan-de-nissan-que-llegara-en-2027-hasta-268-cv-635-km-de-autonomia-y-mucho-equipamiento/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T17:00:52Z",
+    "resumen": "Nissan prepara dos lanzamientos electrificados para la región en 2027, el Primera y el Arizon, desarrollados junto a Dongfeng en China.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Nissan-Primera-perfil.jpg"
+  },
+  {
+    "titulo": "Dejó su coche eléctrico enchufado en un punto de carga público. Le costó seis multas y más de 300 euros",
+    "link": "https://www.motorpasion.com/coches-electricos/dejo-su-coche-electrico-enchufado-punto-carga-publico-le-costo-seis-multas-300-euros",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T16:00:00Z",
+    "resumen": "En Europa, es legal que los operadores de puntos de recarga públicos para vehículos eléctricos cobren en concepto de penalización por ocupación o penalización por inactividad . Un usuario lo descubrió cuando le llegaron seis penalizaciones de golpe por utilizar el mismo punto de recarga durante varios días. No estaba claro, pero eso no significa que la multa fera ilegal Como miles de personas cada…",
+    "imagen": "https://i.blogs.es/88e32e/punto-recarga-1/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Transit City y Tempest, las 2 propuestas de Ford y Volkswagen en vehículos utilitarios",
+    "link": "https://www.iprofesional.com/autos/469091-transit-city-y-tempest-las-propuestas-de-ford-y-volkswagen-en-utilitarios",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T19:50:00Z",
+    "resumen": "La exposición de Sao Paulo tuvo este año un especial apartado en vehículos livianos de transporte de cargas y pasajeros en segmento de furgones y van (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/629762.jpg"
+  },
+  {
+    "titulo": "En medio de boom de los eléctricos, Uruguay refuerza su infraestructura de carga",
+    "link": "https://eleconomista.com.ar/autos/en-medio-boom-electricos-uruguay-refuerza-su-infraestructura-carga-n100051",
+    "fuente": "El Economista",
+    "fecha": "2026-11-30T19:36:00Z",
+    "resumen": "De cara al verano, donde se espera un pico de afluencia de turistas, el alza en las ventas de autos enchufables en el país y la demanda adicional derivada de los extranjeros que llegan en sus propios vehículos tiene ocupados a los funcionarios.",
+    "imagen": "https://statics.eleconomista.com.ar/2026/11/crop/6b0dd2d40db71__950x512.webp"
+  },
+  {
+    "titulo": "El sueño mata casi tanto como el alcohol. La DGT recuerda que uno de cada cuatro accidentes mortales ocurre por culpa del cansancio",
+    "link": "https://www.motorpasion.com/seguridad/sueno-mata-casi-como-alcohol-dgt-recuerda-que-uno-cada-cuatro-accidentes-mortales-ocurre-culpa-cansancio",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T15:30:22Z",
+    "resumen": "Según la DGT, la somnolencia y la Apnea Obstructiva del Sueño (AOS) intervienen, directa o indirectamente, en entre el 15 % y el 30 % de los accidentes de tráfico en España (ambas se relacionan con gran cantidad de accidentes de tráfico en el sector profesional) como demuestran múltiples estudios hace años , aunque la cifra exacta es difícil de determinar. Pero además de los siniestros viales en…",
+    "imagen": "https://i.blogs.es/49b4b1/suenio/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Gordon Ramsay, el nuevo Jeremy Clarkson en 'Top Gear': \"Mi pasión por los coches comenzó cuando era niño\"",
+    "link": "https://www.motorpasion.com/cine-tv-juegos/gordon-ramsay-nuevo-clarkson-top-gear-mi-pasion-coches-comenzo-cuando-era-nino",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T15:00:27Z",
+    "resumen": "Ya sabíamos que 'Top Gear' vuelve cuatro años después y ahora la BBC confirma al que será su principal presentador. También ha anunciado la fecha de estreno y que en la ecuación estará uno de los personajes más icónicos del que es uno de los mejores programas de entretenimiento de todos los tiempos: The Stig . Gordon Ramsay , uno de los chefs más famosos del planeta, será el maestro de ceremonias…",
+    "imagen": "https://i.blogs.es/45b41b/portada-mop-1796045261577/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Si el Formula 2030 de Polestar te resulta familiar, quizá es por este prototipo olvidado de hace 25 años, creado por la difunta Saab",
+    "link": "https://www.diariomotor.com/noticia/saab-9x-concept-polestar-2030/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T16:00:03Z",
+    "resumen": "Tengo un Saab 900 Turbo, así que soy bastante fácil de sugestionar en estos asuntos. Vi el parabrisas del Polestar Formula 2030, tan curvado que parece continuar de una ventanilla a la otra, y enseguida me acordé de mi coche. Pero el Saab que más se le parece es otro. Se presentó en el Salón de Fráncfort en 2001, tenía un V6 turbo y, con un poco de paciencia, podías convertirlo en una pick-up . Se…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/saab-9-x-concept-2-6b0dc4bd6d936.jpg?class=OG"
+  },
+  {
+    "titulo": "BAW 212",
+    "link": "https://www.diariomotor.com/coche/baw-212/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T15:16:31Z",
+    "resumen": "El BAW 212 es un todoterreno disponible en carrocería de 3 y 5 puertas, además de en versión pick-up. Se trata de un vehículo 4x4 fabricado por la firma china Beijing Automobile Works (BAW), cuya primera versión fue lanzada en 1965 y que guarda un claro parecido, en diseño y concepción, con el Jeep Wrangler. En España se comercializa desde 2025, aunque inicialmente se vendió bajo el nombre de…",
+    "imagen": "https://www.diariomotor.com/imagenes/2025/01/baw-212-5-678a74b541f3e-1136580.jpg?class=OG"
+  },
+  {
+    "titulo": "Por qué el mercado automotor argentino no crece y hay que expandirse al exterior",
+    "link": "https://www.iprofesional.com/autos/470497-por-que-el-mercado-automotor-argentino-no-crece",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T18:15:00Z",
+    "resumen": "Al mirar la foto del año, el resultado no es bueno. Si se hace foco en una muestra mayor, las cifras sorprenden y muestran una tendencia inevitable (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/09/625690.jpg"
+  },
+  {
+    "titulo": "132 CV con dos motores y más: Chevrolet presentará las renovadas Tracker y Montana",
+    "link": "https://autotest.com.ar/noticias/132-cv-con-dos-motores-y-mas-chevrolet-presentara-las-renovadas-tracker-y-montana/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T15:03:08Z",
+    "resumen": "Chevrolet prepara las Tracker y Montana 2028 con sistema híbrido leve de 48 Volts para Brasil. La tecnología debutará en el próximo semestre y estará asociada al motor 1.2 Turbo Flex de 132 CV, siempre con caja automática. De esta manera, ambos darán un gran salto y se posicionarán en la cima de su segmento. […]",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/nuevas-chevrolet-tracker-y-montana1.jpg"
+  },
+  {
+    "titulo": "Hará cientos de kilómetros sin gastar gota de gasolina, así será el Highlander 9X, el nuevo híbrido con el que Toyota estrenará una tecnología completamente nueva para la marca",
+    "link": "https://www.diariomotor.com/noticia/adelanto-toyota-highlander-9x/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T15:00:47Z",
+    "resumen": "Os hablábamos de ello este verano. Durante años, Toyota ha desarrollado con empeño una tecnología híbrida que hoy puede entenderse como la clave de un éxito rotundo, especialmente por la percepción que ha generado de que estamos ante una tecnología fiable . Y eso es importante en un momento en el que muchas otras marcas han tenido que lidiar con no pocas problemáticas relacionadas con sus motores…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/10/toyota-grand-highlander-woodland-21-6ac3812b1025d.jpg?class=OG"
+  },
+  {
+    "titulo": "Ocho asientos y 200 CV: así es el nuevo Toyota híbrido que sorprende por su consumo",
+    "link": "https://autotest.com.ar/noticias/ocho-asientos-y-200-cv-asi-es-el-nuevo-toyota-hibrido-que-sorprende-por-su-consumo/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T15:00:07Z",
+    "resumen": "Toyota lanzó en India la Innova HyCross Flex Hybrid, una familiar electrificada con motor 2.0, 200 cv combinados, versiones de siete u ocho asientos y capacidad para usar nafta E20 o mezcla E85.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Toyota-Innova-HyCross-baul.jpg"
+  },
+  {
+    "titulo": "Tres años de la Alta Velocidad en Asturias: más viajeros en tren, pero sin hundir al avión, al autocar ni al peaje de la AP-66",
+    "link": "https://www.motorpasion.com/industria/tres-anos-alta-velocidad-asturias-viajeros-tren-hundir-al-avion-al-autocar-al-peaje-ap-66",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T14:00:00Z",
+    "resumen": "En 2023 el Gobierno inauguró la variante de Pajares, del tramo León-Asturias de la línea de Alta Velocidad Madrid-Castilla y León-Asturias. Se describió como una de las obras de ingeniería más complejas en Europa y el mundo , y comprende un tramo de 50 kilómetros que permite salvar en menos de 15 minutos la Cordillera Cantábrica. Supuso 20 años de obras y 4.000 millones de euros procedentes en su…",
+    "imagen": "https://i.blogs.es/5d3e2b/portada-mop-1796040234424/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Con piezas montadas a mano en España y hasta 390 CV con un motor cinco cilindros en peligro de extinción, ABT toca el CUPRA Formentor de fábrica incluso en su versión con etiqueta CERO",
+    "link": "https://www.diariomotor.com/noticia/con-piezas-montadas-a-mano-en-espana-y-hasta-390-cv-con-un-motor-cinco-cilindros-abt-toca-el-cupra-formentor-de-fabrica-incluso-en-su-version-con-etiqueta-cero/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T14:30:56Z",
+    "resumen": "Cuando uno piensa en ABT, probablemente lo primero que le viene a la cabeza es un Audi RS que el preparador alemán ha llevado hasta cifras de potencia disparatadas . Pero ABT también trabaja con Cupra y su última creación ya está disponible en España. Se trata del Cupra Formentor CUSTOM CUPRA by ABT , una preparación que toma como referencia el Formentor VZ5 de cinco cilindros y que permite…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/Cupra-Formentor-Custom-CUPRA-by-ABT_port-6b0d6d7dd8bc4.jpg?class=OG"
+  },
+  {
+    "titulo": "Porsche tiene una curiosa idea para hacer que sus coches pasen aún más rápido por curva",
+    "link": "https://www.motorpasion.com/porsche/volante-que-se-hincha-despliega-levas-ultima-idea-porsche-para-conducir-rapido",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T13:30:00Z",
+    "resumen": "Pulsar el preciado modo Sport en un Porsche puede cambiar la respuesta del acelerador, la transmisión o la dirección, dependiendo del modelo. Pero la marca alemana está explorando una modificación mucho más física: un volante que se hace más grueso y desplaza las levas de cambio para acercarlas a los dedos. Todo ello mediante un sistema hidráulico descrito en una patente . La propuesta busca…",
+    "imagen": "https://i.blogs.es/941bdb/porsche/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Un Harrier puede aterrizar en cualquier sitio, pero nadie esperaba que lo hiciera sobre una furgoneta Mercedes en medio del Atlántico",
+    "link": "https://www.motorpasion.com/seguridad/harrier-puede-aterrizar-cualquier-sitio-nadie-esperaba-que-hiciera-furgoneta-mercedes-medio-atlantico",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T13:00:29Z",
+    "resumen": "Son las nueve y media de la noche de una cálida noche de junio. La tripulación del Alraigo , un buque de carga que une Bilbao con Canarias, voga a 120 millas de las costas portuguesas rumbo a Santa Cruz de Tenerife. Buena mar, cielos despejados, el viaje es de lo más tranquilo. Hasta que se oye un enorme soplo seguido de un estruendo metálico. ¿Han chocado con otra embarcación? No, un Sea Harrier…",
+    "imagen": "https://i.blogs.es/ff4b46/harrier-encima-del-alraigo/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Lo último de Zontes para el A2 pesa menos de 110 kg y cuesta apenas 2.800 €, un chollazo súper equipado perfecto para iniciarse",
+    "link": "https://www.diariomotor.com/noticia/precio-zontes-175v/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T14:00:01Z",
+    "resumen": "Por menos de 2.800 € ya es posible estrenar en España una scooter que pesa incluso menos que muchas 125, tiene mejores prestaciones y cuenta con una dotación de serie que ya quisieran muchas alternativas bastante más caras. Esta popular firma sigue dando motivos para entender su éxito comercial en nuestro país y su última novedad tiene todos los ingredientes para convertirse en otro superventas .…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/Zontes-175v31-6af31b8a642f2.jpg?class=OG"
+  },
+  {
+    "titulo": "Mercedes-AMG GT SUV",
+    "link": "https://www.diariomotor.com/coche/mercedes-amg-gt-suv/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T13:45:43Z",
+    "resumen": "El Mercedes-AMG GT SUV es un SUV eléctrico de gran tamaño y altas prestaciones, fabricado por Mercedes-AMG desde 2026. Actualmente se comercializa la primera generación, presentada en 2026. Se caracteriza por su carrocería de silueta baja, una gama de hasta 1.169 CV y una arquitectura eléctrica de 800 voltios que permite cargas de hasta 710 kW. Es el primer SUV de este tipo, eléctrico y de altas…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/Mercedes-AMG-GT-SUV-6b0d7cfb8682e.jpg?class=OG"
+  },
+  {
+    "titulo": "Chery Tiggo 4 híbrido Test Drive",
+    "link": "https://autotest.com.ar/pruebas/chery-tiggo-4-hibrido-test-drive/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T13:41:51Z",
+    "resumen": "El Tiggo 4 CSH gastó 4,8 L/100 km en ciudad y aceleró fuerte, pero en ruta el naftero se hace sentir. Prueba de la versión Premium.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Chery-Tiggo-7-CSH-Consumo-7-150x150.jpg"
+  },
+  {
+    "titulo": "Scania alcanza un logro histórico con un nuevo centro industrial global en China",
+    "link": "https://autotest.com.ar/transportes/scania-alcanza-un-logro-historico-con-un-nuevo-centro-industrial-global-en-china/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T13:35:26Z",
+    "resumen": "El nuevo centro industrial de Scania en Rugao, provincia de Jiangsu, es una de las mayores inversiones globales de Scania hasta la fecha. El predio ocupa 800.000 metros cuadrados, cuenta con una capacidad de producción autorizada de 50.000 vehículos por año y abastecerá al mercado chino y a otros de exportación seleccionados en Asia y […]",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Scania-Super-Truck.jpg"
+  },
+  {
+    "titulo": "Por 25.000 € a estreno, estos 3 SUV tienen Etiqueta Eco, buen maletero y un motor híbrido de verdad que gasta poco",
+    "link": "https://www.diariomotor.com/noticia/suv-hibridos-25-000-e-400-litros-maletero/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T13:30:28Z",
+    "resumen": "Cuando se trata de comprar un coche nuevo, entre los requisitos que más se suelen repetir entre las condiciones de la búsqueda actualmente están los adjetivos de híbrido y SUV , así como también un precio contenido , y es precisamente esta última variable la que complica sobremanera el proceso de elección, más aún cuando lo normal es esperar un coche con ciertas aptitudes prácticas . No obstante,…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/05/Jaecoo-5-hibrido-llega-Espana-5-6a05d5d8d858f.jpg?class=OG"
+  },
+  {
+    "titulo": "Cuesta 18.400 dólares: se lanzó un nuevo hatchback con caja manual o automática y bajo consumo",
+    "link": "https://autotest.com.ar/noticias/cuesta-18-400-dolares-se-lanzo-un-nuevo-hatchback-rival-de-toyota-yaris-con-caja-manual-y-bajo-consumo/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T13:30:11Z",
+    "resumen": "El Suzuki Swift Hybrid GL 2026 ya está a la venta en Argentina como la versión de entrada del hatchback chico de la marca japonesa. Llega desde India, mantiene la mecánica mild hybrid del GLX y arranca en 18.400 dólares.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Hatchback-Suzuki-Swift-GL-teaser.jpg"
+  },
+  {
+    "titulo": "Planes de ahorro para comprar autos BAIC en 84 cuotas",
+    "link": "https://www.iprofesional.com/autos/470410-planes-de-ahorro-baic-en-84-cuotas-precios-y-modelos-en-argentina",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T16:20:00Z",
+    "resumen": "La automotriz china ofrece financiar el 100% del valor de sus vehículos en siete años, con cuotas en pesos y adjudicación por sorteo o licitación (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/628889.jpg"
+  },
+  {
+    "titulo": "Dongfeng Box Test Drive",
+    "link": "https://autotest.com.ar/pruebas/dongfeng-box-test-drive/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T13:15:00Z",
+    "resumen": "Probamos el eléctrico chico de Dongfeng: hizo 280 km por carga, pasó del 75 al 99% en media hora y cuesta US$ 24.990.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/BYD-Dolphin-mini-conector-carga-150x150.jpg"
+  },
+  {
+    "titulo": "He probado el BMW M5 Touring: no me lo compraría porque es excesivamente complejo, y eso que es uno de los coches más rápidos que he probado últimamente",
+    "link": "https://www.motorpasion.com/pruebas-de-coches/2026-bmw-m5-touring-prueba",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T12:00:24Z",
+    "resumen": "Hoy en día cada vez es más habitual bajarse de un coche de pruebas, pese a llevar más de 25 años probando unos cuantos cada semana, y tener la sensación de no haber experimentado todo lo que el coche puede ofrecer. Los coches son tecnológicamente tan avanzados que algunos exigen un periodo largo para cogerles el punto. El BMW M5 Touring pertenece, y de forma bastante clara, a este tipo de coches a…",
+    "imagen": "https://i.blogs.es/b07615/bmw_m5_touring_prueba_22/1024_2000.jpeg"
+  },
+  {
+    "titulo": "¿Y ahora qué? La victoria de Alberto Núñez Feijóo, la nueva mayoría conformada por PP y VOX en el Congreso, y cómo puede afectar al sector del automóvil",
+    "link": "https://www.diariomotor.com/noticia/victoria-feijoo-mayoria-pp-vox-automovil/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T13:00:13Z",
+    "resumen": "La foto que ilustra esta entrada, publicada por el departamento de prensa de Moncloa, muestra la última visita de Alberto Núñez Feijóo al Palacio de la Moncloa, como presidente del entonces principal partido de la oposición, el Partido Popular. La visita se producía el 13 de marzo de 2025, donde fue recibido por Pedro Sánchez, presidente del Gobierno, para abordar el incremento del gasto en…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/pedro-sanchez-alberto-nunez-feijoo-moncloa-6b0d50ca9351a.jpeg?class=OG"
+  },
+  {
+    "titulo": "¿Se despide la Kia Sportage diésel 4×4? Es la más vendida y podría salir de la gama en 2027",
+    "link": "https://autotest.com.ar/noticias/se-despide-la-kia-sportage-diesel-4x4-es-la-mas-vendida-y-podria-salir-de-la-gama-en-2027/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T12:56:32Z",
+    "resumen": "La versión diésel 4x4 de la Kia Sportage, la más vendida en Argentina, podría dejar de comercializarse en 2027 mientras la marca evalúa introducir una versión híbrida.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Kia-Tasman-3-150x150.jpg"
+  },
+  {
+    "titulo": "Más grande que Tracker: el SUV de Chevrolet con precio accesible, motor turbo y seis airbags",
+    "link": "https://autotest.com.ar/noticias/mas-grande-que-tracker-el-suv-de-chevrolet-con-precio-accesible-motor-turbo-y-seis-airbags/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T12:30:15Z",
+    "resumen": "La Chevrolet Trax 2026 llega a México importada desde Corea del Sur con un motor 1.2 turbo, dos versiones y precios financiados que arrancan en 473,300 pesos.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Chevrolet-Trax-2026-teaser.jpg"
+  },
+  {
+    "titulo": "Harto de llevar su Koenigsegg al taller, pagó 2,2 millones para comprarse otro y le ha dado tantos problemas que se lo ha dejado a un youtuber para que lo destroce",
+    "link": "https://www.diariomotor.com/noticia/destroza-koenigsegg-regera-hamilton-collection/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T12:30:02Z",
+    "resumen": "Hay imágenes dolorosas para quienes amamos los coches. Ver cómo alguien corta con una sierra el alerón de fibra de carbono de un Koenigsegg Regera , lo conduce por un campo de cultivo y destroza su carrocería es, sin duda, una de ellas. Al principio me parecía una absoluta insolencia, pero después de entender por qué lo han hecho, y que ha sido el propio dueño del Koenigsegg quien pidió…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/koenigsegg-regera-lazarus-project_08-6b0d5b7d7a128.jpg?class=OG"
+  },
+  {
+    "titulo": "Nissan confirmó la llegada de un sedán y un SUV familiar a la región",
+    "link": "https://autotest.com.ar/noticias/nissan-confirmo-la-llegada-de-un-sedan-y-un-suv-familiar-a-la-region/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T12:15:27Z",
+    "resumen": "La marca confirmó un sedán mediano y un SUV familiar para la región, dentro de un plan que prevé seis nuevos modelos hacia 2027.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/nissan-modelos2.jpg"
+  },
+  {
+    "titulo": "Toyota presenta la nueva SW4 el 1 de diciembre: cuándo llegará a la Argentina",
+    "link": "https://www.iprofesional.com/autos/470474-toyota-sw4-cuando-llega-la-nueva-generacion-y-cuanto-costara",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T15:13:00Z",
+    "resumen": "La nueva generación incorporará tecnología híbrida de 48 voltios, mantendrá el chasis de largueros y tendrá cambios de diseño y equipamiento (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630889.jpg"
+  },
+  {
+    "titulo": "La pick up con 430 CV se actualizó para competir contra Toyota Hilux: pantalla de 15,6 pulgadas y más autonomía",
+    "link": "https://autotest.com.ar/noticias/la-pick-up-con-430-cv-se-actualizo-para-competir-contra-toyota-hilux-pantalla-de-156-pulgadas-y-mas-autonomia/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T12:00:21Z",
+    "resumen": "La BYD Shark 2026 es una pick-up híbrida enchufable que se actualiza en Chile con más pantallas y un nuevo selector de cambios, manteniendo su mecánica de 430 caballos.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Pick-up-BYD-Shark-perfil-6.jpg"
+  },
+  {
+    "titulo": "Marc Márquez, un año antes de retirarse: \"Quiero que la gente no sólo se acuerde de cuántos títulos tengo, sino de lo que he transmitido\"",
+    "link": "https://www.motorpasion.com/motos/marc-marquez-ex-piloto-motogp-importante-que-dia-que-cuelgue-mono-gente-se-acuerde-que-he-transmitido-deporte",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T11:00:00Z",
+    "resumen": "\"No me voy a retirar\". Lo decía Marc Márquez hace poco más de un año, tras proclamarse campeón del mundo por séptima vez en MotoGP. La historia ha sido muy diferente tras conquistar su octavo título en la categoría reina: el que ya se señala como mejor de la historia anunció de improviso el pasado viernes que colgaba el mono y el casco. Ayer, en Valencia, firmó su última carrera . Marc Márquez ya…",
+    "imagen": "https://i.blogs.es/6fa328/marc-marquez-retirada/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Cuesta 11.000 dólares: el hatchback que ahora tiene una versión más barata y declara 530 km de autonomía",
+    "link": "https://autotest.com.ar/noticias/cuesta-11-000-dolares-el-hatchback-que-ahora-tiene-una-version-mas-barata-y-declara-530-km-de-autonomia/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T11:34:14Z",
+    "resumen": "MG bajó el precio de entrada del MG4 de largo alcance en China: mantiene batería LFP de 53,9 kWh y recorta ayudas de manejo.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/mg4-hatchback2.jpg"
+  },
+  {
+    "titulo": "El túnel de la A-5 abrirá el 23 de diciembre: así cambia la entrada a Madrid desde Móstoles, Alcorcón y Navalcarnero",
+    "link": "https://www.motorpasion.com/industria/tunel-a-5-abrira-23-diciembre-asi-cambia-entrada-a-madrid-mostoles-alcorcon-navalcarnero",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T10:30:23Z",
+    "resumen": "El soterramiento de la A-5 encara su recta final y tiene fecha para abrir al tráfico: el 23 de diciembre. Entonces, los conductores recuperarán la conexión con la M-30, aunque las obras en superficie seguirán después de Navidad. Con los festivos por delante, repasamos qué conexiones se recuperan y cuáles seguirán cambiando. El 23 de diciembre se recuperará la conexión entre la A-5 y la M-30 Tras…",
+    "imagen": "https://i.blogs.es/71b70f/soterramiento-apertura/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Euro 7 entra en vigor y no solo afecta a las emisiones, también pone límites a la degradación de las baterías de los eléctricos y su salud mínima pasados 8 años o 160.000 km",
+    "link": "https://www.diariomotor.com/noticia/salud-baterias-coches-electricos-euro-7/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T11:30:13Z",
+    "resumen": "Una de las mayores preocupaciones a la hora de comprar un coche eléctrico es saber cómo estará su batería dentro de cinco, ocho o diez años. Al fin y al cabo, su degradación afecta directamente a la autonomía y de ella depende también buena parte del valor del coche. Se está demostrando que las baterías duran más de lo que se creía, pero desde este pasado domingo, 29 de noviembre de 2026, ha…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/05/cuanto-cuesta-sustituir-bateria-blade-byd-6a1445be11b9f.jpg?class=OG"
+  },
+  {
+    "titulo": "Volkswagen Camiones y Buses inaugura una nueva sucursal",
+    "link": "https://autotest.com.ar/transportes/volkswagen-camiones-y-buses-nueva-sucursal/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T11:25:54Z",
+    "resumen": "La apertura representa un nuevo paso en el desarrollo de la red oficial de Volkswagen Camiones y Buses y en la trayectoria de Pesados Central. La empresa, integrada por Saverio Gualtieri, Manuel Sánchez y Roque Fernández, amplía su capacidad de atención con una operación pensada para acompañar las necesidades cotidianas de quienes utilizan el camión […]",
+    "imagen": "https://transportemundial.com.ar/wp-content/uploads/2026/11/VW-Pesados-Central.jpg"
+  },
+  {
+    "titulo": "Más de 400 CV: Nissan lanzará un renovado SUV con 5098 mm y basado en una pick up",
+    "link": "https://autotest.com.ar/noticias/mas-de-400-cv-nissan-lanzara-un-renovado-suv-con-5098-mm-y-basado-en-una-pick-up/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T11:08:44Z",
+    "resumen": "Nissan lanzará el renovado Terrano, un SUV grande que se posicionará encima de X-Trail y Pathfinder y por debajo de Patrol o Armada y fue recientemente expuesto por el Ministerio de Industria y Tecnología de la Información de China, que publica datos de homologación de los vehículos antes de su lanzamiento comercial. La filtración muestra […]",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Nissan-Terrano-PHEV.jpg"
+  },
+  {
+    "titulo": "Suzuki Ignis eléctrico: 1.080 kg y 91 CV para frenar a los chinos y a la Dacia Spring",
+    "link": "https://autotest.com.ar/noticias/suzuki-ignis-electrico-1-080-kg-y-91-cv-para-frenar-a-los-chinos-y-a-la-dacia-spring/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T11:02:12Z",
+    "resumen": "El Ignis de segunda generación usaba un motor 1.2 con variantes mild-hybrid, una tecnología de electrificación parcial que no enchufa y no permite circular en modo cero emisiones.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/suzuki-ignis-el-ctrico-1-080-kg-y-91-cv-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Europa pensando en los tapones de las botellas mientras China se saca de la manga un motor híbrido con batería de 3,64 kWh con el que se desmarca de Volkswagen",
+    "link": "https://www.diariomotor.com/noticia/gwm-motor-hibrido-3-64-kwh-bateria/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T11:00:44Z",
+    "resumen": "En Europa, definitivamente, estamos a otra cosa . Cuánta razón tenía Toyota cuando, en plena burbuja del coche eléctrico, decidió seguir apostando por los coches híbridos: mientras que fabricantes como Volkswagen lo apostaban absolutamente todo al coche eléctrico, dejando al híbrido en la sombra, los japoneses tomaron la discreta senda más lógica. Pues casi 10 años después de aquellas primeras…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/Sistema-Hi-HEV-de-GWM-6b0d46f52c176.jpg?class=OG"
+  },
+  {
+    "titulo": "Volkswagen actualiza el SUV Tera, el más vendido de la marca",
+    "link": "https://www.iprofesional.com/autos/470415-volkswagen-lanzo-el-suv-tera-2027-equipamiento-y-precio",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T13:57:00Z",
+    "resumen": "Suma más confort y seguridad desde las versiones de entrada de gama. Es uno de los modelos más vendidos del segmento chico y de la marca (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630837.jpg"
+  },
+  {
+    "titulo": "PP y Vox suman mayoría tras el 29N: lo que han prometido para el coche, las ZBE y las ayudas al eléctrico",
+    "link": "https://www.motorpasion.com/industria/pp-vox-suman-mayoria-29n-que-han-prometido-para-coche-zbe-ayudas-al-electrico",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T09:55:00Z",
+    "resumen": "Las elecciones generales han dejado un resultado cristalino: España ha virado hacia la derecha y la extrema derecha. El PP, que en 2023 consiguió 137 escaños, se queda en estas elecciones con 134 pero podrá gobernar gracias al subidón de Vox, que ha conseguido 52. Ahora queda un largo camino hasta que se produzca la investidura de Alberto Núñez Feijóo, con algunas promesas en las esferas de la…",
+    "imagen": "https://i.blogs.es/4d0bb5/portada-mop-1796032137821/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Volvo presentó el FH Total Safety, su nueva configuración",
+    "link": "https://autotest.com.ar/transportes/volvo-presento-el-fh-total-safety-su-nueva-configuracion/",
+    "fuente": "Autotest",
+    "fecha": "2026-11-30T10:45:16Z",
+    "resumen": "Volvo Trucks presentó el FH Total Safety, una nueva configuración de su línea FH destinada al transporte de cargas peligrosas, con una propuesta que incorpora tecnologías de seguridad, mejoras en el confort del conductor y diferentes niveles de equipamiento. La presentación se realizó en el predio de la Fundación Profesional para el Transporte (FPT), en […]",
+    "imagen": "https://transportemundial.com.ar/wp-content/uploads/2026/11/DON0449_VOLVO.jpg"
+  },
+  {
+    "titulo": "Bentley Torcal",
+    "link": "https://www.diariomotor.com/coche/bentley-torcal/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T10:42:06Z",
+    "resumen": "El Bentley Torcal es un SUV de gran lujo y también el primer coche 100% eléctrico fabricado por Bentley . Se trata del segundo modelo de tipo SUV en la gama Bentley, situándose ligeramente por debajo del modelo Bentayga en tamaño, aunque ofreciendo variantes más prestacionales y potentes. Su fabricación se realiza de forma íntegra en Crewe, Reino Unido. Entre los modelos que podemos considerar…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/09/bentley-torcal-2027-12-6ab4c9459766f.jpg?class=OG"
+  },
+  {
+    "titulo": "Como lo hizo con Argentina, Stellantis también objeta la competitividad en Italia",
+    "link": "https://eleconomista.com.ar/autos/como-lo-hizo-argentina-stellantis-tambien-objeta-competitividad-italia-n100034",
+    "fuente": "El Economista",
+    "fecha": "2026-11-30T13:38:00Z",
+    "resumen": "El Grupo sostiene que los altos costos para fabricar autos y la feroz competencia hacen de la continuidad en suelo italiano \"un reto diario\". Algo asimilar había mencionado sobre nuestro país y luego llegó una aclaración.",
+    "imagen": "https://statics.eleconomista.com.ar/2026/11/crop/6b0d7cf5ab91d__950x512.webp"
+  },
+  {
+    "titulo": "Casi como una Honda X-ADV en miniatura, pero son las motos urbanas, y baratas, por las que merece la pena esperar a 2027",
+    "link": "https://www.diariomotor.com/noticia/motos-parecen-todoterreno-2027-urbanas-baratas/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T10:30:00Z",
+    "resumen": "Son la moto de moda. Honda sorprendió a propios y extraños, saliéndose del guión habitual, y del ámbito de la aventurera pura y dura, de la moto trail que ejemplifica a la perfección Africa Twin y Transalp, con un X-ADV con un concepto más urbano y deportivo. Tras ella, llegaron las Honda ADV, y una legión de scooter aventureros, que hay triunfado y triunfarán como la Zontes 368G , primero, y la…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/honda-adv-125-6ae8b91d71083.jpg?class=OG"
+  },
+  {
+    "titulo": "Ford lanzará una edición especial de 100 Mustang con caja manual en 2027",
+    "link": "https://www.iprofesional.com/autos/470402-ford-lanzara-una-edicion-de-100-mustang-manuales-en-2027-como-sera",
+    "fuente": "iProfesional",
+    "fecha": "2026-11-30T13:06:00Z",
+    "resumen": "La marca lanzará 100 unidades del Mustang con caja manual en Argentina para 2027. La edición limitada celebra los 10 años del deportivo en el país (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630823.jpg"
+  },
+  {
+    "titulo": "Todos pensando que una casa con ruedas cuesta una fortuna y los rumanos tienen un SUV con cama para dos, etiqueta ECO y 1.380 km de autonomía por 24.000 €",
+    "link": "https://www.diariomotor.com/noticia/oferta-dacia-duster-eco-g-noviembre-2026/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T10:00:35Z",
+    "resumen": "Las campers se han convertido en una de las alternativas favoritas frente a las vacaciones más tradicionales. Sin embargo, adquirir una no suele ser barato, o al menos eso solemos pensar. Y es que resulta que Rumanía ofrece un SUV no solo con etiqueta ECO y 1.300 km de autonomía, sino también con cama para dos por 24.030 euros . Dacia tiene la camper barata, y la esconde en este exitoso SUV Dacia…",
+    "imagen": "https://www.diariomotor.com/imagenes/2023/12/dacia-duster-2024-accesorios-camper-5.jpg?class=OG"
+  },
+  {
+    "titulo": "DENZA D9",
+    "link": "https://www.diariomotor.com/coche/denza-d9/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T09:40:24Z",
+    "resumen": "El DENZA D9 es un monovolumen de lujo y gran tamaño destinado al transporte de pasajeros. Se trata de un modelo diseñado para ofrecer el máximo nivel de confort, espacio interior y equipamiento, buscando así brindar todo tipo de comodidades a los pasajeros que viajan en su interior. Fabricado por el constructor chino BYD , concretamente su división premium DENZA, es un coche que se ensambla en…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/06/Denza-D948-6a27f7d800936.jpg?class=OG"
+  },
+  {
+    "titulo": "Una furgoneta tiene un accidente en la A-1: era transporte urgente de células madre sanguíneas. Gracias a la Guardia Civil, el cargamento llegó a salvo a Madrid",
+    "link": "https://www.motorpasion.com/industria/furgoneta-tiene-accidente-a-1-era-transporte-urgente-celulas-madre-sanguineas-gracias-a-guardia-civil-cargamento-llego-a-salvo-a-madrid",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T08:34:00Z",
+    "resumen": "A veces, la labor de los agentes de Tráfico de la Guardia Civil va más allá que acudir al lugar de un siniestro vial y atender a los posibles heridos. Los efectivos del Subsector de Tráfico de Burgos de la Guadia Civil han sido determinantes para que un cargamento urgente de células madre sanguíneas que salvan vidas llegue a tiempo y en perfectas condiciones a su destino. Una mercancía de vital…",
+    "imagen": "https://i.blogs.es/e4c235/guardia-civil/1024_2000.jpeg"
+  },
+  {
+    "titulo": "La bestia todoterreno definitiva se llama Defier XT, una casa sobre ruedas con un enorme motor diésel de 6.9 litros y seis cilindros en línea",
+    "link": "https://www.diariomotor.com/noticia/armadillo-defier-xt/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-11-30T09:06:07Z",
+    "resumen": "Si bien es cierto que una parte importante del encanto, y lo bonito, de la práctica del todoterreno reside en el camino, en cómo abordar una ruta sorteando los obstáculos más complicados, lo interesante también está en el fin, en llegar a los lugares más inaccesibles. Aún más si además lo haces con una casa sobre ruedas, que te permita acampar alejado de la civilización. Ese es precisamente el…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/armadillo-defier-xt-2027-exterior-17-6b0d31d7295c9.jpg?class=OG"
+  },
+  {
+    "titulo": "Precios de la gasolina hoy, 30 de noviembre",
+    "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-30-noviembre",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T06:04:00Z",
+    "resumen": "Este lunes, un día después de las elecciones generales, la actualidad política acapara buena parte de la atención, pero hay otra cifra que conviene no perder de vista: la que marca el precio de los carburantes. La gasolina y el diésel vuelven a bajar en España, prolongando una tendencia que se viene repitiendo en los últimos días y que empieza a dar un pequeño respiro a quienes tienen que llenar…",
+    "imagen": "https://i.blogs.es/dde0a0/gasolinera/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Envidiamos la cultura del motor americana, pero hay un rincón en EEUU al que solo se puede entrar con un coche diésel viejo",
+    "link": "https://www.motorpasion.com/furgonetas-y-caravanas/veneramos-cultura-motor-americana-hay-rincon-eeuu-al-que-solo-se-puede-entrar-coche-diesel-viejo",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-11-30T05:02:20Z",
+    "resumen": "En principio, el futuro del automóvil es eléctrico. Y sin embargo, existe un pequeño rincón de Estados Unidos al que sólo se puede acceder exclusivamente con un coche diésel . Está situado en el centro de la Quiet Zone (la Zona Silenciosa), una región 34,000 km2 de Virginia Occidental, un área en la que el Wi-Fi, los teléfonos móviles y los hornos microondas están prohibidos . Y a pesar de estar…",
+    "imagen": "https://i.blogs.es/a93990/captura-de-pantalla-2024-11-08-a-las-13.47.51/1024_2000.jpeg"
+  },
+  {
     "titulo": "Así es la nueva moto naked de media cilindrada que se vende a menos de $10 millones",
     "link": "https://www.iprofesional.com/autos/469414-la-nueva-moto-naked-de-media-cilindrada-por-menos-de-10-millones-de-pesos",
     "fuente": "iProfesional",
@@ -222,6 +862,14 @@
     "fecha": "2026-11-29T06:00:29Z",
     "resumen": "El celebrado Lotus Omega , con sus enormes pasos de ruedas y su potencia descomunal para una berlina de los 90 es visto como el Opel Omega más mítico y deportivo de la gama. La imagen de ese Omega es tan fuerte que ha eclipsado por completo al otro Omega deportivo, el Opel Omega Evolution 500 . Un modelo que, como su nombre deja intuir, es un auténtico homologation special limitado a 500 unidades.…",
     "imagen": "https://i.blogs.es/6d7eef/opel_omega_3000_evolution_500/1024_2000.jpeg"
+  },
+  {
+    "titulo": "TEST | Dongfeng Box: ¿Es mejor que el BYD Dolphin Mini?",
+    "link": "https://autotest.com.ar/?mp_video=test-dongfeng-box-es-mejor-que-el-byd-dolphin-mini",
+    "fuente": "Autotest",
+    "fecha": "2026-11-29T00:00:00Z",
+    "resumen": "",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2025/08/logo-AUTO-TEST.jpg"
   },
   {
     "titulo": "Triumph rompe las reglas: probamos su moto de alta gama más barata",
