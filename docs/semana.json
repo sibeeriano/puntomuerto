@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T03:51:40Z",
+  "actualizado": "2026-12-01T06:59:06Z",
   "desde": "2026-11-24",
   "hasta": "2026-12-01",
   "destacadas": [
@@ -19,20 +19,6 @@
       ]
     },
     {
-      "titulo": "Cuela como deportivo con 223 CV y tracción trasera, pero con etiqueta ECO, fiabilidad Toyota y 6,2 l/100 km por 20.000 € es el daily premium definitivo",
-      "link": "https://www.diariomotor.com/noticia/segunda-mano-lexus-rc-300h/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-11-30T20:50:28Z",
-      "resumen": "Pensar en un coche híbrido no suele implicar deportividad. Sin embargo, los japoneses no pensaban eso por allá en 2013, año en el que pusieron a la vente a este coupé de 223 CV, propulsión y etiqueta ECO que consume 6,2 l/100 km y que hoy puede ser nuestro por 20.000 euros . Lexus creó un coupé híbrido que cuela como deportivo, pero en realidad es un daily premium perfecto Es uno de los deportivos…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/09/lexus-rc-segunda-mano-oferta-portada-6aa6c991a9606.png?class=OG",
-      "menciones": 10,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)",
-        "Motorpasión (ES)"
-      ]
-    },
-    {
       "titulo": "El Porsche Carrera GT de Michael Schumacher: 612 CV, V10 y caja manual que el alemán nunca manejó",
       "link": "https://autotest.com.ar/noticias/el-porsche-carrera-gt-de-michael-schumacher-612-cv-v10-y-caja-manual-que-el-aleman-nunca-manejo/",
       "fuente": "Autotest",
@@ -47,26 +33,39 @@
       ]
     },
     {
-      "titulo": "El SUV más barato de Mercedes ya tiene precio: el nuevo GLA híbrido llega con motor de gasolina nuevo, techo panorámico de serie y etiqueta ECO",
-      "link": "https://autotest.com.ar/noticias/el-suv-mas-barato-de-mercedes-ya-tiene-precio-el-nuevo-gla-hibrido-llega-con-motor-de-gasolina-nuevo-techo-panoramico-de-serie-y-etiqueta-eco/",
-      "fuente": "Autotest",
-      "fecha": "2026-11-30T20:27:28Z",
-      "resumen": "La combinación permite arranques más suaves y una reducción del consumo en tránsito urbano, donde el motor de combustión puede apagarse con asistencia del sistema eléctrico.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/el-suv-m-s-barato-de-mercedes-ya-tiene-p-1200x740-1.jpg",
-      "menciones": 21,
+      "titulo": "El Suzuki Jimny de Hacendado cuesta 9.000€, tiene maletero que se hace cama y un motor microhíbrido de bajo consumo que nos encantaría tener en España",
+      "link": "https://www.diariomotor.com/noticia/suzuki-hustler-queremos-espana/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-01T06:30:45Z",
+      "resumen": "Es un coche moderno, ultracompacto , pesa menos de 900kg y lleva un motor microhíbrido firmado por la fiabilidad japonesa de Suzuki. Se llama Suzuki Hustler y es un Suzuki Jimny en miniatura que se puede conseguir con tracción integral y que, pese a su reducido tamaño, goza de un gran espacio interior que hasta se hace cama. Suzuki Hustler en 5 detalles 4x4 y motor híbrido por menos de 10.000€.…",
+      "imagen": "https://www.diariomotor.com/imagenes/2025/11/Suzuki-Hustler-4x4-turbo-hybrid_2-691cae4fe89b0.jpeg?class=OG",
+      "menciones": 24,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "La pick up rival de Toyota Hilux con motor turbodiésel, 188 HP y casi una tonelada de carga",
-      "link": "https://autotest.com.ar/noticias/la-pick-up-rival-de-toyota-hilux-con-motor-turbodiesel-188-hp-y-casi-una-tonelada-de-carga/",
+      "titulo": "Cuela como deportivo con 223 CV y tracción trasera, pero con etiqueta ECO, fiabilidad Toyota y 6,2 l/100 km por 20.000 € es el daily premium definitivo",
+      "link": "https://www.diariomotor.com/noticia/segunda-mano-lexus-rc-300h/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-11-30T20:50:28Z",
+      "resumen": "Pensar en un coche híbrido no suele implicar deportividad. Sin embargo, los japoneses no pensaban eso por allá en 2013, año en el que pusieron a la vente a este coupé de 223 CV, propulsión y etiqueta ECO que consume 6,2 l/100 km y que hoy puede ser nuestro por 20.000 euros . Lexus creó un coupé híbrido que cuela como deportivo, pero en realidad es un daily premium perfecto Es uno de los deportivos…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/09/lexus-rc-segunda-mano-oferta-portada-6aa6c991a9606.png?class=OG",
+      "menciones": 9,
+      "fuentes": [
+        "Diariomotor (ES)",
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "El SUV más barato de Mercedes ya tiene precio: el nuevo GLA híbrido llega con motor de gasolina nuevo, techo panorámico de serie y etiqueta ECO",
+      "link": "https://autotest.com.ar/noticias/el-suv-mas-barato-de-mercedes-ya-tiene-precio-el-nuevo-gla-hibrido-llega-con-motor-de-gasolina-nuevo-techo-panoramico-de-serie-y-etiqueta-eco/",
       "fuente": "Autotest",
-      "fecha": "2026-11-30T19:00:05Z",
-      "resumen": "La Mazda BT-50 2025 es una pick-up mediana para trabajo y uso personal, con motor turbodiésel y tracción 4x4.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2024/10/Pick-up-Mazda-BT-50-trasera-1.jpg",
-      "menciones": 18,
+      "fecha": "2026-11-30T20:27:28Z",
+      "resumen": "La combinación permite arranques más suaves y una reducción del consumo en tránsito urbano, donde el motor de combustión puede apagarse con asistencia del sistema eléctrico.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/el-suv-m-s-barato-de-mercedes-ya-tiene-p-1200x740-1.jpg",
+      "menciones": 10,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -161,6 +160,30 @@
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "El Ferrari Alba es una alternativa estética al Luce que, como SUV eléctrico de Ferrari, tiene un diseño más clásico",
+      "link": "https://www.diariomotor.com/noticia/ferrari-alba-recreaciones-alternativa-diseno-ferrari-luce/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-01T06:00:09Z",
+      "resumen": "Si Ferrari iba a llevar su nueva etapa eléctrica a una carrocería alejada de la de sus deportivos tradicionales, había otra fórmula fácil de imaginar: tomar la silueta del Purosangue y adaptarla a un coche de baterías. Eso es, precisamente, lo que propone el Ferrari Alba , un SUV que existe únicamente en las siguientes imágenes y que pone sobre la mesa una alternativa a la estética del polémico…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/11/Ferrari-Alba-recreaciones-9-6b0d9b69747ee.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Con el frío los gatos buscan refugio en los coches aparcados: qué hacer si te encuentras con uno atrapado en el motor",
+      "link": "https://www.motorpasion.com/seguridad/frio-gatos-buscan-refugio-coches-aparcados-que-hacer-te-encuentras-uno-atrapado-motor",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-01T05:00:46Z",
+      "resumen": "Los gatos , ya sean callejeros o no, pueden usar los coches para refugiarse . Normalmente pasa con bajas temperaturas, en invierno, pero también en primavera en época de cría, cuando llueve o incluso en verano a la sombra de sus bajos. Fue el caso de esta gatita que rescataron del vano motor de un coche tras recorrer más de 60 km atascada en su interior. Pero, ¿qué podemos hacer si nos topamos con…",
+      "imagen": "https://i.blogs.es/7af21d/gato-motor-coche-02/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
       ]
     },
     {
@@ -279,30 +302,6 @@
       "resumen": "Lo que sí está claro es el enfoque: una berlina que no obliga a elegir entre cable y nafta, y que apunta directo al corazón de la discusión sobre la movilidad eléctrica.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/hyundai-ioniq-v-erev-m-s-de-1-000-km-sin-1200x740-1.jpg",
       "menciones": 2,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Nissan Terrano 2027: 5.098 mm, 303 mm más largo que la SW4 y hasta 272 CV híbrido enchufable",
-      "link": "https://autotest.com.ar/offroad/nissan-terrano-2027-5-098-mm-303-mm-mas-largo-que-la-sw4-y-hasta-272-cv-hibrido-enchufable/",
-      "fuente": "Autotest",
-      "fecha": "2026-11-30T20:20:28Z",
-      "resumen": "Ese tamaño influye en el espacio interior y en la estabilidad en ruta, pero también plantea un desafío de maniobrabilidad urbana.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/nissan-terrano-2027-5-098-mm-303-mm-m-s-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "El «Defender de Temu» con bloqueo trasero y 247 CV que cuesta un tercio que un Defender",
-      "link": "https://autotest.com.ar/offroad/el-defender-de-temu-con-bloqueo-trasero-y-247-cv-que-cuesta-un-tercio-que-un-defender/",
-      "fuente": "Autotest",
-      "fecha": "2026-11-30T20:17:28Z",
-      "resumen": "La motorización es híbrida, lo que le da derecho a la etiqueta ECO de la Dirección General de Tráfico.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/el-defender-de-temu-con-bloqueo-trasero-1200x740-1.jpg",
-      "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
