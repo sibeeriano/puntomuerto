@@ -1,8 +1,22 @@
 {
-  "actualizado": "2026-12-03T15:52:10Z",
+  "actualizado": "2026-12-03T18:17:13Z",
   "desde": "2026-11-26",
   "hasta": "2026-12-03",
   "destacadas": [
+    {
+      "titulo": "Volkswagen confirmó un nuevo SUV híbrido para 2027: motor 1.5 turbo y producción regional",
+      "link": "https://autotest.com.ar/noticias/volkswagen-confirmo-un-nuevo-suv-hibrido-para-2027-motor-1-5-turbo-y-produccion-regional/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-03T16:00:36Z",
+      "resumen": "Volkswagen confirmó que el futuro SUV conocido como Proyecto Saga se llamará T-Roc. Este SUV se fabricará en Anchieta, Brasil, y llegará al mercado brasileño en el segundo semestre de 2027 con un sistema híbrido pleno flex.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Volkswagen-T-Roc-teaser.jpg",
+      "menciones": 12,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)",
+        "iProfesional"
+      ]
+    },
     {
       "titulo": "Mercedes-Benz Camiones y Buses celebra cinco años como subsidiaria local de Daimler Truck",
       "link": "https://autotest.com.ar/transportes/mercedes-benz-camiones-y-buses-cinco-anos-subsidiaria-local-daimler-truck/",
@@ -32,16 +46,55 @@
       ]
     },
     {
-      "titulo": "Menos de 35 millones y motor turbo de 115 CV para el Chevrolet Onix más barato",
-      "link": "https://autotest.com.ar/noticias/menos-de-35-millones-y-motor-turbo-de-115-cv-para-el-chevrolet-onix-mas-barato/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-03T15:50:10Z",
-      "resumen": "La versión LT Turbo MT cuesta $34.279.900, mantiene el motor 1.0 turbo de 115 CV y suma seis airbags, según la lista oficial de diciembre.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/Chevrolet-Onix-LT-Turbo-trompa.jpg",
-      "menciones": 13,
+      "titulo": "España convencida de que la única opción es comprar coches chinos cuando los franceses plantan, por 24.000 €, un Made in Spain con 145 CV, etiqueta ECO y 4,7 l/100 km",
+      "link": "https://www.diariomotor.com/noticia/oferta-citroen-c4-hybrid-diciembre-2026/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-03T17:15:44Z",
+      "resumen": "Parece ser que la única opción para tener un coche barato es por medio de los coches chinos. ¿La realidad? Que los franceses siguen ofreciendo, por 24.500 euros , un compacto fabricado en España con etiqueta ECO, 145 CV y un consumo de 4,7 l/100 km. Resulta que Francia sigue ofreciendo coches baratos que son una clara alternativa a los chinos Es una alternativa tanto a los híbridos europeos como…",
+      "imagen": "https://www.diariomotor.com/imagenes/2024/10/Citroen-C4-2025-48-670d0434ecff1.jpg?class=OG",
+      "menciones": 16,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Chevrolet Joy EV: el nuevo eléctrico que llegará en 2027",
+      "link": "https://www.megautos.com/chevrolet-joy-ev/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-03T17:08:16Z",
+      "resumen": "La marca confirmó que fabricará en Brasil un hatchback que recuperará una denominación conocida. En qué modelo está basado. Primeras imágenes exteriores. La entrada Chevrolet Joy EV: el nuevo eléctrico que llegará en 2027 aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/DSC04431.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Ford aumentó el precio de la Territory: cuánto cuesta cada versión en diciembre 2026",
+      "link": "https://autotest.com.ar/noticias/ford-aumento-el-precio-de-la-territory-cuanto-cuesta-cada-version-en-diciembre-2026/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-03T17:00:20Z",
+      "resumen": "Ford actualizó los precios de la Territory en Argentina, destacando la versión Trend Híbrida con 245 CV a $52.834.440. La gama llega hasta los $61.458.500 de la Platinum.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Territory-Platinum-trasera.jpg",
+      "menciones": 7,
+      "fuentes": [
+        "Autotest",
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Chevrolet confirmó que lanzará en Argentina un modelo eléctrico hecho en Brasil",
+      "link": "https://eleconomista.com.ar/autos/chevrolet-confirmo-lanzara-argentina-modelo-electrico-hecho-brasil-n100158",
+      "fuente": "El Economista",
+      "fecha": "2026-12-03T15:50:00Z",
+      "resumen": "Se trata del Joy EV, un hatchback compacto enchufable de cinco plazas. Se sumará al Captiva PHEV y al Spark EUV, ambos -por ahora- importados desde China. Además, GM adelantó que prepara 30 lanzamientos en América del Sur hasta 2030.",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b118f4b99709__950x512.webp",
+      "menciones": 2,
+      "fuentes": [
+        "El Economista",
+        "iProfesional"
       ]
     },
     {
@@ -51,33 +104,7 @@
       "fecha": "2026-12-03T14:30:56Z",
       "resumen": "Reino Unido es el mercado que ha visto nacer al Defender, al Range Rover, uno de los verdaderos feudos del todoterreno en el que, por cierto, sus emblemas más importantes sí son profetas en su tierra. El iCAUR V27 desembarcará en Reino Unido a comienzos de 2027, con una red de 40 concesionarios, para llegar poco después al resto de Europa. Emplea un motor de gasolina, pero también un motor…",
       "imagen": "https://www.diariomotor.com/imagenes/2026/12/icaur-v27-2027-exterior-11-6b114b5d4c2d2.jpg?class=OG",
-      "menciones": 8,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "VTV: cuánto cuesta hacer la verificación técnica en diciembre de 2026",
-      "link": "https://www.iprofesional.com/autos/470358-vtv-cuanto-cuesta-hacer-la-verificacion-tecnica-en-diciembre-de-2026",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-03T13:45:00Z",
-      "resumen": "Los valores del trámite superan los $100.000 en algunas jurisdicciones. Cuánto deben pagar los automovilistas y quiénes pueden acceder a beneficios (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/08/623418.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "La histórica firma española Abadal resucita ensamblando en Tarragona un SUV compacto de hasta 224 CV y a tope de equipo",
-      "link": "https://www.diariomotor.com/noticia/abadal-novo-precios/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-03T13:27:53Z",
-      "resumen": "Una nueva firma española resucita tras 96 años sin actividad . Abadal ha comenzado oficialmente en este mes de diciembre la comercialización de vehículos que se ensamblarán en unas nuevas instalaciones situadas en Tarragona. Por el momento la marca apuesta por una alianza con un fabricante chino para dar vida al Novo, su primer vehículo comercializado en serie en este siglo. Hasta 224 CV de…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/abadal-novo1-6b11878de1b51.jpg?class=OG",
-      "menciones": 14,
+      "menciones": 6,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -91,19 +118,6 @@
       "resumen": "Comprar una furgoneta para trabajar se ha convertido en un buen sablazo , especialmente si necesitamos una carrocería grande y un motor que no se venga abajo cuando toca llevarla cargada. Por suerte, hay fabricantes dispuestos a complicarles las cosas a las marcas de siempre con propuestas que ofrecen mucho por bastante menos dinero. Esta recién llegada presume de 170 CV, un equipamiento muy…",
       "imagen": "https://www.diariomotor.com/imagenes/2026/06/Maxus-Deliver-7-Van25-6a42a693b5411.jpg?class=OG",
       "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "El coche más barato de Xpeng en España es el SUV con motor híbrido por el que no merece la pena esperar a 2027 para comprar",
-      "link": "https://www.diariomotor.com/noticia/xpeng-l03-powerx-suv-no-merece-pena-esperar-2027/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-03T09:00:48Z",
-      "resumen": "Llevamos años señalando que Xpeng era una de las marcas que más podía dar de qué hablar en cuando a desarrollo industrial y comercial por parte de todos los fabricantes chinos que estaban por explotar y por fin está en España. La marca lleva meses en activo con el Xpeng G6 , un SUV del segmento D, pero el modelo que de verdad puede hacer de palanca comercial para la firma es el protagonista de…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Se-le-puede-entender-como-el-Toyota-C-HR-de-XPeng-pero-con-un-enfoque-mucho-mas-tecnologico-6b102a252f875.jpg?class=OG",
-      "menciones": 8,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -188,6 +202,78 @@
       ]
     },
     {
+      "titulo": "José Luis, camionero autónomo: “En casi 40 años he tenido tres meses de vacaciones. Dormir seis horas era un lujo”",
+      "link": "https://www.motorpasion.com/videos-de-coches/jose-luis-camionero-autonomo-casi-40-anos-he-tenido-tres-meses-vacaciones-dormir-seis-horas-era-lujo",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-03T18:00:23Z",
+      "resumen": "José Luis lleva prácticamente 40 años trabajando como camionero, más de 33 de ellos como autónomo, pero si sumara todos los días de vacaciones que ha disfrutado durante su trayectoria, calcula que apenas reuniría tres meses. “No sé lo que es más de una semana de vacaciones”, cuenta en el canal de YouTube de Jaime Gumiel. En el vídeo, su hijo le acompaña durante una jornada de trabajo. Casi 40 años…",
+      "imagen": "https://i.blogs.es/63cf01/portada-mop-1796313952859/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Un español y un estadounidense están recorriendo el mundo en sus coches. Ambos compiten por cuál es peor para hacerlo",
+      "link": "https://www.motorpasion.com/videos-de-coches/espanol-estadounidense-estan-recorriendo-mundo-sus-coches-ambos-compiten-cual-peor-para-hacerlo",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-03T17:00:25Z",
+      "resumen": "Dar la vuelta al mundo en un coche que dista mucho de ser un overlander y menos una camper. Es el reto que se han marcado tanto el español Fabio Belnome , más conocido como 'Volata di Peluca' , como el estadounidense Keith Sinclair. Entre los dos suman unos 300.000 km y llevan v iajando y viviendo en sus coches desde 2024 . Ambos están ahora en Australia y han unido fuerzas. Y como su aventura es…",
+      "imagen": "https://i.blogs.es/b853da/peor-coche-dar-vuelta-al-mundo/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Steven Spielberg, director de 'El diablo sobre ruedas' hace 55 años: \"El casting del camión fue exactamente como el de un actor\"",
+      "link": "https://www.motorpasion.com/cine-tv-juegos/steven-spielberg-director-diablo-ruedas-hace-55-anos-casting-camion-fue-exactamente-como-actor",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-03T16:30:26Z",
+      "resumen": "Hace 55 años dos genios unieron pluma y cámara para crear una obra maestra. Steven Spielberg y Richard Matheson rubricaron 'Duel'. ' El diablo sobre ruedas '. Esta es la historia de ese diablo, un Goliat oxidado y rezumante de aceite . Y del rojo y diminuto David que lo venció en la carretera. El David de la historia es un Plymouth Valiant Signet , de un rojo sangre. El Goliat, un Peterbilt 281…",
+      "imagen": "https://i.blogs.es/59979e/diablo-sobre-ruedas/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Una marca china bajó los precios de cinco de sus modelos: rebajas de hasta 3.475 dólares",
+      "link": "https://autotest.com.ar/noticias/una-marca-china-bajo-los-precios-de-cinco-de-sus-modelos-rebajas-de-hasta-3-475-dolares/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-03T16:26:48Z",
+      "resumen": "Forthing ajustó su lista en Argentina con bajas en SUV, siete plazas y REEV. El recorte más grande alcanza los 3.475 dólares.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/SUV-Forthing-T5-HEV-trompa.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Geely va a lanzar un Geely Monjaro de lujo con casi 5 m de largo, estética de Maybach, asientos que se hacen cama y un motor híbrido que solo consume 5,5 l/100 km ideal para España",
+      "link": "https://www.diariomotor.com/noticia/geely-monjaro-plus-i-hev-lujo/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-03T16:11:58Z",
+      "resumen": "No creo equivocarme al afirmar que el Geely Monjaro tiene muchas papeletas para ser un éxito en España. Hablamos de un SUV PHEV que cumple con una buena relación calidad-precio, buena carga tecnológica y, además, cuenta con el respaldo de Volvo. Sin embargo, en China han querido ir más lejos al lanzar una versión de lujo con un motor híbrido que solo consume 5,5 l/100 km y, de llegar a España,…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/geely-monjaro-plus-i-hev-lujo-1-6b1193837f627.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Menos de 35 millones y motor turbo de 115 CV para el Chevrolet Onix más barato",
+      "link": "https://autotest.com.ar/noticias/menos-de-35-millones-y-motor-turbo-de-115-cv-para-el-chevrolet-onix-mas-barato/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-03T15:50:10Z",
+      "resumen": "La versión LT Turbo MT cuesta $34.279.900, mantiene el motor 1.0 turbo de 115 CV y suma seis airbags, según la lista oficial de diciembre.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/Chevrolet-Onix-LT-Turbo-trompa.jpg",
+      "menciones": 6,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
       "titulo": "Se inauguró una nueva planta autopartista tras una inversión de u$s12 millones",
       "link": "https://www.iprofesional.com/autos/470952-se-inauguro-una-planta-autopartista-con-una-inversion-de-us12-millones",
       "fuente": "iProfesional",
@@ -221,90 +307,6 @@
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Chevrolet tendrá 30 lanzamientos al 2030 y ratifica la importancia de su planta argentina",
-      "link": "https://www.iprofesional.com/autos/470948-chevrolet-tendra-30-lanzamientos-al-2030-y-ratifica-la-importancia-de-su-planta-local",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-03T14:50:00Z",
-      "resumen": "En el evento GM NEXT en Brasil el VP para Sudamérica, Fabio Rua, detalló la hoja de ruta regional y explicó las perspectivas para la planta de Rosario (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631247.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "El Fiat Fastback obtuvo cero estrellas en las pruebas de Latin NCAP",
-      "link": "https://www.megautos.com/fiat-fastback-cero-estrellas-pruebas-latin-ncap/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-03T14:49:57Z",
-      "resumen": "El SUV de producción brasileña fue evaluado bajo el nuevo protocolo de seguridad del organismo. Las principales deficiencias se registraron en la protección de adultos y niños en los asientos traseros. La respuesta de Stellantis. La entrada El Fiat Fastback obtuvo cero estrellas en las pruebas de Latin NCAP aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/gd_86b0084a8cf903.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Más barato que Toyota Corolla Cross: el SUV con 157 CV, ocho airbags y amplio equipamiento",
-      "link": "https://autotest.com.ar/noticias/mas-barato-que-toyota-corolla-cross-el-suv-con-157-cv-ocho-airbags-y-amplio-equipamiento/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-03T14:30:12Z",
-      "resumen": "Honda ofrece en Argentina el ZR-V Touring a $59.990.000, $1.742.000 menos que el Toyota Corolla Cross SEG naftero. El SUV combina motor 2.0 de 157 CV, caja CVT, ocho airbags, Honda Sensing y pantalla de 9 pulgadas.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Honda-ZR-V-teaser.jpg",
-      "menciones": 11,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Volkswagen Argentina lanzará el T-Roc híbrido en 2027",
-      "link": "https://www.megautos.com/volkswagen-t-roc-2027-lanzamiento/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-03T14:26:31Z",
-      "resumen": "El SUV coupé estará desarrollado para América Latina y se fabricará en Brasil sobre la plataforma MQB Evo. Su llegada a la Argentina está prevista para fines del próximo año. La entrada Volkswagen Argentina lanzará el T-Roc híbrido en 2027 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Foto-Teaser-1_Volkswagen-T-Roc.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Adiós a la fábrica donde nacieron más de 9 millones de Ford Fiesta, el Puma original y 1,4 millones de Capri: ni siquiera una inversión de 2.000 millones ha conseguido salvarla",
-      "link": "https://www.diariomotor.com/noticia/adios-fabrica-colonia-ford-fiesta-puma-capri/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-03T14:00:30Z",
-      "resumen": "Hay fábricas que son mucho más que un sitio donde se montan coches. Son historia y son parte de la cultura industrial y popular. En Colonia, Ford ha fabricado automóviles importantísimos de su historia europea: grandes berlinas, pequeños deportivos y más de nueve millones de Fiestas. Esa misma fábrica dejará de producir coches en junio de 2028. De poco han servido los 2.000 millones de dólares que…",
-      "imagen": "https://www.diariomotor.com/imagenes/2018/07/ford-fiesta-st-2018-fotos-101.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Una mujer coge un avión todos los días para ir a trabajar a 400 kilómetros: “Me sale más barato que alquilar un piso”",
-      "link": "https://www.motorpasion.com/industria/mujer-coge-avion-todos-dias-para-ir-a-trabajar-a-400-kilometros-me-sale-barato-que-alquilar-piso",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-03T14:00:23Z",
-      "resumen": "Hace unos días contábamos la historia de Ana , una joven de 26 años que todos los días pasa tres horas al día viajando entre Aranda de Duero y Madrid, porque ve inasumible pagar un alquiler en la capital. Pero hay quien ha llevado esta misma idea al extremo: coger un avión cada mañana para desplazarse hasta la oficina y regresar a casa al terminar la jornada. Es el caso de Racheal Kaur, que vive…",
-      "imagen": "https://i.blogs.es/0a6db1/portada-mop-1796246765060-1-/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "El Fiat Argo 2027 que se viene: 2 motores y 116 CV para enfrentar a Toyota Yaris",
-      "link": "https://autotest.com.ar/noticias/el-fiat-argo-2027-que-se-viene-2-motores-y-116-cv-para-enfrentar-a-toyota-yaris/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-03T13:44:46Z",
-      "resumen": "Fiat ya empezó la producción del Argo X en el Polo Automotivo Stellantis de Betim, en Minas Gerais, y prepara su lanzamiento comercial este mes. El renovado hatch rival de Toyota Yaris y Volkswagen Polo será uno de los estrenos más relevantes en Brasil porque inaugura una etapa industrial distinta para la planta: la llegada […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Fiat-Argo-X.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
       ]
     }
   ]
