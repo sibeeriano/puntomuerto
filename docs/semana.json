@@ -1,8 +1,22 @@
 {
-  "actualizado": "2026-12-03T20:18:31Z",
-  "desde": "2026-11-26",
-  "hasta": "2026-12-03",
+  "actualizado": "2026-12-04T21:29:14Z",
+  "desde": "2026-11-27",
+  "hasta": "2026-12-04",
   "destacadas": [
+    {
+      "titulo": "Menos de 26000 dólares: el nuevo SUV con motor turbo y 3 filas de asientos para enfrentar a Captiva",
+      "link": "https://autotest.com.ar/noticias/menos-de-26000-dolares-el-nuevo-suv-con-motor-turbo-y-3-filas-de-asientos-para-enfrentar-a-captiva/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-04T12:25:21Z",
+      "resumen": "La JAC 8 Signature 2027 ya fue lanzada en México con un precio equivalente a 17000 dólares, lo que lo convierte en el SUV familiar de tres filas más económico. Cuesta alrededor de 10000 menos que una Chevrolet Captiva, una de sus principales rivales. Así, el nuevo modelo de la firma china se suma a […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/JAC-8-Signature.jpg",
+      "menciones": 8,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)",
+        "iProfesional"
+      ]
+    },
     {
       "titulo": "Con la presencia de Milei, Toyota inició la producción de la Nueva Hilux",
       "link": "https://eleconomista.com.ar/autos/con-presencia-milei-toyota-inicio-produccion-nueva-hilux-n100162",
@@ -14,20 +28,6 @@
       "fuentes": [
         "Autotest",
         "El Economista",
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Volkswagen confirmó un nuevo SUV híbrido para 2027: motor 1.5 turbo y producción regional",
-      "link": "https://autotest.com.ar/noticias/volkswagen-confirmo-un-nuevo-suv-hibrido-para-2027-motor-1-5-turbo-y-produccion-regional/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-03T16:00:36Z",
-      "resumen": "Volkswagen confirmó que el futuro SUV conocido como Proyecto Saga se llamará T-Roc. Este SUV se fabricará en Anchieta, Brasil, y llegará al mercado brasileño en el segundo semestre de 2027 con un sistema híbrido pleno flex.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Volkswagen-T-Roc-teaser.jpg",
-      "menciones": 11,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)",
         "iProfesional"
       ]
     },
@@ -60,13 +60,52 @@
       ]
     },
     {
-      "titulo": "El sedán que cuesta menos de 30.000 dólares y compite contra Toyota Corolla: tiene 212 CV y 500 litros de baúl",
-      "link": "https://autotest.com.ar/noticias/el-sedan-que-cuesta-menos-de-30-000-dolares-y-compite-contra-toyota-corolla-tiene-212-cv-y-500-litros-de-baul/",
+      "titulo": "Así es la nueva Nissan Frontier 2027",
+      "link": "https://www.megautos.com/nueva-nissan-frontier-2027/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-04T21:17:23Z",
+      "resumen": "La evolución de la pick up fue presentada en México con cambios en el diseño y nuevo equipamiento. Sería importada desde ese país para reemplazar el modelo nacional. La entrada Así es la nueva Nissan Frontier 2027 aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Foto-3_.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "No hace falta que te conformes con un coche chino cuando los franceses fabrican en España un SUV de 22.000 € con etiqueta ECO y 1.400 km de autonomía sin enchufes",
+      "link": "https://www.diariomotor.com/noticia/oferta-renault-captur-diciembre-2026/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-04T18:43:21Z",
+      "resumen": "China ha calado muy bien en España con su industria automovilística, y no es para menos. Y es que han dado con la clave de la calidad-precio, pero no son los únicos. Así lo demuestran los franceses con un SUV fabricado en España que, por 21.990 euros , nos da etiqueta ECO y 1.400 km de autonomía. sin enchufe alguno. Renault tiene una alternativa real a los chinos, y se fabrica en España Es una…",
+      "imagen": "https://www.diariomotor.com/imagenes/2025/04/renault-captur-2025-99-67ec047f563d4.jpeg?class=OG",
+      "menciones": 16,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "El SUV híbrido que cuesta 2.000 dólares menos: tiene 191 HP y amplio equipamiento",
+      "link": "https://autotest.com.ar/noticias/el-suv-hibrido-que-cuesta-2-000-dolares-menos-tiene-191-hp-y-amplio-equipamiento/",
       "fuente": "Autotest",
-      "fecha": "2026-12-03T18:00:34Z",
-      "resumen": "Changan inició en Argentina la preventa del Eado Plus, un sedán PHEV de 4,77 metros, 500 litros de baúl, seis airbags, cámara 360° y precio de USD 29.990.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Sedan-Changan-Eado-Plus-teaser.jpg",
-      "menciones": 18,
+      "fecha": "2026-12-04T18:00:05Z",
+      "resumen": "El MG ZS Hybrid+ Luxury tiene una bonificación oficial de USD 2.000 en Argentina y queda a USD 27.900 hasta el 30 de noviembre de 2026.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/SUV-MG-ZS-teaser-1.jpg",
+      "menciones": 31,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Santa Fe 2027: el 4×4 de 280 CV que Hyundai vende hasta que llegue su propio Bronco",
+      "link": "https://autotest.com.ar/offroad/santa-fe-2027-el-4x4-de-280-cv-que-hyundai-vende-hasta-que-llegue-su-propio-bronco/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-04T15:46:17Z",
+      "resumen": "El Santa Fe 2027 no reemplaza a un todoterreno de bastidor, pero ocupa ese espacio con un SUV familiar de estética aventurera y tracción integral capaz.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/santa-fe-2027-el-4x4-de-280-cv-que-hyund-1200x740-1.jpg",
+      "menciones": 3,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -92,7 +131,7 @@
       "fecha": "2026-12-03T17:00:20Z",
       "resumen": "Ford actualizó los precios de la Territory en Argentina, destacando la versión Trend Híbrida con 245 CV a $52.834.440. La gama llega hasta los $61.458.500 de la Platinum.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Territory-Platinum-trasera.jpg",
-      "menciones": 6,
+      "menciones": 2,
       "fuentes": [
         "Autotest",
         "iProfesional"
@@ -118,7 +157,7 @@
       "fecha": "2026-12-03T14:30:56Z",
       "resumen": "Reino Unido es el mercado que ha visto nacer al Defender, al Range Rover, uno de los verdaderos feudos del todoterreno en el que, por cierto, sus emblemas más importantes sí son profetas en su tierra. El iCAUR V27 desembarcará en Reino Unido a comienzos de 2027, con una red de 40 concesionarios, para llegar poco después al resto de Europa. Emplea un motor de gasolina, pero también un motor…",
       "imagen": "https://www.diariomotor.com/imagenes/2026/12/icaur-v27-2027-exterior-11-6b114b5d4c2d2.jpg?class=OG",
-      "menciones": 6,
+      "menciones": 4,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -203,111 +242,75 @@
       ]
     },
     {
-      "titulo": "Toyota comenzó a fabricar la nueva Hilux en Argentina",
-      "link": "https://www.megautos.com/nueva-toyota-hilux-produccion-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-03T20:07:49Z",
-      "resumen": "La automotriz japonesa inició la producción de la novena generación de su pick up en la planta de Zárate, tras una inversión de 400 millones de dólares. Por primera vez, fabricará en el país versiones 100% eléctrica e híbrida suave. La entrada Toyota comenzó a fabricar la nueva Hilux en Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2a-Hilux.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "El Alpine A110 de la gendarmería francesa ha conseguido interceptar un Golf GTI que prácticamente volaba: circulaba a 250 km/h",
-      "link": "https://www.motorpasion.com/seguridad/alpine-a-110-gendarmeria-francesa-ha-conseguido-interceptar-golf-gti-que-practicamente-volaba-circulaba-a-250-km-h",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-03T20:00:22Z",
-      "resumen": "Ha ocurrido en Yonne, en la región de Borgoña-Franco Condado (Francia): la policía interceptó por la carretera un Volkswagen Golf GTI que circulaba a nada menos que a 250 km/h . Obviamente no lo hicieron con cualquier coche: fue gracias al Alpine A110, un habitual desde años entre los coches patrulla de los gendarmes franceses para sus equipos de intervención rápida. Resultado: se ha quedado sin…",
-      "imagen": "https://i.blogs.es/cb4d5c/gernadermeria/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Toyota arranca la producción de la novena generación de Hilux",
-      "link": "https://www.iprofesional.com/autos/470975-toyota-arranca-la-produccion-de-la-novena-generacion-de-hilux",
+      "titulo": "Probamos el Audi Q3 Sporback, un SUV premium que desafía el boom de autos chinos",
+      "link": "https://www.iprofesional.com/autos/471092-probamos-el-audi-q3-sporback-un-suv-premium-que-desafia-a-los-autos-chinos",
       "fuente": "iProfesional",
-      "fecha": "2026-12-03T19:15:00Z",
-      "resumen": "Desde Zárate, donde se fabrica la camioneta, se dio inicio formal a la producción del modelo, el más vendido de la historia del país en su segmento (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631292.jpg",
+      "fecha": "2026-12-04T20:10:00Z",
+      "resumen": "Manejamos un SUV de alta gama para ver las diferencias con los asiáticos, llenos de tecnología y accesibles. Por qué siguen siendo los aspiracionales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631439.jpg",
       "menciones": 1,
       "fuentes": [
         "iProfesional"
       ]
     },
     {
-      "titulo": "El jefe de Mercedes está muy enfadado con Cadillac porque cree que les engañaron para entrar en la Fórmula 1",
-      "link": "https://www.motorpasion.com/formula1/jefe-mercedes-esta-muy-enfadado-cadillac-porque-cree-que-les-enganaron-para-entrar-formula-1",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-03T19:00:24Z",
-      "resumen": "Una de las grandes atracciones de la temporada 2026 de Fórmula 1 era el debut del nuevo equipo Cadillac. Pero a falta de la última carrera, los estadounidenses todavía no han sumado ni un solo punto , y de manera bastante constante están siendo el peor equipo de la Fórmula 1. Algunos accionistas ya han comenzado a vender sus participaciones. Este último movimiento es el que tiene alarmado a Toto…",
-      "imagen": "https://i.blogs.es/92bcf9/perez-catar-f1-2026/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Suzuki lanzó una versión más accesible del Swift Híbrido en Argentina",
-      "link": "https://www.megautos.com/suzuki-swift-gl/",
+      "titulo": "Chery lanzó la preventa del Q (eléctrico) en Argentina",
+      "link": "https://www.megautos.com/chery-q-electrico-preventa/",
       "fuente": "Megautos",
-      "fecha": "2026-12-03T18:22:30Z",
-      "resumen": "El hatchback de origen indio sumó la versión GL con caja manual o automática. Mantiene la motorización híbrida suave de 80 caballos y buena parte del equipamiento de seguridad, con un precio inicial de 18.400 dólares. La entrada Suzuki lanzó una versión más accesible del Swift Híbrido en Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/03/Suzuki-Swift-Hybrid-009-scaled.jpg",
+      "fecha": "2026-12-04T20:02:20Z",
+      "resumen": "La reinterpretación tecnológica del histórico QQ ya se puede reservar en Argentina. Tiene un motor de 122 CV y hasta 400 kilómetros de autonomía. La entrada Chery lanzó la preventa del Q (eléctrico) en Argentina aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Chery-Q-decoration_q2.jpg",
       "menciones": 1,
       "fuentes": [
         "Megautos"
       ]
     },
     {
-      "titulo": "José Luis, camionero autónomo: “En casi 40 años he tenido tres meses de vacaciones. Dormir seis horas era un lujo”",
-      "link": "https://www.motorpasion.com/videos-de-coches/jose-luis-camionero-autonomo-casi-40-anos-he-tenido-tres-meses-vacaciones-dormir-seis-horas-era-lujo",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-03T18:00:23Z",
-      "resumen": "José Luis lleva prácticamente 40 años trabajando como camionero, más de 33 de ellos como autónomo, pero si sumara todos los días de vacaciones que ha disfrutado durante su trayectoria, calcula que apenas reuniría tres meses. “No sé lo que es más de una semana de vacaciones”, cuenta en el canal de YouTube de Jaime Gumiel. En el vídeo, su hijo le acompaña durante una jornada de trabajo. Casi 40 años…",
-      "imagen": "https://i.blogs.es/63cf01/portada-mop-1796313952859/1024_2000.jpeg",
+      "titulo": "Kia baja hasta u$s10.000 los precios de sus autos y camionetas 0km en diciembre",
+      "link": "https://www.iprofesional.com/autos/471124-kia-baja-hasta-us10-000-los-precios-de-sus-autos-y-camionetas-0km-en-diciembre",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-04T19:59:00Z",
+      "resumen": "La propuesta incluye desde los SUV chicos hasta la camioneta Tasman. Además, hay financiamientos a tasa 0 por ciento. Las rebajas modelo por modelo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/10/586620.jpg",
       "menciones": 1,
       "fuentes": [
-        "Motorpasión (ES)"
+        "iProfesional"
       ]
     },
     {
-      "titulo": "España convencida de que la única opción es comprar coches chinos cuando los franceses plantan, por 24.000 €, un Made in Spain con 145 CV, etiqueta ECO y 4,7 l/100 km",
-      "link": "https://www.diariomotor.com/noticia/oferta-citroen-c4-hybrid-diciembre-2026/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-03T17:15:44Z",
-      "resumen": "Parece ser que la única opción para tener un coche barato es por medio de los coches chinos. ¿La realidad? Que los franceses siguen ofreciendo, por 24.500 euros , un compacto fabricado en España con etiqueta ECO, 145 CV y un consumo de 4,7 l/100 km. Resulta que Francia sigue ofreciendo coches baratos que son una clara alternativa a los chinos Es una alternativa tanto a los híbridos europeos como…",
-      "imagen": "https://www.diariomotor.com/imagenes/2024/10/Citroen-C4-2025-48-670d0434ecff1.jpg?class=OG",
-      "menciones": 12,
+      "titulo": "La Renault Duster más barata: 115 CV, caja manual, seis airbags y 433 litros de baúl",
+      "link": "https://autotest.com.ar/noticias/la-renault-duster-mas-barata-115-cv-caja-manual-seis-airbags-y-433-litros-de-baul/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-04T19:00:54Z",
+      "resumen": "La Renault Duster de entrada subió en noviembre y quedó en $46.730.000. Mantiene el motor 1.6 de 115 CV, caja manual, tracción delantera, seis airbags y un baúl de 433 litros.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Duster-base-cola.jpg",
+      "menciones": 3,
       "fuentes": [
-        "Diariomotor (ES)"
+        "Autotest"
       ]
     },
     {
-      "titulo": "Un español y un estadounidense están recorriendo el mundo en sus coches. Ambos compiten por cuál es peor para hacerlo",
-      "link": "https://www.motorpasion.com/videos-de-coches/espanol-estadounidense-estan-recorriendo-mundo-sus-coches-ambos-compiten-cual-peor-para-hacerlo",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-03T17:00:25Z",
-      "resumen": "Dar la vuelta al mundo en un coche que dista mucho de ser un overlander y menos una camper. Es el reto que se han marcado tanto el español Fabio Belnome , más conocido como 'Volata di Peluca' , como el estadounidense Keith Sinclair. Entre los dos suman unos 300.000 km y llevan v iajando y viviendo en sus coches desde 2024 . Ambos están ahora en Australia y han unido fuerzas. Y como su aventura es…",
-      "imagen": "https://i.blogs.es/b853da/peor-coche-dar-vuelta-al-mundo/1024_2000.jpeg",
+      "titulo": "Chery lanza la preventa de su nuevo modelo, la versión eléctrica del recordado auto QQ",
+      "link": "https://www.iprofesional.com/autos/471109-autos-chery-lanza-la-preventa-de-la-version-electrica-del-recordado-qq",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-04T18:20:00Z",
+      "resumen": "La china anticipa uno de los lanzamientos claves de 2027. Renovado, tecnológico y rupturista, llega para meterse en un nicho con muchos rivales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631409.jpg",
       "menciones": 1,
       "fuentes": [
-        "Motorpasión (ES)"
+        "iProfesional"
       ]
     },
     {
-      "titulo": "Steven Spielberg, director de 'El diablo sobre ruedas' hace 55 años: \"El casting del camión fue exactamente como el de un actor\"",
-      "link": "https://www.motorpasion.com/cine-tv-juegos/steven-spielberg-director-diablo-ruedas-hace-55-anos-casting-camion-fue-exactamente-como-actor",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-03T16:30:26Z",
-      "resumen": "Hace 55 años dos genios unieron pluma y cámara para crear una obra maestra. Steven Spielberg y Richard Matheson rubricaron 'Duel'. ' El diablo sobre ruedas '. Esta es la historia de ese diablo, un Goliat oxidado y rezumante de aceite . Y del rojo y diminuto David que lo venció en la carretera. El David de la historia es un Plymouth Valiant Signet , de un rojo sangre. El Goliat, un Peterbilt 281…",
-      "imagen": "https://i.blogs.es/59979e/diablo-sobre-ruedas/1024_2000.jpeg",
+      "titulo": "La producción de autos volvió a bajar en noviembre y acumula una caída de 15,7%",
+      "link": "https://eleconomista.com.ar/autos/la-produccion-autos-volvio-bajar-noviembre-acumula-una-caida-157-n100197",
+      "fuente": "El Economista",
+      "fecha": "2026-12-04T17:04:00Z",
+      "resumen": "El reporte de ADEFA del penúltimo mes del año da cuenta de que se fabricaron 31.210 vehículos, un retroceso de casi 23% en relación a octubre. \"El comercio exterior es un pilar estratégico para nuestra industria\", resaltan las terminales.",
+      "imagen": "https://statics.eleconomista.com.ar/2025/02/crop/67aa64c17a2e8__950x512.webp",
       "menciones": 1,
       "fuentes": [
-        "Motorpasión (ES)"
+        "El Economista"
       ]
     }
   ]

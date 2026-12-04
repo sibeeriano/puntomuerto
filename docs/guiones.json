@@ -1,5 +1,11 @@
 [
   {
+    "fecha": "2026-12-04",
+    "rango": "Viernes 4 de diciembre",
+    "esqueleto": "guiones/2026-12-04-esqueleto.json",
+    "guion": null
+  },
+  {
     "fecha": "2026-11-27",
     "rango": "Viernes 27 de noviembre",
     "esqueleto": "guiones/2026-11-27-esqueleto.json",
