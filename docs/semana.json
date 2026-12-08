@@ -1,20 +1,19 @@
 {
-  "actualizado": "2026-12-07T01:29:39Z",
-  "desde": "2026-11-30",
-  "hasta": "2026-12-07",
+  "actualizado": "2026-12-08T02:58:54Z",
+  "desde": "2026-12-01",
+  "hasta": "2026-12-08",
   "destacadas": [
     {
-      "titulo": "Mercedes-Benz Camiones y Buses cumple 5 años y ratifica su apuesta por el país",
-      "link": "https://www.iprofesional.com/autos/471197-mercedes-benz-camiones-y-buses-cumple-5-anos-y-ratifica-su-apuesta-por-el-pais",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-06T11:17:00Z",
-      "resumen": "Con la puesta en marcha del Centro Industrial Zárate, la compañía consolida su estrategia de negocio 360° y celebra 75 años de trayectoria en el país (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631512.jpg",
+      "titulo": "Daimler Truck entrega camiones Mercedes-Benz Zetro",
+      "link": "https://autotest.com.ar/transportes/daimler-truck-camiones-mercedes-benz-zetro/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-07T13:23:45Z",
+      "resumen": "Daimler Truck está suministrando unidades de tractor Mercedes-Benz Zetros capaces de operar fuera de carretera a las Fuerzas Armadas Polacas. Los vehículos son parte del sistema de transporte pesado TRASZKA, que utiliza un Mercedes-Benz Zetros en combinación con un remolque de plataforma baja del fabricante polaco Dobrowolski. Con una capacidad de carga útil de más […]",
+      "imagen": "https://transportemundial.com.ar/wp-content/uploads/2026/12/mercedes-benz-zetros1.jpg",
       "menciones": 4,
       "fuentes": [
         "Autotest",
         "El Economista",
-        "iProfesional",
         "Megautos"
       ]
     },
@@ -25,7 +24,7 @@
       "fecha": "2026-12-05T07:00:44Z",
       "resumen": "Qué estamos haciendo para que l os mejores acontecimientos que se están produciendo en la industria del automóvil, para los que seguimos disfrutando con un buen motor de gasolina, tengan el sabor agridulce del que sabe que esta podría ser la última vez . El Volkswagen Golf R recibiría en 2027 una nueva evolución de su motor de gasolina. El EA888 evo5, del que os hablábamos estos días, combina un…",
       "imagen": "https://www.diariomotor.com/imagenes/2026/12/volkswagen-ea888-evo5-2027-detalles-09-6b1285672000c.jpg?class=OG",
-      "menciones": 6,
+      "menciones": 5,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
@@ -47,26 +46,13 @@
       ]
     },
     {
-      "titulo": "USA planta a Europa y da luz verde a un nuevo V8 con el que perpetuar uno de sus mejores motores gasolina",
-      "link": "https://www.diariomotor.com/noticia/primeros-detalles-nueva-generacion-motor-v8-hemi/",
+      "titulo": "El 4x4 del pueblo cuesta menos de 28.000 euros, tiene 150 CV híbridos, espacio de sobra y altura libre de todoterreno",
+      "link": "https://www.diariomotor.com/noticia/recomendacion-compra-dacia-striker-4x4/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-06T13:00:53Z",
-      "resumen": "Giro dramático de los acontecimientos el que estamos viendo en el grupo Stellantis y más especialmente en su división de fabricantes americanos. Mientras Europa sigue empecinada en electrificarlo todo, Estados Unidos no sólo ha puesto freno a esa idea, sino que acaba de poner en marcha el desarrollo de una nueva generación de motores V8 , y no una cualquiera, sino los legendarios V8 HEMI . La…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/ram-hemi-v8-2027-exterior-17-6b0e7084ecd84.jpg?class=OG",
-      "menciones": 5,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Menos de 12000 dólares: Honda lanzará el SUV más barato y con 502 km de autonomía",
-      "link": "https://autotest.com.ar/noticias/menos-de-12000-dolares-honda-lanzara-el-suv-mas-barato-y-con-502-km-de-autonomia/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-06T11:28:16Z",
-      "resumen": "Honda confirmó el lanzamiento del Alpha, un SUV para el segmento más compacto y que será el primer auto eléctrico de la marca fabricado en India Empezará sus entregas en las próximas semanas en el mercado indio y luego se exportará a Asia y Europa, donde competirá, por ejemplo, contra Peugeot e-2008. El modelo mantiene […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Honda-Alpha.jpg",
-      "menciones": 40,
+      "fecha": "2026-12-07T10:00:08Z",
+      "resumen": "Olvídate de gastar más de 70.000 euros para poner un 4x4 en tu tu garaje y no, no estoy animándote a comprar un coche chino. En el mercado actual Dacia acaba de estrenar uno de los 4x4 más interesantes para comprar , un coche que mezcla lo mejor de los SUV y los familiares , sumándole además capacidades todoterreno y un motor híbrido por menos de 28.000 euros . La gama Dacia 4x4 ya no se ciñe…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/dacia-striker-2026-41-6b1274f76e7d4.jpg?class=OG",
+      "menciones": 31,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -86,16 +72,15 @@
       ]
     },
     {
-      "titulo": "Santa Fe 2027: el 4×4 de 280 CV que Hyundai vende hasta que llegue su propio Bronco",
-      "link": "https://autotest.com.ar/offroad/santa-fe-2027-el-4x4-de-280-cv-que-hyundai-vende-hasta-que-llegue-su-propio-bronco/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-04T15:46:17Z",
-      "resumen": "El Santa Fe 2027 no reemplaza a un todoterreno de bastidor, pero ocupa ese espacio con un SUV familiar de estética aventurera y tracción integral capaz.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/santa-fe-2027-el-4x4-de-280-cv-que-hyund-1200x740-1.jpg",
-      "menciones": 2,
+      "titulo": "Hilux, Ranger y Amarok se renuevan en 2027 y ya tienen fecha de lanzamiento",
+      "link": "https://www.iprofesional.com/autos/471326-hilux-ranger-y-amarok-se-renuevan-cuando-llegan-los-nuevos-modelos",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-07T23:35:00Z",
+      "resumen": "Las tres pick-ups se fabrican en Argentina de manos de Toyota, Ford y Volkswagen. Quién tomará la delantera en la nueva pelea por el liderazgo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/620059.jpg",
+      "menciones": 1,
       "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
+        "iProfesional"
       ]
     },
     {
@@ -108,6 +93,18 @@
       "menciones": 2,
       "fuentes": [
         "Autotest",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Tesla alcanzó los cinco millones de vehículos fabricados en Shanghái",
+      "link": "https://www.megautos.com/tesla-cinco-millones-vehiculos-china/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-07T21:02:46Z",
+      "resumen": "La planta china de Tesla produjo su último millón de unidades en apenas un año. Desde allí exporta los Model 3 y Model Y que recientemente comenzaron a comercializarse en Argentina. La entrada Tesla alcanzó los cinco millones de vehículos fabricados en Shanghái aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/tesla-5-millones-unidades-fabrica-shanghai.jpg",
+      "menciones": 1,
+      "fuentes": [
         "Megautos"
       ]
     },
@@ -125,6 +122,18 @@
       ]
     },
     {
+      "titulo": "BYD Shark, la camioneta híbrida que se anticipó a Hilux y Ranger con su motor híbrido",
+      "link": "https://www.iprofesional.com/autos/470429-byd-shark-como-anda-la-camioneta-china-que-desafia-a-toyota-ford-y-vw",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-07T20:05:00Z",
+      "resumen": "Fue la primera que llegó al mercado con motor híbrido enchufable que ahora sumarán Volkswagen y Ford. Qué ofrece, cuánto sale y dónde anda mejor (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631546.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
       "titulo": "Chevrolet confirmó que lanzará en Argentina un modelo eléctrico hecho en Brasil",
       "link": "https://eleconomista.com.ar/autos/chevrolet-confirmo-lanzara-argentina-modelo-electrico-hecho-brasil-n100158",
       "fuente": "El Economista",
@@ -138,171 +147,156 @@
       ]
     },
     {
-      "titulo": "McLaren demanda por plagio a Gordon Murray, creador del McLaren F1, por rendir homenaje al McLaren F1 con su increíble S1",
-      "link": "https://www.diariomotor.com/noticia/mclaren-demanda-gordon-murray/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-02T17:00:32Z",
-      "resumen": "A principios de los años noventa, McLaren creó el superdeportivo definitivo . El McLaren F1 . Un coche tan bueno, que a día de hoy, no sólo sigue siendo considerado el patrón oro del supercoche moderno , si no que en el mercado secundario, las unidades que salen a la venta superan los 20 millones de dólares de forma rutinaria. Que solo se hayan fabricado 64 unidades de calle puede influir. El…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/08/gordon-murray-s1-2027-30-6a801ad48ff4a.jpg?class=OG",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)",
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Los hombres no la dejaban correr hace casi 100 años. Kay Petre batió tres récords a más de 200 km/h y fue de las primeras en completar las 24 Horas de Le Mans",
-      "link": "https://www.motorpasion.com/clasicos/hombres-no-dejaban-correr-hace-casi-100-anos-kay-petre-batio-tres-records-a-200-km-h-fue-primeras-completar-24-horas-le-mans",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-06T17:30:23Z",
-      "resumen": "El circuito británico de Brooklands abrió sus puertas en 1907 con la norma clara de que solo los hombres podrían competir. Pero encontramos en la historia a mujeres como Elsie Wisdom que pudo probar sus habilidades en el trazado junto a pilotos, en igualdad de condiciones. En este escenario, debemos hablar de otra piloto de carreras -y periodista- que consiguió hacer historia no solo en su primera…",
-      "imagen": "https://i.blogs.es/9413c3/cats/1024_2000.jpeg",
-      "menciones": 2,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Autos eléctricos: ¿cuánta autonomía pierden sus baterías con el paso de los años?",
-      "link": "https://www.megautos.com/autos-electricos-degradacion-baterias-autonomia/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-06T17:04:39Z",
-      "resumen": "Una investigación de la organización británica de consumidores Which?, basada en las respuestas de más de 4.000 propietarios de vehículos eléctricos, revela cuánto disminuye la autonomía después de siete años. Te contamos. La entrada Autos eléctricos: ¿cuánta autonomía pierden sus baterías con el paso de los años? aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/autonomia-auto-electricos-paso-del-tiempo.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Este nuevo SUV compacto llegará en 2027 con 218 CV, sin pedal de embrague, mucho equipamiento y un precio bastante competitivo",
-      "link": "https://www.diariomotor.com/noticia/hongqi-ehs4-detalles/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-02T13:00:35Z",
-      "resumen": "Cada vez son más los usuarios que deciden adquirir en España un vehículo asociado a una motorización con etiqueta CERO con la que esquivar las Zonas de Bajas Emisiones. Entre los próximos lanzamientos está este nuevo todocamino compacto que con 218 CV de potencia y un precio competitivo presumirá de una atractiva carta de presentación. Un único motor por ahora Etiqueta CERO Equipo extenso Diseño…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/11/Hongqi-eHS421-6b01c533eaddf.jpg?class=OG",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Adiós al camión eléctrico. Mercedes tiene la alternativa: “Es más barato que dar servicio a 6 millones de camiones eléctricos”",
-      "link": "https://www.motorpasion.com/observatorio-motorpasion/adios-al-camion-electrico-mercedes-tiene-alternativa-barato-que-dar-servicio-a-6-millones-camiones-electricos",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-06T16:00:21Z",
-      "resumen": "R2 Su CEO, Karin Rådström, defiende que desplegar una red europea de hidrogeneras puede resultar más económico. La electrificación del transporte pesado está costando bastante más que la de los coches por un simple motivo: colocar una batería más grande simplemente, no vale, ni soluciona todos los problemas porque mover camiones de varias toneladas durante cientos de kilómetros exige una…",
-      "imagen": "https://i.blogs.es/ba6d08/portada-mop-1796566451156/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "GWM desafía a Volkswagen con un híbrido de batería 3,64 kWh: no se enchufa nunca",
-      "link": "https://autotest.com.ar/noticias/gwm-desafia-a-volkswagen-con-un-hibrido-de-bateria-3-64-kwh-no-se-enchufa-nunca/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-02T11:11:42Z",
-      "resumen": "Sus 3,64 kWh alcanzan para recuperar energía en frenadas y desaceleraciones, asistir al motor térmico en ciudad y recortar consumos sin que el conductor tenga que cargar un cable.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/gwm-desaf-a-a-volkswagen-con-un-h-brido-1200x740-1.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Ainoa Blasco, camionera en España: “Es una vergüenza, se cobran 2.000 euros por una jornada de 12 horas”",
-      "link": "https://www.motorpasion.com/videos-de-coches/ainoa-blasco-camionera-espana-verguenza-se-cobran-2-000-euros-jornada-12-horas",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-06T15:00:23Z",
-      "resumen": "Hay ciertos trabajos que pueden parecer ciertamente sencillos desde fuera, hasta que a alguien le da por contar lo que ocurre cuando termina la jornada; por ejemplo, conducir un camión. No es solo pasar horas al volante: cumplir horarios, encontrar dónde descansar y convivir con la dificultad de estar lejos de casa son algunas de las circunstancias que marcan la vida de miles de transportistas.…",
-      "imagen": "https://i.blogs.es/942c6c/portada-mop-1796567279462/1024_2000.jpeg",
-      "menciones": 2,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Max Verstappen evita la primera victoria del año de Oscar Piastri con un adelantamiento en la penúltima vuelta",
-      "link": "https://www.motorpasion.com/formula1/max-verstappen-evita-primera-victoria-ano-oscar-piastri-adelantamiento-penultima-vuelta",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-06T14:55:56Z",
-      "resumen": "Max Verstappen ha despedido la temporada 2026 de Fórmula 1 con otra exhibición . El piloto holandés ha ganado una carrera que parecía imposible cuando rodaba quinto con problemas de neumáticos, pero en la que ha terminado adelantando en la penúltima vuelta a Oscar Piastri después de una remontada espectacular. Aún así, McLaren ha conseguido rescatar la tercera posición del mundial de constructores…",
-      "imagen": "https://i.blogs.es/e3e2eb/verstappen-abu-dabi-f1-2026/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "BYD renovará el Dolphin con dos motores, más de 200 CV y pantalla de 12.8 pulgadas",
-      "link": "https://autotest.com.ar/noticias/byd-renovara-el-dolphin-con-dos-motores-mas-de-200-cv-y-pantalla-de-12-8-pulgadas/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-06T14:26:56Z",
-      "resumen": "BYD continúa ampliando su presencia en Sudamérica y presentó uno de los modelos que podrían convertirse en protagonistas de cara a lo que viene: el nuevo Dolphin GT DM-i, un hatch híbrido enchufable que será fabricado en el complejo industrial de Camaçari, en el estado brasileño de Bahía. A pesar de compartir denominación con el […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-BYD-Dolphin-GT.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "El Renault 4 de 2026 es un sencillo urbano con altura de todocamino y motor híbrido, no un coche eléctrico",
-      "link": "https://www.diariomotor.com/noticia/dacia-sandero-stepway-es-renault-4-2026/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-06T14:00:19Z",
-      "resumen": "Coches como el Citroën 2CV o el Renault 4 han dejado perpetrado un legado en la memoria de los europeos en los que ambos modelos reposan como coches que fueron fiables y familiares obligados a lidiar con todo tipo de uso, incluyendo salidas a campo debido a que, por entonces, gran parte de la vida de los europeos se daba en el ámbito rural. Hoy en día la vida de los europeos ha cambiado mucho y…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/El-Concepto-del-Sandero-Stepway-es-el-mismo-que-el-del-Renault-4-clasico-salvando-los-anos-6b114ce7a155f.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Fiat comenzó a fabricar el Argo X que llegará a Argentina",
-      "link": "https://www.megautos.com/fiat-argo-x-produccion-brasil/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-06T13:47:23Z",
-      "resumen": "El nuevo modelo de la marca italiana ya es producido en la planta brasileña de Betim, donde estrena una nueva plataforma. Será lanzado durante diciembre en Brasil y llegará al mercado argentino en 2027. La entrada Fiat comenzó a fabricar el Argo X que llegará a Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/a-pontadalinha-argox-jpg-01.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Fiat arranca a producir el Argo X, un modelo que marcará un quiebre en su historia",
-      "link": "https://www.iprofesional.com/autos/471205-argo-x-como-es-el-modelo-que-marcara-un-quiebre-en-la-gama-de-fiat",
+      "titulo": "Cómo es la nueva moto Kawasaki KLX230 que cuesta menos de $9 millones",
+      "link": "https://www.iprofesional.com/autos/471320-como-es-la-nueva-moto-kawasaki-klx230-que-cuesta-menos-de-9-millones",
       "fuente": "iProfesional",
-      "fecha": "2026-12-06T13:46:00Z",
-      "resumen": "La marca comenzó a fabricarlo en Brasil. Basado en el Grande Panda europeo, tiene elementos propios de una nueva identidad para la región (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/629678.jpg",
+      "fecha": "2026-12-07T19:30:00Z",
+      "resumen": "La moto combina capacidades off-road, agilidad y facilidad de manejo, e incorpora ABS delantero desconectable diferentes superficies (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631574.jpg",
       "menciones": 1,
       "fuentes": [
         "iProfesional"
       ]
     },
     {
-      "titulo": "En Castilla y León ya hay más conductores positivos por drogas que por alcohol. Y es un reflejo de lo que pasa en el resto de España",
-      "link": "https://www.motorpasion.com/seguridad/castilla-leon-hay-conductores-positivos-drogas-que-alcohol-reflejo-que-pasa-resto-espana",
+      "titulo": "Dani Pedrosa, ex piloto de MotoGP: \"Siempre me enfrentaba a mis problemas, no buscaba evitarlos sino ir de cara\"",
+      "link": "https://www.motorpasion.com/motos/dani-pedrosa-ex-piloto-motogp-siempre-me-enfrentaba-a-mis-problemas-no-buscaba-evitarlos-sino-ir-cara",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-06T13:38:17Z",
-      "resumen": "Curiosa paradoja la que se da en Castilla y León, donde las sanciones por presencia de drogas entre los conductores ya superan a las impuestas por los positivos en alcohol. Y aunque en el conjunto de España todavía no se ha producido ese cambio, la distancia entre ambas infracciones se está reduciendo. La lectura es evidente: cada vez más gente conduce drogada al volante , más que alcoholizada. En…",
-      "imagen": "https://i.blogs.es/705503/portada-mop-1796563559067/1024_2000.jpeg",
+      "fecha": "2026-12-07T19:02:20Z",
+      "resumen": "Marc Márquez conmocionó al mundo del motociclismo con el anuncio de su retirada en Valencia , pero no ha sido el único: otra leyenda española también hizo público en el último GP de la temporada 2026 que colgaba definitivamente el mono . Nada menos que Dani Pedrosa , precisamente compañero de equipo del de Cervera en Honda. De técnica milimétrica y que plantó cara a colosos como Valentino Rossi,…",
+      "imagen": "https://i.blogs.es/9174b6/dani-pedrosa-lo-intente-todo-02/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Honda prepara una nueva generación de la HR-V con motor híbrido",
-      "link": "https://www.megautos.com/honda-hr-v-2028-nueva-generacion-hibrida/",
+      "titulo": "Desembarca una marca china de vehículos comerciales eléctricos: qué modelos traerá al país",
+      "link": "https://www.iprofesional.com/autos/471311-desembarca-una-marca-china-de-vehiculos-comerciales-electricos-que-modelos-traera-al-pais",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-07T18:21:00Z",
+      "resumen": "Su llegada se produce en un contexto de fuerte crecimiento de las marcas chinas dentro de la industria local. La importa el Grupo Tolosa (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631614.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "La vez que Sargento, uno de los coches de 'Cars', tuvo que ser retirado del mercado por contener un metal tóxico: 253.000 niños tenían uno",
+      "link": "https://www.motorpasion.com/cine-tv-juegos/vez-que-sargento-uno-coches-cars-tuvo-que-ser-retirado-mercado-contener-metal-toxico-253-000-ninos-tenian-uno",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-07T17:00:30Z",
+      "resumen": "En la historia de los juguetes hay un capítulo oscuro y absolutamente fascinante: el de los juguetes retirados del mercado por su nivel de peligrosidad . Cuando tienes cierta edad (ejem) te vas enterando de que una buena parte de esos regalos que recibiste en navidad pertenecieron a ese club (digamos una Barbie con patines que podían provocar un incendio, un hada voladora que podía sacarte un ojo,…",
+      "imagen": "https://i.blogs.es/dad2f3/portada-mop-1796307415970/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "La Segunda Guerra Mundial dejó a Renault en Ruinas. Su salvación fue un hombre al que no le interesaban los coches (y murió antes de ver su éxito)",
+      "link": "https://www.motorpasion.com/renault/segunda-guerra-mundial-dejo-a-renault-ruinas-su-salvacion-fue-hombre-al-que-no-le-interesaban-coches-murio-antes-ver-su-exito",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-07T16:30:22Z",
+      "resumen": "Pierre Lefaucheux no le sonará de nada a muchos de nosotros. Y sin embargo tiene su hueco en la Historia del Automóvil , pues inició el ascenso imparable que ha conocido Renault hasta la fecha y, más tristemente, experimentó en persona la importancia de tener el equipaje en el maletero y no suelto en el habitáculo . Ocurrió el 11 de febrero de 1955, cuando decidió viajar en coche y no en tren como…",
+      "imagen": "https://i.blogs.es/1f0e5e/1366_2000/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Toyota evalúa la llegada del SUV eléctrico bZ3X a la región",
+      "link": "https://www.megautos.com/toyota-bz3x-suv-electrico-sudamerica/",
       "fuente": "Megautos",
-      "fecha": "2026-12-06T13:20:54Z",
-      "resumen": "El SUV de la marca japonesa estrenaría una plataforma y una motorización híbrida capaz de funcionar con nafta o etanol. Su producción en Brasil comenzaría entre fines de 2027 y principios de 2028. La entrada Honda prepara una nueva generación de la HR-V con motor híbrido aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2025/07/fullsize-HR-V-EXL-2026-Estática-4_0.jpg",
+      "fecha": "2026-12-07T16:26:52Z",
+      "resumen": "Desarrollado en China junto con GAC, el modelo tiene dimensiones similares a las del Corolla Cross y ofrece hasta 610 kms de autonomía. Toyota estudia su desembarco en Brasil, mientras que en Argentina ya comercializa el bZ4X. La entrada Toyota evalúa la llegada del SUV eléctrico bZ3X a la región aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/20240425_01_06.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "He hecho más de 3.000 km con un coche chino y no, no se ha roto (+vídeo)",
+      "link": "https://www.diariomotor.com/noticia/prueba-jaecoo-7-shs/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-07T16:16:47Z",
+      "resumen": "Hoy en día basta con decir «coche chino» para que surjan las polémicas, los prejuicios y, obviamente, la pregunta del millón: «¿Cuánto va a tardar en romperse?». Por desgracia, no tengo una bola mágica ni cesiones eternas para responder a esa pregunta. Lo que sí que tengo claro es que ningún fabricante está exento de hacer malos coches y que yo, después de haber hecho más de 3.000 km con un Jaecoo…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/10/Jaecoo-7-SHSP3-6ac3a1f9d1bee.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "4 motores y 219 CV: Mazda renueva un SUV mediano para competir contra Honda CR-V",
+      "link": "https://autotest.com.ar/noticias/4-motores-y-219-cv-mazda-renueva-un-suv-mediano-para-competir-contra-honda-cr-v/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-07T15:04:00Z",
+      "resumen": "Mazda renovó el CX-50 Hybrid para competir contra Honda CR-V, Toyota RAV4 y Nissan X-Trail y escalar posiciones en un segmento en el que se encuentra relegada. Con cambios en diferentes facetas, apunta a bajar el consumo sin cargar la batería en un enchufe y cuenta con un total de cuatro motores y hasta 219 […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Mazda-CX-5.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Vive viajando en camper desde 2018 y sus cuentas demuestran que merece la pena: “En dos meses gasto lo que otros pagan de alquiler”",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/vive-viajando-camper-2018-sus-cuentas-demuestran-que-merece-pena-dos-meses-gasto-que-otros-pagan-alquiler",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-07T15:00:22Z",
+      "resumen": "En España pagar un alquiler se ha convertido en uno de los mayores gastos para muchas familias y casos como el de Ana son la prueba. Por eso, cada vez hay más personas que se plantean alternativas para reducir sus costes, aunque algunas impliquen cambiar radicalmente de estilo de vida, como ha hecho Íñigo Mendia . A través de su canal de YouTube, Viajando Simple , el creador de contenido acaba de…",
+      "imagen": "https://i.blogs.es/5b7165/portada-mop-1796654713655/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Manejamos la moto Royal Enfield Classic 650 durante 500 km y este es nuestro veredicto",
+      "link": "https://www.iprofesional.com/autos/470530-manejamos-la-moto-royal-enfield-classic-650-vale-la-pena",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-07T14:41:00Z",
+      "resumen": "La integrante de la familia bicilíndrica apuesta al puro metal, el cromo y la nobleza mecánica. La probamos tanto en el tránsito urbano como en ruta (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631078.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "China ya tiene listo el diseño del CR450 tras 600.000 km de pruebas. Pretende ser el tren de alta velocidad más rápido del mundo",
+      "link": "https://www.motorpasion.com/futuro-movimiento/china-termina-diseno-tren-rapido-mundo-alcanza-velocidad-maxima-453-km-h",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-07T14:10:00Z",
+      "resumen": "Mientras el tren de alta velocidad pasa por su peor momento en España tras los accidentes de Urda y Adamuz, la falta de mantenimiento y los ya habituales retrasos y averías, en China sucede todo lo contrario. Además de construir más de 50.000 km de tren de alta velocidad en menos de 20 años , el país asiático tiene los trenes de alta velocidad más punteros del mundo. Uno de ellos es el CR450 : es…",
+      "imagen": "https://i.blogs.es/2bc6e4/cr450-china-2/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Se lanza un nuevo SUV chino: 3 motores, 870 CV, 1560 km de autonomía y pantalla de 17.3 pulgadas",
+      "link": "https://autotest.com.ar/noticias/se-lanza-un-nuevo-suv-chino-3-motores-870-cv-1560-km-de-autonomia-y-pantalla-de-17-3-pulgadas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-07T13:54:59Z",
+      "resumen": "Geely comenzará a vender el nuevo Galaxy M8 desde el 9 de diciembre con cinco asientos, 5205 mm de largo y una versión tope que entrega 870 CV. El SUV grande de la compañía china llega como una alternativa de mayor capacidad frente al M9 de seis plazas, modelo que ya alcanzó varios mercados fuera […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/geely-galaxy-m82.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Un SUV de origen chino fue el auto más vendido de España en noviembre",
+      "link": "https://www.megautos.com/autos-mas-vendido-espana-noviembre-2026/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-07T13:29:19Z",
+      "resumen": "El MG ZS desplazó al Dacia Sandero del primer puesto del ranking de patentamientos español, con un crecimiento interanual del 129%. Se ofrece con motorizaciones naftera e híbrida y precios promocionales desde 14.990 euros. La entrada Un SUV de origen chino fue el auto más vendido de España en noviembre aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/autos-mas-vendidos-espana-noviembre-2026.jpg",
       "menciones": 1,
       "fuentes": [
         "Megautos"
