@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-08T06:33:09Z",
-  "desde": "2026-12-01",
-  "hasta": "2026-12-08",
+  "actualizado": "2026-12-09T00:06:00Z",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-09",
   "destacadas": [
     {
       "titulo": "Daimler Truck entrega camiones Mercedes-Benz Zetro",
@@ -32,6 +32,19 @@
       ]
     },
     {
+      "titulo": "Superior a Corolla Cross: Toyota lanza un SUV con 8 asientos, 248 CV y pantalla de 12.3 pulgadas",
+      "link": "https://autotest.com.ar/noticias/superior-a-corolla-cross-toyota-lanza-un-suv-con-8-asientos-248-cv-y-pantalla-de-12-3-pulgadas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-08T14:00:57Z",
+      "resumen": "La SUV familiar reemplaza a la Highlander convencional en México y se ofrece con mecánica híbrida, hasta ocho plazas y tracción AWD.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nueva-Toyota-Grand-Highlander.jpg",
+      "menciones": 20,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
       "titulo": "Con la presencia de Milei, Toyota inició la producción de la Nueva Hilux",
       "link": "https://eleconomista.com.ar/autos/con-presencia-milei-toyota-inicio-produccion-nueva-hilux-n100162",
       "fuente": "El Economista",
@@ -43,19 +56,6 @@
         "Autotest",
         "El Economista",
         "iProfesional"
-      ]
-    },
-    {
-      "titulo": "El 4x4 del pueblo cuesta menos de 28.000 euros, tiene 150 CV híbridos, espacio de sobra y altura libre de todoterreno",
-      "link": "https://www.diariomotor.com/noticia/recomendacion-compra-dacia-striker-4x4/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-07T10:00:08Z",
-      "resumen": "Olvídate de gastar más de 70.000 euros para poner un 4x4 en tu tu garaje y no, no estoy animándote a comprar un coche chino. En el mercado actual Dacia acaba de estrenar uno de los 4x4 más interesantes para comprar , un coche que mezcla lo mejor de los SUV y los familiares , sumándole además capacidades todoterreno y un motor híbrido por menos de 28.000 euros . La gama Dacia 4x4 ya no se ciñe…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/dacia-striker-2026-41-6b1274f76e7d4.jpg?class=OG",
-      "menciones": 31,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
       ]
     },
     {
@@ -72,234 +72,231 @@
       ]
     },
     {
-      "titulo": "Más imágenes del Ford Bronco Basecamp, que no es un todoterreno, sino un todocamino-camper con un brillante motor híbrido",
-      "link": "https://www.diariomotor.com/noticia/ford-bronco-base-camp-llegada-australia/",
+      "titulo": "Todo sobre el Fiat Argo X: versiones, motores, equipamiento y precios",
+      "link": "https://www.megautos.com/fiat-argo-x-versiones-precios/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-08T18:01:06Z",
+      "resumen": "El nuevo hatchback de fabricación brasileña, que llegará a Argentina en 2027, inaugura una nueva etapa para la marca italiana. Está disponible en su país de origen con tres versiones, dos motores y una variante híbrida. La entrada Todo sobre el Fiat Argo X: versiones, motores, equipamiento y precios aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/fiat-argo-x-audace-t200-0005.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Ni colchones hinchables ni camperizaciones caras: este colchón plegable de 120 euros convierte en camper una Berlingo o un coche",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/colchones-hinchables-camperizaciones-caras-este-colchon-plegable-120-euros-convierte-camper-berlingo-coche",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-08T17:00:21Z",
+      "resumen": "Convertir el coche o una furgoneta pequeña en camper con cama es posible gracias a múltiples soluciones, pero unas son más cómodas que otras. Sirve de ejemplo el colchón hinchable de LIDL para los asientos traseros, pero si buscamos algo más firme y cómodo, la mejor opción son los colchones plegables . De espuma o incluso viscoelásticos, se pliegan en tres partes, para luego extenderse y…",
+      "imagen": "https://i.blogs.es/1b06ba/colchon-plegable-pokar-coche-camping-02/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Chery prepara la expansión internacional de Luxeed, su marca de lujo",
+      "link": "https://www.megautos.com/chery-luxeed-marca-lujo/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-08T16:48:21Z",
+      "resumen": "Desarrollada junto con Huawei, la marca alcanzó las 200.000 unidades entregadas en China y prepara su desembarco internacional con un SUV eléctrico y una minivan de autonomía extendida. La entrada Chery prepara la expansión internacional de Luxeed, su marca de lujo aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/luxeed-stormax-delantera.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "ABBA necesitaba a un batería, así que terminó pagando las carreras a un piloto sueco. Terminó en la F1 y ganando títulos de camiones",
+      "link": "https://www.motorpasion.com/formula1/abba-necesitaba-a-bateria-asi-que-termino-pagando-carreras-a-piloto-sueco-termino-f1-ganando-titulos-camiones",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-08T16:30:23Z",
+      "resumen": "Si dicen que la Fórmula 1 es el gran circo no es por nada. Todo el mundo tiene cabida en la máxima categoría del automovilismo, incluso los músicos. Una de las historias más curiosas de la historia de la Fórmula 1 la protagonizó el sueco Slim Borgudd (1946 - 2023), quien llegó a la categoría ni más ni menos que siendo el batería de ABBA . Todo convergió en la temporada 1981. Borgudd era un…",
+      "imagen": "https://i.blogs.es/24d881/abba/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Es la moto campera low-cost más llamativa, una todoterreno de 220cc muy equipada que además de barata, gasta solo 2,0 L/100",
+      "link": "https://www.diariomotor.com/noticia/letbe-flygon-220-oferta-dic/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-08T06:00:39Z",
-      "resumen": "Cuando Ford confirmó el pasado mes de septiembre que el Bronco Basecamp saldría de China , en España rápidamente saltó la alarma. Sin embargo, los destinos confirmados por ahora son Australia y Nueva Zelanda, y Ford dejó en el aire buena parte de la información sobre su lanzamiento. Ahora la marca ha arrojado un poco más de luz sobre las versiones destinadas a la comercialización internacional. Ha…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Ford-Bronco-Basecamp-6b1004a59f0f0.jpg?class=OG",
+      "fecha": "2026-12-08T16:16:44Z",
+      "resumen": "No todo el mundo necesita una trail de 200 kilos, 100 CV y un precio que obliga a pedir financiación hasta para los guantes. Hay motos mucho más modestas que sirven perfectamente para ir al trabajo, escaparse el fin de semana y meterse por alguna pista sin sufrir demasiado. Y lo mejor es que algunas vienen tan equipadas que dejan en evidencia a modelos bastante más caros. Consumo muy ajustado…",
+      "imagen": "https://www.diariomotor.com/imagenes/2025/10/Letbe-flygon-125-3300e_19-68ef5071925d9.jpg?class=OG",
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "¿Puede el conductor de un autobús obligarte a ponerte el cinturón? Sí, y la multa de 200 euros la pagarías tú si no lo haces",
-      "link": "https://www.motorpasion.com/revision/puede-conductor-autobus-obligarte-a-ponerte-cinturon-multa-200-euros-pagarias-tu-no-haces",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-08T05:02:29Z",
-      "resumen": "\" El cinturón es obligatorio y más en estos días que igual salimos volando. No tengo problema en parar y llamar a la Guardia Civil si alguien no lo lleva, vosotros llegáis tarde y a mí me pagan horas extra\". Así de categórico se mostró un conductor de autobús de línea de la compañía Alsa, que se hizo viral en Twitter (hoy X). Y la duda vuelve cada vez que nos subimos a un autobús. Pero más allá de…",
-      "imagen": "https://i.blogs.es/9317c5/autos-luarca-sa/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Hilux, Ranger y Amarok se renuevan en 2027 y ya tienen fecha de lanzamiento",
-      "link": "https://www.iprofesional.com/autos/471326-hilux-ranger-y-amarok-se-renuevan-cuando-llegan-los-nuevos-modelos",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-07T23:35:00Z",
-      "resumen": "Las tres pick-ups se fabrican en Argentina de manos de Toyota, Ford y Volkswagen. Quién tomará la delantera en la nueva pelea por el liderazgo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/620059.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Chevrolet Joy EV: el nuevo eléctrico que llegará en 2027",
-      "link": "https://www.megautos.com/chevrolet-joy-ev/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-03T17:08:16Z",
-      "resumen": "La marca confirmó que fabricará en Brasil un hatchback que recuperará una denominación conocida. En qué modelo está basado. Primeras imágenes exteriores. La entrada Chevrolet Joy EV: el nuevo eléctrico que llegará en 2027 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/DSC04431.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Tesla alcanzó los cinco millones de vehículos fabricados en Shanghái",
-      "link": "https://www.megautos.com/tesla-cinco-millones-vehiculos-china/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-07T21:02:46Z",
-      "resumen": "La planta china de Tesla produjo su último millón de unidades en apenas un año. Desde allí exporta los Model 3 y Model Y que recientemente comenzaron a comercializarse en Argentina. La entrada Tesla alcanzó los cinco millones de vehículos fabricados en Shanghái aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/tesla-5-millones-unidades-fabrica-shanghai.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Ford aumentó el precio de la Territory: cuánto cuesta cada versión en diciembre 2026",
-      "link": "https://autotest.com.ar/noticias/ford-aumento-el-precio-de-la-territory-cuanto-cuesta-cada-version-en-diciembre-2026/",
+      "titulo": "La pick up que vuelve con motor V8 y 788 CV para enfrentar a Ford y Chevrolet",
+      "link": "https://autotest.com.ar/noticias/la-pick-up-que-vuelve-con-motor-v8-y-788-cv-para-enfrentar-a-ford-y-chevrolet/",
       "fuente": "Autotest",
-      "fecha": "2026-12-03T17:00:20Z",
-      "resumen": "Ford actualizó los precios de la Territory en Argentina, destacando la versión Trend Híbrida con 245 CV a $52.834.440. La gama llega hasta los $61.458.500 de la Platinum.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Territory-Platinum-trasera.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "BYD Shark, la camioneta híbrida que se anticipó a Hilux y Ranger con su motor híbrido",
-      "link": "https://www.iprofesional.com/autos/470429-byd-shark-como-anda-la-camioneta-china-que-desafia-a-toyota-ford-y-vw",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-07T20:05:00Z",
-      "resumen": "Fue la primera que llegó al mercado con motor híbrido enchufable que ahora sumarán Volkswagen y Ford. Qué ofrece, cuánto sale y dónde anda mejor (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631546.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Chevrolet confirmó que lanzará en Argentina un modelo eléctrico hecho en Brasil",
-      "link": "https://eleconomista.com.ar/autos/chevrolet-confirmo-lanzara-argentina-modelo-electrico-hecho-brasil-n100158",
-      "fuente": "El Economista",
-      "fecha": "2026-12-03T15:50:00Z",
-      "resumen": "Se trata del Joy EV, un hatchback compacto enchufable de cinco plazas. Se sumará al Captiva PHEV y al Spark EUV, ambos -por ahora- importados desde China. Además, GM adelantó que prepara 30 lanzamientos en América del Sur hasta 2030.",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b118f4b99709__950x512.webp",
-      "menciones": 2,
-      "fuentes": [
-        "El Economista",
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Cómo es la nueva moto Kawasaki KLX230 que cuesta menos de $9 millones",
-      "link": "https://www.iprofesional.com/autos/471320-como-es-la-nueva-moto-kawasaki-klx230-que-cuesta-menos-de-9-millones",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-07T19:30:00Z",
-      "resumen": "La moto combina capacidades off-road, agilidad y facilidad de manejo, e incorpora ABS delantero desconectable diferentes superficies (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631574.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Dani Pedrosa, ex piloto de MotoGP: \"Siempre me enfrentaba a mis problemas, no buscaba evitarlos sino ir de cara\"",
-      "link": "https://www.motorpasion.com/motos/dani-pedrosa-ex-piloto-motogp-siempre-me-enfrentaba-a-mis-problemas-no-buscaba-evitarlos-sino-ir-cara",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-07T19:02:20Z",
-      "resumen": "Marc Márquez conmocionó al mundo del motociclismo con el anuncio de su retirada en Valencia , pero no ha sido el único: otra leyenda española también hizo público en el último GP de la temporada 2026 que colgaba definitivamente el mono . Nada menos que Dani Pedrosa , precisamente compañero de equipo del de Cervera en Honda. De técnica milimétrica y que plantó cara a colosos como Valentino Rossi,…",
-      "imagen": "https://i.blogs.es/9174b6/dani-pedrosa-lo-intente-todo-02/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Desembarca una marca china de vehículos comerciales eléctricos: qué modelos traerá al país",
-      "link": "https://www.iprofesional.com/autos/471311-desembarca-una-marca-china-de-vehiculos-comerciales-electricos-que-modelos-traera-al-pais",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-07T18:21:00Z",
-      "resumen": "Su llegada se produce en un contexto de fuerte crecimiento de las marcas chinas dentro de la industria local. La importa el Grupo Tolosa (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631614.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "La vez que Sargento, uno de los coches de 'Cars', tuvo que ser retirado del mercado por contener un metal tóxico: 253.000 niños tenían uno",
-      "link": "https://www.motorpasion.com/cine-tv-juegos/vez-que-sargento-uno-coches-cars-tuvo-que-ser-retirado-mercado-contener-metal-toxico-253-000-ninos-tenian-uno",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-07T17:00:30Z",
-      "resumen": "En la historia de los juguetes hay un capítulo oscuro y absolutamente fascinante: el de los juguetes retirados del mercado por su nivel de peligrosidad . Cuando tienes cierta edad (ejem) te vas enterando de que una buena parte de esos regalos que recibiste en navidad pertenecieron a ese club (digamos una Barbie con patines que podían provocar un incendio, un hada voladora que podía sacarte un ojo,…",
-      "imagen": "https://i.blogs.es/dad2f3/portada-mop-1796307415970/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "La Segunda Guerra Mundial dejó a Renault en Ruinas. Su salvación fue un hombre al que no le interesaban los coches (y murió antes de ver su éxito)",
-      "link": "https://www.motorpasion.com/renault/segunda-guerra-mundial-dejo-a-renault-ruinas-su-salvacion-fue-hombre-al-que-no-le-interesaban-coches-murio-antes-ver-su-exito",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-07T16:30:22Z",
-      "resumen": "Pierre Lefaucheux no le sonará de nada a muchos de nosotros. Y sin embargo tiene su hueco en la Historia del Automóvil , pues inició el ascenso imparable que ha conocido Renault hasta la fecha y, más tristemente, experimentó en persona la importancia de tener el equipaje en el maletero y no suelto en el habitáculo . Ocurrió el 11 de febrero de 1955, cuando decidió viajar en coche y no en tren como…",
-      "imagen": "https://i.blogs.es/1f0e5e/1366_2000/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Toyota evalúa la llegada del SUV eléctrico bZ3X a la región",
-      "link": "https://www.megautos.com/toyota-bz3x-suv-electrico-sudamerica/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-07T16:26:52Z",
-      "resumen": "Desarrollado en China junto con GAC, el modelo tiene dimensiones similares a las del Corolla Cross y ofrece hasta 610 kms de autonomía. Toyota estudia su desembarco en Brasil, mientras que en Argentina ya comercializa el bZ4X. La entrada Toyota evalúa la llegada del SUV eléctrico bZ3X a la región aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/20240425_01_06.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "He hecho más de 3.000 km con un coche chino y no, no se ha roto (+vídeo)",
-      "link": "https://www.diariomotor.com/noticia/prueba-jaecoo-7-shs/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-07T16:16:47Z",
-      "resumen": "Hoy en día basta con decir «coche chino» para que surjan las polémicas, los prejuicios y, obviamente, la pregunta del millón: «¿Cuánto va a tardar en romperse?». Por desgracia, no tengo una bola mágica ni cesiones eternas para responder a esa pregunta. Lo que sí que tengo claro es que ningún fabricante está exento de hacer malos coches y que yo, después de haber hecho más de 3.000 km con un Jaecoo…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/10/Jaecoo-7-SHSP3-6ac3a1f9d1bee.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "4 motores y 219 CV: Mazda renueva un SUV mediano para competir contra Honda CR-V",
-      "link": "https://autotest.com.ar/noticias/4-motores-y-219-cv-mazda-renueva-un-suv-mediano-para-competir-contra-honda-cr-v/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-07T15:04:00Z",
-      "resumen": "Mazda renovó el CX-50 Hybrid para competir contra Honda CR-V, Toyota RAV4 y Nissan X-Trail y escalar posiciones en un segmento en el que se encuentra relegada. Con cambios en diferentes facetas, apunta a bajar el consumo sin cargar la batería en un enchufe y cuenta con un total de cuatro motores y hasta 219 […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Mazda-CX-5.jpg",
+      "fecha": "2026-12-08T15:24:46Z",
+      "resumen": "RAM confirmó el regreso de la 1500 SRT TRX 2027 a México con 788 CV y 922 Nm, lo que la convierte en la pick up full-fize más potente para enfrentar a Ford F-150 y Chevrolet Silverado 1500. Así, lo más importante es el motor HEMI V8 de 6.2 litros supercargado, pero hay mucho más. […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ram-1500-srt-trx-20273.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Vive viajando en camper desde 2018 y sus cuentas demuestran que merece la pena: “En dos meses gasto lo que otros pagan de alquiler”",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/vive-viajando-camper-2018-sus-cuentas-demuestran-que-merece-pena-dos-meses-gasto-que-otros-pagan-alquiler",
+      "titulo": "No es Versa ni Sentra: Nissan presentó un nuevo sedán con motor biturbo y 400 CV",
+      "link": "https://autotest.com.ar/noticias/no-es-versa-ni-sentra-nissan-presento-un-nuevo-sedan-con-motor-biturbo-y-400-cv/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-08T14:32:16Z",
+      "resumen": "Nissan presentó el nuevo Skyle, un sedán con hasta 400 CV y más sofisticado que Versa y Sentra que ya salió camuflado a la pista en el marco del Nismo Festival 2026 realizado en el circuito Fuji Speedway de Japón. El encargado de manejarlo fue Ivan Espinosa, CEO global de la compañía. La aparición tomó […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-Skyline-2027.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "El Lucid Gravity batió un récord de autonomía: más de 1.000 km con una carga",
+      "link": "https://www.megautos.com/lucid-gravity-record-autonomia-electrica/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-08T14:01:06Z",
+      "resumen": "El SUV eléctrico de siete plazas y 839 CV de potencia ingresó al libro Guinness de los récords tras recorrer 1.002,98 kilómetros por rutas francesas sin recargar su batería. La entrada El Lucid Gravity batió un récord de autonomía: más de 1.000 km con una carga aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/LM26_Guinness-World-Records-Title_Lucid-Gravity_8.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Sir Jackie Stewart, líder de la seguridad en el motor: \"No hay nada heroico en morir atrapado en un coche envuelto en llamas por falta de una barrera\"",
+      "link": "https://www.motorpasion.com/formula1/sir-jackie-stewart-lider-seguridad-motor-no-hay-nada-heroico-morir-atrapado-coche-envuelto-llamas-falta-barrera",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-07T15:00:22Z",
-      "resumen": "En España pagar un alquiler se ha convertido en uno de los mayores gastos para muchas familias y casos como el de Ana son la prueba. Por eso, cada vez hay más personas que se plantean alternativas para reducir sus costes, aunque algunas impliquen cambiar radicalmente de estilo de vida, como ha hecho Íñigo Mendia . A través de su canal de YouTube, Viajando Simple , el creador de contenido acaba de…",
-      "imagen": "https://i.blogs.es/5b7165/portada-mop-1796654713655/1024_2000.jpeg",
+      "fecha": "2026-12-08T14:00:29Z",
+      "resumen": "Le llamaban \"el Escocés Volador\". Sir Jackie Stewart consiguió pasar a la historia de las automovilismo no solo por su destreza al volante (conquistó tres títulos mundiales en 1969, 1971 y 1973): no asumió como algo inevitable ver morir a colegas en los circuitos: \"Estábamos compitiendo en circuitos donde no había barreras frente a los boxes, y el combustible era tirado en los bidones en el pit…",
+      "imagen": "https://i.blogs.es/9581b2/portada-mop-1796386393270/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Manejamos la moto Royal Enfield Classic 650 durante 500 km y este es nuestro veredicto",
-      "link": "https://www.iprofesional.com/autos/470530-manejamos-la-moto-royal-enfield-classic-650-vale-la-pena",
+      "titulo": "El cupo de autos híbridos y eléctricos 2027 será un filtro para muchas marcas chinas",
+      "link": "https://www.iprofesional.com/autos/471391-cupo-de-autos-hibridos-y-electricos-2027-sera-un-filtro-para-muchas-marcas-chinas",
       "fuente": "iProfesional",
-      "fecha": "2026-12-07T14:41:00Z",
-      "resumen": "La integrante de la familia bicilíndrica apuesta al puro metal, el cromo y la nobleza mecánica. La probamos tanto en el tránsito urbano como en ruta (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631078.jpg",
+      "fecha": "2026-12-08T13:39:00Z",
+      "resumen": "El nuevo esquema para el ingreso de autos impulsados por energías alternativas genera tensiones inéditas y altera las estrategias de varias terminales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/06/597450.jpg",
       "menciones": 1,
       "fuentes": [
         "iProfesional"
       ]
     },
     {
-      "titulo": "China ya tiene listo el diseño del CR450 tras 600.000 km de pruebas. Pretende ser el tren de alta velocidad más rápido del mundo",
-      "link": "https://www.motorpasion.com/futuro-movimiento/china-termina-diseno-tren-rapido-mundo-alcanza-velocidad-maxima-453-km-h",
+      "titulo": "Ford Territory es el SUV más vendido del año y prepara nuevas versiones para 2027",
+      "link": "https://www.iprofesional.com/autos/471379-ford-territory-es-el-suv-mas-vendido-del-ano-que-versiones-sumara-en-2027",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-08T11:35:00Z",
+      "resumen": "Es el cuarto modelo más vendido del mercado y líder en su categoría. Para el año próximo ampliará la propuesta con más versiones. Detalles y precios (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/08/623191.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Volkswagen y Nissan tienen los SUV más baratos de marcas tradicionales en diciembre 2026",
+      "link": "https://www.iprofesional.com/autos/471377-cuestan-menos-de-39-millones-de-pesos-los-3-suv-mas-baratos-de-marcas-tradicionales",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-08T11:05:00Z",
+      "resumen": "Son los SUV 0km más accesibles. Tienen motor naftero y versiones de entrada de gama. Cuánto cuestan, qué ofrecen y cuáles son sus diferencias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2023/07/557410.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Pedro Fernández Alén, presidente de la CNC, sobre la crisis de infraestructuras: “Si las infraestructuras van bien, España irá bien”",
+      "link": "https://www.motorpasion.com/industria/pedro-fernandez-alen-presidente-cnc-crisis-infraestructuras-infraestructuras-van-bien-espana-ira-bien",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-07T14:10:00Z",
-      "resumen": "Mientras el tren de alta velocidad pasa por su peor momento en España tras los accidentes de Urda y Adamuz, la falta de mantenimiento y los ya habituales retrasos y averías, en China sucede todo lo contrario. Además de construir más de 50.000 km de tren de alta velocidad en menos de 20 años , el país asiático tiene los trenes de alta velocidad más punteros del mundo. Uno de ellos es el CR450 : es…",
-      "imagen": "https://i.blogs.es/2bc6e4/cr450-china-2/1024_2000.jpeg",
+      "fecha": "2026-12-08T11:00:22Z",
+      "resumen": "Que el tráfico esté cada vez más congestionado en cada vez más ciudades no es casualidad. Entre otras cosas, se debe a la crisis de infraestructuras que atraviesa España. La Confederación Nacional de la Construcción (CNC) alerta de que la situación con las obras públicas no ayuda: este año se han quedado desiertos más de 1.000 contratos de obras públicas, La patronal reclama cambiar la Ley de…",
+      "imagen": "https://i.blogs.es/fa92fc/cnc/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Argentina será el primer destino internacional de VW Tempest",
+      "link": "https://autotest.com.ar/transportes/argentina-sera-el-primer-destino-internacional-de-vw-tempest/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-08T10:28:46Z",
+      "resumen": "A partir del primer semestre de 2027, Volkswagen Camiones y Buses ampliará su oferta en el mercado argentino con la llegada de tres modelos de vehículos utilitarios, en línea con su estrategia de internacionalización. La nueva línea estará formada por las versiones VW Tempest Cargo, Minibus y Truck, trayendo al país una oferta dirigida a […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Volkswagen-Tempest.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Un widebody de fibra de carbono y un poco de tuning alemán para aderezar la receta del Ferrari 12Cilindri y poner nerviosos a los puristas",
+      "link": "https://www.diariomotor.com/noticia/novitec-n-largo-ferrari-12cilindri/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-08T10:00:12Z",
+      "resumen": "El Ferrari 12Cilindri no es un coche tan polémico como el Ferrari Luce , pero os aseguro que ha dividido opiniones durante los últimos años . El coche es espectacular, pero su fusión de modernidad absoluta con toques retro no es del agrado de todo el mundo - especialmente sabiendo que el Ferrari 812 Superfast era su predecesor. Y es por ello que preparadores como Novitec han tratado de aportar su…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/11/Ferrari-12Cilindri-Novitec-26-6afc21223f850.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Ni macetas, ni cadenas: no podemos reservarnos una plaza de aparcamiento delante de casa. Tampoco aparcar en nuestro propio vado",
+      "link": "https://www.motorpasion.com/seguridad/macetas-cadenas-no-podemos-reservarnos-plaza-aparcamiento-delante-casa-tampoco-aparcar-nuestro-propio-vado",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-08T09:00:28Z",
+      "resumen": "Unos vecinos en Vigo han expropiado una acera para hacerse una terraza y llevan seis años disfrutando de ella. Declarada ilegal por el Ayuntamiento, el proceso para que la retiren está siendo largo. Ahora les ha llegado un ultimátum del Ayuntamiento: si no la retiran podrán ser multados con hasta 10.000 euros . Llevado al coche, ¿qué ocurriría en caso de que coloquemos bolardos, macetas o conos…",
+      "imagen": "https://i.blogs.es/d1fa1a/ocupar-plaza-calle-delante-casa-ilegal/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "El futuro del motor de combustión en 2035 en la UE vuelve a negociarse: Irlanda, presidenta del Consejo de la UE, propone suavizar otra condición",
+      "link": "https://www.diariomotor.com/noticia/irlanda-propone-suavizar-condiciones-motor-combustion-2035/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-08T09:00:26Z",
+      "resumen": "El futuro de los motores de combustión en Europa todavía no está escrito y la última propuesta podría darles más margen para sobrevivir después de 2035 . Irlanda, que ocupa la presidencia rotatoria del Consejo de la Unión Europea, ha presentado un nuevo texto que mantiene el objetivo de reducir un 90% las emisiones de CO₂ de los coches nuevos, pero elimina una condición importante: los fabricantes…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/06/motor-ford-6a327600c35eb.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Ni Zontes 125V ni SYM Jet 14 LC, esta nueva scoote GT urbana llega en breve con 14,3 CV, mucho equipo y un precio muy ajustado",
+      "link": "https://www.diariomotor.com/motos/morbidelli-sc125gt/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-08T08:00:28Z",
+      "resumen": "El segmento de las scooters GT urbanas está más de moda que nunca y son muchas las firmas que quieren llevarse un pedazo de ese enorme pastel que cada mes conquista a miles de usuarios en España. La última propuesta en ver la luz se podrá comprar en cuestión de semanas y destaca por su equilibrio general, buenas calidades y una mecánica solvente . Con ABS y control de tracción TCS Estética…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Morbidelli-SC125GT7-6b15b3adcc7dd.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Parecía imposible, pero la nueva TMAX de SYM podría ser una auténtica bestia, barata, bicilíndrica, y con turbo",
+      "link": "https://www.diariomotor.com/noticia/sym-bestia-turbo/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-08T07:00:26Z",
+      "resumen": "La Yamaha TMAX ya no está sola. Y el mercado de los scooter bicilíndricos, sean con un enfoque más deportivo y urbano, o con toque aventurero, está viviendo una verdadera revolución que se consolidará con todos los lanzamientos que van a llegar en 2027. SYM ha presentado un scooter deportivo con motor bicilíndrico de 465 cm³, turbo e intercooler. Desarrolla 53 CV de potencia y promete acelerar de…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/11/sym-maxsym-turbo-concept-2027-exterior-04-6af2f88587ed9.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
       ]
     }
   ]
