@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T04:09:01Z",
+  "actualizado": "2026-12-10T06:18:38Z",
   "desde": "2026-12-03",
   "hasta": "2026-12-10",
   "destacadas": [
@@ -10,7 +10,7 @@
       "fecha": "2026-12-09T18:00:45Z",
       "resumen": "El Kaiyi X3 Pro ya se ofrece en Argentina por USD 26.000. Llega al segmento de SUV compactos con motor 1.5 turbo de 145 CV, caja automática CVT, techo panorámico, cámara 360 grados y una dotación de confort amplia.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/SUV-Kaiyi-X3-Pro-TEASER-1.jpg",
-      "menciones": 13,
+      "menciones": 11,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
@@ -32,13 +32,13 @@
       ]
     },
     {
-      "titulo": "El Toyota C-HR de BYD está arrasando en España, cuesta 2.000 € menos, está equipado hasta arriba y hace 90 km sin gastar gasolina con sus 212 CV",
-      "link": "https://www.diariomotor.com/noticia/oferta-byd-atto-2-dm-i-diciembre-2026/",
+      "titulo": "Aunque no es muy conocido, Volkswagen tiene motores de combustión gigantes de 112.000 CV y varios pisos de altura, y venderá parte de ese negocio por 6.000 millones de euros",
+      "link": "https://www.diariomotor.com/noticia/volkswagen-vende-parte-motores-marinos-man-energy-everllence/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-09T19:30:02Z",
-      "resumen": "España está apostando de manera muy tajante por un coche. Y no es para menos ya que, con tamaño de Toyota C-HR pero costando 2.000 euros menos , nos llevamos mucho equipamiento, 212 CV y 90 km sin gastar una gota de gasolina. BYD ha dado con la tecla para arrasar en España Tiene una relación calidad-precio imbatible . Ofrece 212 CV de manera combinada . Declara 90 km en modo eléctrico . Esto lo…",
-      "imagen": "https://www.diariomotor.com/imagenes/2024/12/byd-atto-2-9-675adc5c40b47-1129811.jpg?class=OG",
-      "menciones": 16,
+      "fecha": "2026-12-10T06:00:55Z",
+      "resumen": "Cuando pensamos en los motores de combustión del Grupo Volkswagen, probablemente nos vengan a la cabeza los TDI, los motores de gasolina de Porsche o el ya desaparecido W16 de Bugatti. Pero hay una empresa del grupo alemán que desarrolla motores que pesan más de 2.000 toneladas, con pistones de casi un metro de diámetro, y que superan los 110.000 CV de potencia. No es algo muy conocido entre el…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Motor-Everllence-ME-LGIM-metanol-5-6b19519b6567b.jpg?class=OG",
+      "menciones": 14,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -124,6 +124,18 @@
       ]
     },
     {
+      "titulo": "En 2023 el Gobierno prometió más carriles para curar los atascos de Madrid. Tres años después la ciencia coincide: la culpa es de los \"conductores egoístas\"",
+      "link": "https://www.motorpasion.com/seguridad/2023-gobierno-prometio-carriles-para-curar-atascos-madrid-tres-anos-despues-ciencia-coincide-culpa-conductores-egoistas",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-10T05:01:21Z",
+      "resumen": "Ni el teletrabajo , ni las restricciones a la circulación a los coches sin etiqueta , ni los incentivos para promover el uso del transporte público han acabado con el tráfico en Madrid . Sigue habiendo atascos todos los días, especialmente en los principales accesos y salidas de la ciudad, tanto por la mañana como por la tarde. El problema viene de lejos. En 2023 el Gobierno se propuso acabar con…",
+      "imagen": "https://i.blogs.es/15dfa6/atasco-a6/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
       "titulo": "Los 10 autos eléctricos más vendidos en Argentina en noviembre",
       "link": "https://www.megautos.com/autos-electricos-mas-vendidos-argentina-noviembre-2026/",
       "fuente": "Megautos",
@@ -169,6 +181,18 @@
       "menciones": 1,
       "fuentes": [
         "El Economista"
+      ]
+    },
+    {
+      "titulo": "El Toyota C-HR de BYD está arrasando en España, cuesta 2.000 € menos, está equipado hasta arriba y hace 90 km sin gastar gasolina con sus 212 CV",
+      "link": "https://www.diariomotor.com/noticia/oferta-byd-atto-2-dm-i-diciembre-2026/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-09T19:30:02Z",
+      "resumen": "España está apostando de manera muy tajante por un coche. Y no es para menos ya que, con tamaño de Toyota C-HR pero costando 2.000 euros menos , nos llevamos mucho equipamiento, 212 CV y 90 km sin gastar una gota de gasolina. BYD ha dado con la tecla para arrasar en España Tiene una relación calidad-precio imbatible . Ofrece 212 CV de manera combinada . Declara 90 km en modo eléctrico . Esto lo…",
+      "imagen": "https://www.diariomotor.com/imagenes/2024/12/byd-atto-2-9-675adc5c40b47-1129811.jpg?class=OG",
+      "menciones": 5,
+      "fuentes": [
+        "Diariomotor (ES)"
       ]
     },
     {
@@ -277,30 +301,6 @@
       "menciones": 1,
       "fuentes": [
         "Megautos"
-      ]
-    },
-    {
-      "titulo": "FIAT fabricó un tanque de 40 toneladas con un V6 de 250 CV, un cañón y siete metralletas. Tenía un pero: un soldado a pie era más rápido",
-      "link": "https://www.motorpasion.com/fiat/fiat-fabrico-tanque-40-toneladas-v6-250-cv-canon-siete-metralletas-tenia-soldado-a-pie-era-rapido",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-09T16:01:01Z",
-      "resumen": "En plena Primera Guerra Mundial, cuando los primeros carros de combate todavía estaban demostrando de lo que eran capaces, Italia trabajaba en un proyecto bastante más ambicioso que hoy en día podría parecer hasta surrealista. Se llamaba FIAT 2000 y tenía unas dimensiones que lo colocaban entre los tanques más pesados de aquel conflicto: alcanzaba las 40 toneladas y contaba con una torreta…",
-      "imagen": "https://i.blogs.es/7c1cf1/portada-mop-1796829739444/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Lexus NX 2027: se acabaron los nafteros, arranca con 239 CV híbridos y salta fuerte de precio",
-      "link": "https://autotest.com.ar/noticias/lexus-nx-2027-se-acabaron-los-nafteros-arranca-con-239-cv-hibridos-y-salta-fuerte-de-precio/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-09T15:54:37Z",
-      "resumen": "El híbrido autorrecargable no se enchufa: la batería se recarga con el motor de combustión y con la frenada regenerativa.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/lexus-nx-2027-se-acabaron-los-nafteros-a-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
       ]
     }
   ]
