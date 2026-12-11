@@ -1,5 +1,29 @@
 [
   {
+    "titulo": "Precios de la gasolina hoy, 11 de diciembre",
+    "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-11-diciembre",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-11T07:50:40Z",
+    "resumen": "El precio de los carburantes sigue bajando semana tras semana, y este 10 de diciembre ya pagamos menos que al final del verano. La tendencia, que ya acumula varias jornadas a la baja, llega en un momento oportuno, en el que millones de personas empiezan a planificar sus viajes navideños y cada céntimo por litro se nota al llenar el depósito. A la caída de los precios en las estaciones de servicio…",
+    "imagen": "https://i.blogs.es/025891/precios-carburantes/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Ni downsizing, ni electrificación, Maserati nadará contracorriente poniéndolo un V8 a su próximo Super GT",
+    "link": "https://www.diariomotor.com/noticia/maserati-tridente-regreso-motor-v8/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-11T07:30:56Z",
+    "resumen": "El futuro de Maserati no será eléctrico, al menos en su totalidad, y prueba de ello es que la marca ha decidido recuperar los motores V8 en su gama, además de dar luz verde a una nueva evolución del motor V6 Nettuno en configuración híbrida. Sí, el downsizing y la total electrificación tendrán que esperar. Stellantis tenía planes especiales para Maserati y ayer por fin pudimos conocerlos en su…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/12/maserati-tridente-2026-22-6b1af19a1e9fe.jpg?class=OG"
+  },
+  {
+    "titulo": "Como la Honda SH-125i pero por 1.600 € menos, este nuevo rueda alta de marca española llega con 15 CV y súper equipado",
+    "link": "https://www.diariomotor.com/noticia/mitt-alto-125-promo-dic/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-11T07:00:59Z",
+    "resumen": "Los scooters de rueda alta son perfectos para el día a día , pero algunos se han puesto a unos precios que casi dan ganas de seguir utilizando el autobús. Por suerte, hay alternativas que no obligan a vaciar la cuenta corriente y que además vienen cargadas de equipamiento. La protagonista de hoy cuesta unos 1.600 euros menos que la popular Honda SH125i , tiene 15 CV y hasta un sistema de…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/08/Mitt-Alto-125i13-6a71e1b8cd61b.jpg?class=OG"
+  },
+  {
     "titulo": "Europa está decidida a acabar con el diésel, la gasolina y los híbridos, pero también con las emisiones de los frenos de nuestros coches: Brembo y BMW ya tienen preparados sus \"frenos verdes\"",
     "link": "https://www.diariomotor.com/noticia/frenos-brembo-greentell-bmw/",
     "fuente": "Diariomotor (ES)",
@@ -24,14 +48,6 @@
     "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/00-2027-captiva-xl-desempeno-seguridad-desk.jpg"
   },
   {
-    "titulo": "Valentino Rossi enseña su coche familiar: un BMW M5 Touring ranchera de 727 CV en color amarillo y con la pegatina del 46",
-    "link": "https://www.motorpasion.com/bmw/valentino-rossi-ensena-su-coche-familiar-bmw-m5-touring-ranchera-727-cv-color-amarillo-pegatina-46",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T20:01:23Z",
-    "resumen": "Como cada invierno, Valentino Rossi ha organizado la 100 km dei Campeioni, una carrera anual de motos en la modalidad de flat track que el piloto italiano celebra en su rancho de Tavullia, en Italia. Rossi está utilizando sus redes sociales para mostrar vídeos e imágenes de esta cita, en la que se reúnen decenas de pilotos, y en algunas de esas publicaciones ha mostrado su coche familiar, un…",
-    "imagen": "https://i.blogs.es/964101/bmw-m5-rossi-1/1024_2000.jpeg"
-  },
-  {
     "titulo": "Octacampeón mundial de rallycross al Dakar 2027: 8 títulos y un Toyota Hilux de 400 CV para domar las dunas",
     "link": "https://autotest.com.ar/carreras/octacampeon-mundial-de-rallycross-al-dakar-2027-8-titulos-y-un-toyota-hilux-de-400-cv-para-domar-las-dunas/",
     "fuente": "Autotest",
@@ -48,12 +64,20 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/volkswagen-abandonados2.jpg"
   },
   {
-    "titulo": "Miquel Turbo, mecánico: “Si arrancas tu coche y escuchas un ruido metálico durante 5 segundos, es probable que tengas que cambiar la cadena de distribución”",
-    "link": "https://www.motorpasion.com/revision/miquel-turbo-mecanico-arrancas-tu-coche-escuchas-ruido-metalico-durante-5-segundos-probable-que-tengas-que-cambiar-cadena-distribucion",
+    "titulo": "BYD retocó sus precios: algunos modelos subieron y otros bajaron",
+    "link": "https://eleconomista.com.ar/autos/byd-retoco-sus-precios-algunos-modelos-subieron-otros-bajaron-n100354",
+    "fuente": "El Economista",
+    "fecha": "2026-12-10T20:24:00Z",
+    "resumen": "La lista de la marca china de autos sufrió cambios para el último mes. Si bien mantiene la tasa 0%, hubo subas de casi 5%, mientras que la pick-up Shark bajó considerablemente.",
+    "imagen": "https://statics.eleconomista.com.ar/2025/09/crop/68cac6503e6e5__950x512.webp"
+  },
+  {
+    "titulo": "Valentino Rossi enseña su coche familiar: un BMW M5 Touring ranchera de 727 CV en color amarillo y con la pegatina del 46",
+    "link": "https://www.motorpasion.com/bmw/valentino-rossi-ensena-su-coche-familiar-bmw-m5-touring-ranchera-727-cv-color-amarillo-pegatina-46",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T19:01:23Z",
-    "resumen": "Los r uidos que hace un coche al arrancar nos pueden decir más sobre su estado de lo que uno piensa. Por ejemplo, un ruido metálico en los primeros segundos tras arrancar el coche puede ser el aviso de un problema serio en el motor. Miquel Turbo, mecánico y divulgador en redes sociales, señala a la cadena de distribución como posible culpable de ese ruido metálico . Las marcas lo tratan como una…",
-    "imagen": "https://i.blogs.es/a419e2/miquel-turbo-cadena/1024_2000.jpeg"
+    "fecha": "2026-12-10T20:01:23Z",
+    "resumen": "Como cada invierno, Valentino Rossi ha organizado la 100 km dei Campeioni, una carrera anual de motos en la modalidad de flat track que el piloto italiano celebra en su rancho de Tavullia, en Italia. Rossi está utilizando sus redes sociales para mostrar vídeos e imágenes de esta cita, en la que se reúnen decenas de pilotos, y en algunas de esas publicaciones ha mostrado su coche familiar, un…",
+    "imagen": "https://i.blogs.es/964101/bmw-m5-rossi-1/1024_2000.jpeg"
   },
   {
     "titulo": "3 millones más barato que Toyota Yaris Cross: el SUV con 197 CV y hasta 1.100 km de autonomía",
@@ -64,12 +88,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/02/BYD-Atto-2-lanzamiento-teaser.jpg"
   },
   {
-    "titulo": "Volkswagen se cargó el cambio manual en el Golf GTI y ahora vuelve a tenerlo como pieza de coleccionista. Para despedirse, claro",
-    "link": "https://www.motorpasion.com/volkswagen/volkswagen-golf-gti-1976-2027",
+    "titulo": "Miquel Turbo, mecánico: “Si arrancas tu coche y escuchas un ruido metálico durante 5 segundos, es probable que tengas que cambiar la cadena de distribución”",
+    "link": "https://www.motorpasion.com/revision/miquel-turbo-mecanico-arrancas-tu-coche-escuchas-ruido-metalico-durante-5-segundos-probable-que-tengas-que-cambiar-cadena-distribucion",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T18:01:27Z",
-    "resumen": "Volkswagen sigue los pasos de Ferrari, Porsche, McLaren o Koenigsegg y vuelve a apostar por los cambios manuales . Lo ha hecho con el nuevo Volkswagen Golf GTI 1976 , una serie limitada del compacto deportivo que recupera este tipo de cambio y la mítica palanca con el pomo con forma de pelota de golf. ¿El último Volkswagen Golf GTI manual? Hay algo que los dueños de un Volkswagen Golf GTI con…",
-    "imagen": "https://i.blogs.es/06d0af/vw-golf-gti-1976-1/1024_2000.jpeg"
+    "fecha": "2026-12-10T19:01:23Z",
+    "resumen": "Los r uidos que hace un coche al arrancar nos pueden decir más sobre su estado de lo que uno piensa. Por ejemplo, un ruido metálico en los primeros segundos tras arrancar el coche puede ser el aviso de un problema serio en el motor. Miquel Turbo, mecánico y divulgador en redes sociales, señala a la cadena de distribución como posible culpable de ese ruido metálico . Las marcas lo tratan como una…",
+    "imagen": "https://i.blogs.es/a419e2/miquel-turbo-cadena/1024_2000.jpeg"
   },
   {
     "titulo": "Menos de 18.000 dólares: el auto eléctrico con hasta 330 km de autonomía, cámara 360° y pantalla de 10,1 pulgadas",
@@ -80,12 +104,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/05/JMEV-Easy-3-perfil.jpg"
   },
   {
-    "titulo": "Ayuso quiere iluminar el Madrid a oscuras: cuatro millones de euros para el mantenimiento del alumbrado en carreteras y túneles de la M-111",
-    "link": "https://www.motorpasion.com/industria/ayuso-quiere-iluminar-madrid-a-oscuras-cuatro-millones-euros-para-mantenimiento-alumbrado-carreteras-tuneles-m-111",
+    "titulo": "Volkswagen se cargó el cambio manual en el Golf GTI y ahora vuelve a tenerlo como pieza de coleccionista. Para despedirse, claro",
+    "link": "https://www.motorpasion.com/volkswagen/volkswagen-golf-gti-1976-2027",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T17:01:22Z",
-    "resumen": "La Comunidad de Madrid ha anunciado la prórroga del contrato de mantenimiento del alumbrado que mantiene con la empresa Nitlux : una breve consulta en su web muestra que este trabajo se realiza por un importe que roza los seis millones de euros solo en el caso del alumbrado de los túneles de la M-111 . Así, el Consejo de Gobierno de la Comunidad de Madrid ha aprobado una inversión de otros 4,1…",
-    "imagen": "https://i.blogs.es/ac9e29/portada-mop-1796916203660/1024_2000.jpeg"
+    "fecha": "2026-12-10T18:01:27Z",
+    "resumen": "Volkswagen sigue los pasos de Ferrari, Porsche, McLaren o Koenigsegg y vuelve a apostar por los cambios manuales . Lo ha hecho con el nuevo Volkswagen Golf GTI 1976 , una serie limitada del compacto deportivo que recupera este tipo de cambio y la mítica palanca con el pomo con forma de pelota de golf. ¿El último Volkswagen Golf GTI manual? Hay algo que los dueños de un Volkswagen Golf GTI con…",
+    "imagen": "https://i.blogs.es/06d0af/vw-golf-gti-1976-1/1024_2000.jpeg"
   },
   {
     "titulo": "310 CV y amplio equipamiento: el SUV híbrido más barato que Ford Territory",
@@ -112,22 +136,6 @@
     "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/fiat-argo-x-impetus-t200-0009.jpg"
   },
   {
-    "titulo": "BYD retocó sus precios: algunos modelos subieron y otros bajaron",
-    "link": "https://eleconomista.com.ar/autos/byd-retoco-sus-precios-algunos-modelos-subieron-otros-bajaron-n100354",
-    "fuente": "El Economista",
-    "fecha": "2026-12-10T20:24:00Z",
-    "resumen": "La lista de la marca china de autos sufrió cambios para el último mes. Si bien mantiene la tasa 0%, hubo subas de casi 5%, mientras que la pick-up Shark bajó considerablemente.",
-    "imagen": "https://statics.eleconomista.com.ar/2025/09/crop/68cac6503e6e5__950x512.webp"
-  },
-  {
-    "titulo": "Detenidos en la N-IV en Sevilla con el coche cargado: llevaban 1.500 euros en aceite, queso y jamón robados",
-    "link": "https://www.motorpasion.com/seguridad/detenidos-n-iv-sevilla-coche-cargado-llevaban-1-500-euros-aceite-queso-jamon-robados",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T16:09:18Z",
-    "resumen": "Llevaban la cesta de Navidad para todo el pueblo en el maletero, solo que no la habían comprado. La Guardia Civil ha detenido recientemente en Sevilla a tres personas por un delito continuado de robo en supermercados, según detalla ABC . Les pudieron cazar gracias a una patrulla del Destacamento de Tráfico, que detectó un vehículo de alta gama \"cuyos ocupantes mantenían una actitud sospechosa\". Y…",
-    "imagen": "https://i.blogs.es/0b1536/portada-mop-1796918773993/1024_2000.jpeg"
-  },
-  {
     "titulo": "El Porsche Cayenne italiano vuelve en 2028, con un V6 híbrido adelantado por Alfa Romeo y fabricado en Europa para marcar distancias",
     "link": "https://www.diariomotor.com/noticia/primeros-detalles-maserati-levante-2028/",
     "fuente": "Diariomotor (ES)",
@@ -136,12 +144,12 @@
     "imagen": "https://www.diariomotor.com/imagenes/2026/12/maserati-levante-2028-06-6b1ab7f4b73b1.jpg?class=OG"
   },
   {
-    "titulo": "Francia va a construir una nueva autopista para reducir los atascos. Lo difícil va a ser que los conductores quieran pagar para utilizarla",
-    "link": "https://www.motorpasion.com/industria/francia-va-a-construir-nueva-autopista-para-reducir-atascos-dificil-va-a-ser-que-conductores-quieran-pagar-para-utilizarla",
+    "titulo": "Ayuso quiere iluminar el Madrid a oscuras: cuatro millones de euros para el mantenimiento del alumbrado en carreteras y túneles de la M-111",
+    "link": "https://www.motorpasion.com/industria/ayuso-quiere-iluminar-madrid-a-oscuras-cuatro-millones-euros-para-mantenimiento-alumbrado-carreteras-tuneles-m-111",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T16:01:23Z",
-    "resumen": "Francia tiene un problema con el tráfico en el corredor de circulación entre las poblaciones de Rouen y Orléans, por lo que el Gobierno ha aprobado la construcción de una nueva autopista con el objetivo de descongestionar la circulación. Para construir esta autopista, el Ejecutivo galo ha confiado en una empresa que explotará la carretera durante 35 años a través de un sistema de peajes . El…",
-    "imagen": "https://i.blogs.es/c1f39f/autopista-1/1024_2000.jpeg"
+    "fecha": "2026-12-10T17:01:22Z",
+    "resumen": "La Comunidad de Madrid ha anunciado la prórroga del contrato de mantenimiento del alumbrado que mantiene con la empresa Nitlux : una breve consulta en su web muestra que este trabajo se realiza por un importe que roza los seis millones de euros solo en el caso del alumbrado de los túneles de la M-111 . Así, el Consejo de Gobierno de la Comunidad de Madrid ha aprobado una inversión de otros 4,1…",
+    "imagen": "https://i.blogs.es/ac9e29/portada-mop-1796916203660/1024_2000.jpeg"
   },
   {
     "titulo": "La pick up base que cuesta menos de 29.000 dólares: motor turbodiésel, caja manual y más de 1.100 kg de carga",
@@ -152,12 +160,20 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Pick-up-Maxus-T60-Max-teaser-1.jpg"
   },
   {
-    "titulo": "Lamine Yamal, estrella del Barça con 19 años: \"No tendré un Lamborghini. Con un Audi, un Mercedes o un CUPRA me conformo\"",
-    "link": "https://www.motorpasion.com/superdeportivos/lamine-yamal-estrella-barca-19-anos-no-tendre-lamborghini-audi-mercedes-cupra-me-conformo",
+    "titulo": "Detenidos en la N-IV en Sevilla con el coche cargado: llevaban 1.500 euros en aceite, queso y jamón robados",
+    "link": "https://www.motorpasion.com/seguridad/detenidos-n-iv-sevilla-coche-cargado-llevaban-1-500-euros-aceite-queso-jamon-robados",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T15:00:00Z",
-    "resumen": "Lamine Yamal es, a los 19 años, la principal estrella del FC Barcelona y el segundo futbolista mejor pagado de la primer plantilla . Acaba de revalidar por tercera vez consecutiva el premio Kopa del Balón de Oro y aspira a sentarse en el trono de los mejores futbolistas del mundo, pero hay algo que se le resiste: el carnet de conducir . Pero a diferencia de Pau Cubarsí , su compañero en la…",
-    "imagen": "https://i.blogs.es/27527a/lamine-yama-conforma-audi/1024_2000.jpeg"
+    "fecha": "2026-12-10T16:09:18Z",
+    "resumen": "Llevaban la cesta de Navidad para todo el pueblo en el maletero, solo que no la habían comprado. La Guardia Civil ha detenido recientemente en Sevilla a tres personas por un delito continuado de robo en supermercados, según detalla ABC . Les pudieron cazar gracias a una patrulla del Destacamento de Tráfico, que detectó un vehículo de alta gama \"cuyos ocupantes mantenían una actitud sospechosa\". Y…",
+    "imagen": "https://i.blogs.es/0b1536/portada-mop-1796918773993/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Francia va a construir una nueva autopista para reducir los atascos. Lo difícil va a ser que los conductores quieran pagar para utilizarla",
+    "link": "https://www.motorpasion.com/industria/francia-va-a-construir-nueva-autopista-para-reducir-atascos-dificil-va-a-ser-que-conductores-quieran-pagar-para-utilizarla",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-10T16:01:23Z",
+    "resumen": "Francia tiene un problema con el tráfico en el corredor de circulación entre las poblaciones de Rouen y Orléans, por lo que el Gobierno ha aprobado la construcción de una nueva autopista con el objetivo de descongestionar la circulación. Para construir esta autopista, el Ejecutivo galo ha confiado en una empresa que explotará la carretera durante 35 años a través de un sistema de peajes . El…",
+    "imagen": "https://i.blogs.es/c1f39f/autopista-1/1024_2000.jpeg"
   },
   {
     "titulo": "Olvídate del Land Rover Defender, ahora tienes por 40.000 € menos este nuevo 4x4 con reductora, bloqueos y motor PHEV",
@@ -174,6 +190,14 @@
     "fecha": "2026-12-10T15:30:07Z",
     "resumen": "El Toyota Yaris Cross XLI 1.5 CVT es la opción ideal para quienes buscan un SUV compacto con enfoque en seguridad y uso urbano, combinando motor de 106 CV, caja automática CVT y completas asistencias ADAS.",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/06/Toyota-Yaris-Cross-XLI-trasera.jpg"
+  },
+  {
+    "titulo": "Lamine Yamal, estrella del Barça con 19 años: \"No tendré un Lamborghini. Con un Audi, un Mercedes o un CUPRA me conformo\"",
+    "link": "https://www.motorpasion.com/superdeportivos/lamine-yamal-estrella-barca-19-anos-no-tendre-lamborghini-audi-mercedes-cupra-me-conformo",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-10T15:00:00Z",
+    "resumen": "Lamine Yamal es, a los 19 años, la principal estrella del FC Barcelona y el segundo futbolista mejor pagado de la primer plantilla . Acaba de revalidar por tercera vez consecutiva el premio Kopa del Balón de Oro y aspira a sentarse en el trono de los mejores futbolistas del mundo, pero hay algo que se le resiste: el carnet de conducir . Pero a diferencia de Pau Cubarsí , su compañero en la…",
+    "imagen": "https://i.blogs.es/27527a/lamine-yama-conforma-audi/1024_2000.jpeg"
   },
   {
     "titulo": "Así es la Renault Kangoo eléctrica 2027: 155 CV y gran relación potencia-autonomía",
@@ -208,14 +232,6 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2024/07/SUV-Renault-Duster-Iconic-accion.jpg"
   },
   {
-    "titulo": "Más de 40 Volkswagen clásicos llevan años escondidos en una mina suiza. Algunos tienen hasta las llaves puestas",
-    "link": "https://www.motorpasion.com/videos-de-coches/40-volkswagen-clasicos-llevan-anos-escondidos-mina-suiza-algunos-tienen-llaves-puestas",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T13:01:24Z",
-    "resumen": "Varios Escarabajos, Volkswagen Golf de distintas generaciones y hasta algún New Beetle son varios de los clásicos míticos que se encontraron unos exploradores urbanos al adentrarse en una antigua mina de Suiza . En total, más de 40 coches de la marca alemana escondidos en sus galerías subterráneas, con evidentes signos de deterioro y alguna que otra sorpresa en su interior. El hallazgo salió a la…",
-    "imagen": "https://i.blogs.es/93d1a3/volkswagen-clasicos-abandonados-mina-suiza/1024_2000.jpeg"
-  },
-  {
     "titulo": "Imparable y casi indestructible, el 4x4 más capaz de Ford estrena serie especial y sólo se podrá comprar en Europa",
     "link": "https://www.diariomotor.com/noticia/ford-ranger-raptor-special-edition-finke-desert-race/",
     "fuente": "Diariomotor (ES)",
@@ -232,20 +248,20 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Pick-up-BYD-Shark-caja-1.jpg"
   },
   {
-    "titulo": "Detenido por la Guardia Civil el conductor de una furgoneta robada que transportaba 2.700 litros de gasolina para el narcotráfico",
-    "link": "https://www.motorpasion.com/seguridad/detenido-guardia-civil-conductor-furgoneta-robada-que-transportaba-2-700-litros-gasolina-para-narcotrafico",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T12:32:00Z",
-    "resumen": "Transportaba casi 3.000 litros de gasolina en bidones sin ningún tipo de medida de seguridad en una furgoneta robada y con las placas de matrícula dobladas. Buen combo de delitos el que se imputa a este conductor de Coria del Río, que ya ha sido detenido tras una persecución que incluyó una huida campo a través. Se le acusa de varios delitos: presunto robo de uso de vehículo, contra la seguridad…",
-    "imagen": "https://i.blogs.es/9cdbed/garrafas-gasolina-furgoneta-robada-guardia-civil/1024_2000.jpeg"
+    "titulo": "La división de motos eléctricas de Harley Davidson presentó la quiebra",
+    "link": "https://eleconomista.com.ar/autos/la-division-motos-electricas-harley-davidson-presento-quiebra-n100335",
+    "fuente": "El Economista",
+    "fecha": "2026-12-10T13:50:00Z",
+    "resumen": "LiveWire se declaró en bancarrota tras años de proyecciones excesivamente optimistas sobre la demanda de motocicletas enchufables. ¿Qué modelos vende y a qué precios?",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b1aaef9b5ffc__950x512.webp"
   },
   {
-    "titulo": "Colin Chapman, fundador de Lotus: “Quítame un kilo antes de darme un caballo”",
-    "link": "https://www.motorpasion.com/formula1/colin-chapman-fundador-lotus-quitame-kilo-antes-darme-caballo",
+    "titulo": "Más de 40 Volkswagen clásicos llevan años escondidos en una mina suiza. Algunos tienen hasta las llaves puestas",
+    "link": "https://www.motorpasion.com/videos-de-coches/40-volkswagen-clasicos-llevan-anos-escondidos-mina-suiza-algunos-tienen-llaves-puestas",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T12:01:20Z",
-    "resumen": "Hoy en día, Lotus se ha convertido en una marca de coches completamente distinta a lo que fue, pero, durante décadas, los coches de la firma británica destacaron por lo rápidos que eran gracias a su ligereza, tanto dentro como fuera de los circuitos. Su fundador, Colin Chapman , tenía muy claro cuál era la prioridad a la hora de diseñarlos: reducir el peso lo máximo posible, a veces, a costa de…",
-    "imagen": "https://i.blogs.es/dd9a0d/lotus-12/1024_2000.jpeg"
+    "fecha": "2026-12-10T13:01:24Z",
+    "resumen": "Varios Escarabajos, Volkswagen Golf de distintas generaciones y hasta algún New Beetle son varios de los clásicos míticos que se encontraron unos exploradores urbanos al adentrarse en una antigua mina de Suiza . En total, más de 40 coches de la marca alemana escondidos en sus galerías subterráneas, con evidentes signos de deterioro y alguna que otra sorpresa en su interior. El hallazgo salió a la…",
+    "imagen": "https://i.blogs.es/93d1a3/volkswagen-clasicos-abandonados-mina-suiza/1024_2000.jpeg"
   },
   {
     "titulo": "Como un Ebro s400 pero mucho más barato, es casi el mismo coche pero en formato sencillo, con 147 CV, caja automática y un precio muy bajo",
@@ -264,12 +280,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Citroen-Aircross-2027.webp"
   },
   {
-    "titulo": "China fabrica el 97% de los robots humanoides del planeta. Ahora también tiene el robot soldado que controla una manada de lobos robóticos",
-    "link": "https://www.motorpasion.com/industria/china-fabrica-97-robots-humanoides-planeta-ahora-tambien-tiene-robot-soldado-que-controla-manada-lobos-roboticos",
+    "titulo": "Detenido por la Guardia Civil el conductor de una furgoneta robada que transportaba 2.700 litros de gasolina para el narcotráfico",
+    "link": "https://www.motorpasion.com/seguridad/detenido-guardia-civil-conductor-furgoneta-robada-que-transportaba-2-700-litros-gasolina-para-narcotrafico",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T11:31:26Z",
-    "resumen": "Avanza arrastrándose por el suelo, para no ser visto por el enemigo. Llega, deja una carga explosiva y vuelve a su posición inicial, arrastrándose. Una vez a salvo ya se puede levantar. Es un soldado sin nombre ni apellido, tampoco rango , pero sí con un número de serie. Ese militar es un robot soldado del gigante del armamento chino Norinco . Con motivo de la décimo sexta edición del salón de la…",
-    "imagen": "https://i.blogs.es/68d3c7/norinco-soldado-robot-y-lobos/1024_2000.jpeg"
+    "fecha": "2026-12-10T12:32:00Z",
+    "resumen": "Transportaba casi 3.000 litros de gasolina en bidones sin ningún tipo de medida de seguridad en una furgoneta robada y con las placas de matrícula dobladas. Buen combo de delitos el que se imputa a este conductor de Coria del Río, que ya ha sido detenido tras una persecución que incluyó una huida campo a través. Se le acusa de varios delitos: presunto robo de uso de vehículo, contra la seguridad…",
+    "imagen": "https://i.blogs.es/9cdbed/garrafas-gasolina-furgoneta-robada-guardia-civil/1024_2000.jpeg"
   },
   {
     "titulo": "Mientras otros SUV se conforman con parecer todoterrenos, el Jaecoo 7 estrena versión 4x4 con bloqueo del diferencial trasero, con 354 CV, y además hace 114 km sin gastar gasolina",
@@ -288,12 +304,20 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Sedan-Honda-Civic-2027-teaser.jpg"
   },
   {
-    "titulo": "Controladores y mecánicos ferroviarios coinciden: \"El mantenimiento se ha privatizado y hay operarios con una formación nefasta\"",
-    "link": "https://www.motorpasion.com/seguridad/controladores-mecanicos-ferroviarios-coinciden-mantenimiento-se-ha-privatizado-hay-operarios-formacion-nefasta",
+    "titulo": "Qué auto comprar con $20 millones, $25 millones y $30 millones",
+    "link": "https://www.iprofesional.com/autos/471192-que-auto-comprar-con-20-a-30-millones-opciones-0-km-y-usados",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-10T12:27:00Z",
+    "resumen": "Con un ahorro de $20 millones a $30 millones, comprar un auto en Argentina implica evaluar algunas pocas opciones de modelos nuevos y varias usados (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/615015.jpg"
+  },
+  {
+    "titulo": "Colin Chapman, fundador de Lotus: “Quítame un kilo antes de darme un caballo”",
+    "link": "https://www.motorpasion.com/formula1/colin-chapman-fundador-lotus-quitame-kilo-antes-darme-caballo",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T11:01:24Z",
-    "resumen": "La liberación de la alta velocidad en España, de la mano de Iryo y Ouigo, ha traído un 60 % más de plazas y un incremento del 46 % de los trenes circulando por la misma infraestructura que antes solo acogía a los AVE de Renfe. El trágico accidente de Urda (Toledo) , con 69 fallecidos, puso en gran parte el foco en un sistema de seguridad antiguo, el LZB, y cuya sustitución por el más moderno ERTMS…",
-    "imagen": "https://i.blogs.es/f1245b/consecuencias-liberalizacion-sector-alta-velocidad/1024_2000.jpeg"
+    "fecha": "2026-12-10T12:01:20Z",
+    "resumen": "Hoy en día, Lotus se ha convertido en una marca de coches completamente distinta a lo que fue, pero, durante décadas, los coches de la firma británica destacaron por lo rápidos que eran gracias a su ligereza, tanto dentro como fuera de los circuitos. Su fundador, Colin Chapman , tenía muy claro cuál era la prioridad a la hora de diseñarlos: reducir el peso lo máximo posible, a veces, a costa de…",
+    "imagen": "https://i.blogs.es/dd9a0d/lotus-12/1024_2000.jpeg"
   },
   {
     "titulo": "Estados Unidos se blinda y prohibe los coches chinos, pero también de Rusia, Irán, y Corea del Norte, hasta 2042",
@@ -368,12 +392,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-primer-crosstrek-turbo-tiene-25-m-s-t-1200x740-1.jpg"
   },
   {
-    "titulo": "Una transportista llevaba más de 24.000 litros de lambrusco: al llegar a la bodega descubrió que se había contaminado de aceite. Han obligado a Mapfre a pagar",
-    "link": "https://www.motorpasion.com/furgonetas-y-caravanas/transportaba-24-000-litros-lambrusco-italia-a-navarra-al-llegar-descubrio-que-se-habia-contaminado-aceite-su-seguro-queria-lavarse-manos",
+    "titulo": "China fabrica el 97% de los robots humanoides del planeta. Ahora también tiene el robot soldado que controla una manada de lobos robóticos",
+    "link": "https://www.motorpasion.com/industria/china-fabrica-97-robots-humanoides-planeta-ahora-tambien-tiene-robot-soldado-que-controla-manada-lobos-roboticos",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T10:30:00Z",
-    "resumen": "Era abril de 2021 y una empresa de transportes tenía un encargo: trasladar desde Italia 24.118 litros de vino lambrusco hasta Navarra , a las Bodegas Ontañón. El problema llegó cuando el vino ya estaba en su destino y el personal de la bodega lo inspeccionó: estaba contaminado con restos de aceite de una carga anterior, según se han hecho eco desde El Blog Salmón . Tuvieron que tirarlo todo, y la…",
-    "imagen": "https://i.blogs.es/9e8fbd/janeb13-truck-1181063_1920/1024_2000.jpeg"
+    "fecha": "2026-12-10T11:31:26Z",
+    "resumen": "Avanza arrastrándose por el suelo, para no ser visto por el enemigo. Llega, deja una carga explosiva y vuelve a su posición inicial, arrastrándose. Una vez a salvo ya se puede levantar. Es un soldado sin nombre ni apellido, tampoco rango , pero sí con un número de serie. Ese militar es un robot soldado del gigante del armamento chino Norinco . Con motivo de la décimo sexta edición del salón de la…",
+    "imagen": "https://i.blogs.es/68d3c7/norinco-soldado-robot-y-lobos/1024_2000.jpeg"
   },
   {
     "titulo": "Menos de 39 millones, 99 CV y pantalla de 7 pulgadas: cuánto cuesta el rival del Toyota Yaris",
@@ -408,6 +432,14 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Volkswagen-Saveiro-pick-up-mas-barata.jpg"
   },
   {
+    "titulo": "Controladores y mecánicos ferroviarios coinciden: \"El mantenimiento se ha privatizado y hay operarios con una formación nefasta\"",
+    "link": "https://www.motorpasion.com/seguridad/controladores-mecanicos-ferroviarios-coinciden-mantenimiento-se-ha-privatizado-hay-operarios-formacion-nefasta",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-10T11:01:24Z",
+    "resumen": "La liberación de la alta velocidad en España, de la mano de Iryo y Ouigo, ha traído un 60 % más de plazas y un incremento del 46 % de los trenes circulando por la misma infraestructura que antes solo acogía a los AVE de Renfe. El trágico accidente de Urda (Toledo) , con 69 fallecidos, puso en gran parte el foco en un sistema de seguridad antiguo, el LZB, y cuya sustitución por el más moderno ERTMS…",
+    "imagen": "https://i.blogs.es/f1245b/consecuencias-liberalizacion-sector-alta-velocidad/1024_2000.jpeg"
+  },
+  {
     "titulo": "Stellantis ya se atreve hasta con BMW y Mercedes, y por eso ha creado un motor 6 en línea que promete superarlos a todos",
     "link": "https://www.diariomotor.com/noticia/stellantis-futuro-motor-hurricane-6-cilindros/",
     "fuente": "Diariomotor (ES)",
@@ -432,12 +464,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/01/Nissan-X-Trail-o-Kicks.jpg"
   },
   {
-    "titulo": "La división de motos eléctricas de Harley Davidson presentó la quiebra",
-    "link": "https://eleconomista.com.ar/autos/la-division-motos-electricas-harley-davidson-presento-quiebra-n100335",
-    "fuente": "El Economista",
-    "fecha": "2026-12-10T13:50:00Z",
-    "resumen": "LiveWire se declaró en bancarrota tras años de proyecciones excesivamente optimistas sobre la demanda de motocicletas enchufables. ¿Qué modelos vende y a qué precios?",
-    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b1aaef9b5ffc__950x512.webp"
+    "titulo": "Cómo es por dentro y cuánto sale el auto eléctrico más lujoso del mundo",
+    "link": "https://www.iprofesional.com/autos/471620-como-es-por-dentro-y-cuanto-sale-el-auto-electrico-mas-lujoso-del-mundo",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-10T10:52:00Z",
+    "resumen": "El modelo Spectre inicia la transformación de la firma británica con lujo a medida, autonomía extendida y experiencias de confort inéditas (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631860.jpg"
   },
   {
     "titulo": "El Nissan Sentra más barato cuesta casi 3 millones menos que el Versa automático: qué ofrece cada uno",
@@ -464,44 +496,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Nissan-Kait-vs-Kicks.jpg"
   },
   {
-    "titulo": "Adiós a las baterías que pierden capacidad con los años: un nuevo sistema de recarga consigue que se reparen solas",
-    "link": "https://www.motorpasion.com/observatorio-motorpasion/adios-a-baterias-que-pierden-capacidad-anos-nuevo-sistema-recarga-consigue-que-se-reparen-solas",
+    "titulo": "Una transportista llevaba más de 24.000 litros de lambrusco: al llegar a la bodega descubrió que se había contaminado de aceite. Han obligado a Mapfre a pagar",
+    "link": "https://www.motorpasion.com/furgonetas-y-caravanas/transportaba-24-000-litros-lambrusco-italia-a-navarra-al-llegar-descubrio-que-se-habia-contaminado-aceite-su-seguro-queria-lavarse-manos",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T09:21:20Z",
-    "resumen": "Uno de los grandes problemas de las baterías de los coches eléctricos es que, en mayor o menos medida, pierden capacidad con el paso del tiempo y los sucesivos ciclos de carga. Una degradación que preocupa especialmente a la industria, ya que la batería es uno de los componentes más caros del vehículo y su estado condiciona tanto la autonomía como su valor de reventa. Ahora, un equipo de…",
-    "imagen": "https://i.blogs.es/68eb19/bateria-bmw/1024_2000.jpeg"
-  },
-  {
-    "titulo": "Qué auto comprar con $20 millones, $25 millones y $30 millones",
-    "link": "https://www.iprofesional.com/autos/471192-que-auto-comprar-con-20-a-30-millones-opciones-0-km-y-usados",
-    "fuente": "iProfesional",
-    "fecha": "2026-12-10T12:27:00Z",
-    "resumen": "Con un ahorro de $20 millones a $30 millones, comprar un auto en Argentina implica evaluar algunas pocas opciones de modelos nuevos y varias usados (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/615015.jpg"
-  },
-  {
-    "titulo": "Más barato que un Audi, o un Mercedes, el Bentley coreano, el Maybach de Hyundai, es el lujo personalizado y una joya para huir de los SUV",
-    "link": "https://www.diariomotor.com/noticia/genesis-g90-2027/",
-    "fuente": "Diariomotor (ES)",
-    "fecha": "2026-12-10T08:31:53Z",
-    "resumen": "Es posible que Genesis no te sugiera demasiado, pero en Corea del Sur es el principal exponente de su industria de lujo local, y del mejor trabajo de Hyundai Motor Company. El lector avezado probablemente recuerde que durante un tiempo en España podría comprarse el Hyundai Genesis, una berlina de lujo. También es posible que conozca que la marca Genesis de Hyundai está llegando a España. Pero lo…",
-    "imagen": "https://www.diariomotor.com/imagenes/2026/12/genesis-g90-2027-06-copia-6b1a6278c98c2.jpg?class=OG"
-  },
-  {
-    "titulo": "Cómo es por dentro y cuánto sale el auto eléctrico más lujoso del mundo",
-    "link": "https://www.iprofesional.com/autos/471620-como-es-por-dentro-y-cuanto-sale-el-auto-electrico-mas-lujoso-del-mundo",
-    "fuente": "iProfesional",
-    "fecha": "2026-12-10T10:52:00Z",
-    "resumen": "El modelo Spectre inicia la transformación de la firma británica con lujo a medida, autonomía extendida y experiencias de confort inéditas (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631860.jpg"
-  },
-  {
-    "titulo": "Precios de la gasolina hoy, 10 de diciembre",
-    "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-10-diciembre",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-10T07:42:04Z",
-    "resumen": "La gasolina y el diésel siguen dando un pequeño respiro a los conductores. La tendencia a la baja se mantiene desde hace varias semanas y llegamos al 10 de diciembre con unos carburantes algo más baratos que a finales de septiembre. Una buena noticia para quienes tienen que llenar el depósito, especialmente estas fechas en las que muchos empiezan a preparar sus desplazamientos por Navidad. A esta…",
-    "imagen": "https://i.blogs.es/e66dcf/gasolina/1024_2000.jpeg"
+    "fecha": "2026-12-10T10:30:00Z",
+    "resumen": "Era abril de 2021 y una empresa de transportes tenía un encargo: trasladar desde Italia 24.118 litros de vino lambrusco hasta Navarra , a las Bodegas Ontañón. El problema llegó cuando el vino ya estaba en su destino y el personal de la bodega lo inspeccionó: estaba contaminado con restos de aceite de una carga anterior, según se han hecho eco desde El Blog Salmón . Tuvieron que tirarlo todo, y la…",
+    "imagen": "https://i.blogs.es/9e8fbd/janeb13-truck-1181063_1920/1024_2000.jpeg"
   },
   {
     "titulo": "Salen a remate más de 30 autos y camionetas de Toyota, Jeep y Mercedes Benz",
@@ -512,14 +512,6 @@
     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631806.jpg"
   },
   {
-    "titulo": "Por fin puedes estrenar esta llamativa naked deportiva con dos cilindros, 75 CV y súper equipada por lo que cuesta una scooter mediana",
-    "link": "https://www.diariomotor.com/motos/letbe-arthur-precio/",
-    "fuente": "Diariomotor (ES)",
-    "fecha": "2026-12-10T07:00:49Z",
-    "resumen": "Hay motos que cuestan un dineral y luego vienen tan peladas que casi tienes que pagar aparte por el manillar. Por suerte, también hay fabricantes que apuestan por ofrecer mucha moto por poco dinero . La protagonista de hoy juega precisamente esa carta, con una estética que entra por los ojos, un motor de 75 CV y un equipamiento que ya quisieran algunas rivales bastante más caras. Dos cilindros y…",
-    "imagen": "https://www.diariomotor.com/imagenes/2025/06/Letbe-Arthur-700-ABS14-684bed1d805ef.jpg?class=OG"
-  },
-  {
     "titulo": "50.000 autos en Juego: cómo afectará a fabricantes e importadores el cupo 2027",
     "link": "https://www.iprofesional.com/autos/471619-50000-autos-en-juego-como-afectara-a-fabricantes-e-importadores-el-cupo-2027",
     "fuente": "iProfesional",
@@ -528,12 +520,12 @@
     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/09/602715.jpg"
   },
   {
-    "titulo": "Alemania se enfrenta a su mayor dilema: tecnología china, o estadounidense, la elección que ha de resolver Volkswagen",
-    "link": "https://www.diariomotor.com/noticia/volkswagen-dilema-software-estados-unidos-china/",
-    "fuente": "Diariomotor (ES)",
-    "fecha": "2026-12-10T06:30:41Z",
-    "resumen": "En Estados Unidos ha nacido uno de los proyectos - que parten desde cero - más prometedores de la industria. De alguna forma, la sensación que nos transmite ese la de estar contemplando los primeros tiempos de Tesla. Cuando Rivian nos desveló el R3, el que ilustra esta entrada, y en el que rápidamente hallamos similitudes con uno de los coches más representativos de la industria europea, el Golf…",
-    "imagen": "https://www.diariomotor.com/imagenes/2024/03/rivian-r3-2026-12.jpg?class=OG"
+    "titulo": "Adiós a las baterías que pierden capacidad con los años: un nuevo sistema de recarga consigue que se reparen solas",
+    "link": "https://www.motorpasion.com/observatorio-motorpasion/adios-a-baterias-que-pierden-capacidad-anos-nuevo-sistema-recarga-consigue-que-se-reparen-solas",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-10T09:21:20Z",
+    "resumen": "Uno de los grandes problemas de las baterías de los coches eléctricos es que, en mayor o menos medida, pierden capacidad con el paso del tiempo y los sucesivos ciclos de carga. Una degradación que preocupa especialmente a la industria, ya que la batería es uno de los componentes más caros del vehículo y su estado condiciona tanto la autonomía como su valor de reventa. Ahora, un equipo de…",
+    "imagen": "https://i.blogs.es/68eb19/bateria-bmw/1024_2000.jpeg"
   },
   {
     "titulo": "Cuál es el auto 0 km más barato de Argentina en diciembre y cuánto cuesta",
@@ -542,6 +534,38 @@
     "fecha": "2026-12-10T09:11:00Z",
     "resumen": "Se renovó y recuperó el podio como puerta de entrada al mercado de vehículos nuevos y baratos. Otros modelos que se ubican cerca con promociones (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/01/610404.jpg"
+  },
+  {
+    "titulo": "Más barato que un Audi, o un Mercedes, el Bentley coreano, el Maybach de Hyundai, es el lujo personalizado y una joya para huir de los SUV",
+    "link": "https://www.diariomotor.com/noticia/genesis-g90-2027/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-10T08:31:53Z",
+    "resumen": "Es posible que Genesis no te sugiera demasiado, pero en Corea del Sur es el principal exponente de su industria de lujo local, y del mejor trabajo de Hyundai Motor Company. El lector avezado probablemente recuerde que durante un tiempo en España podría comprarse el Hyundai Genesis, una berlina de lujo. También es posible que conozca que la marca Genesis de Hyundai está llegando a España. Pero lo…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/12/genesis-g90-2027-06-copia-6b1a6278c98c2.jpg?class=OG"
+  },
+  {
+    "titulo": "Precios de la gasolina hoy, 10 de diciembre",
+    "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-10-diciembre",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-10T07:42:04Z",
+    "resumen": "La gasolina y el diésel siguen dando un pequeño respiro a los conductores. La tendencia a la baja se mantiene desde hace varias semanas y llegamos al 10 de diciembre con unos carburantes algo más baratos que a finales de septiembre. Una buena noticia para quienes tienen que llenar el depósito, especialmente estas fechas en las que muchos empiezan a preparar sus desplazamientos por Navidad. A esta…",
+    "imagen": "https://i.blogs.es/e66dcf/gasolina/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Por fin puedes estrenar esta llamativa naked deportiva con dos cilindros, 75 CV y súper equipada por lo que cuesta una scooter mediana",
+    "link": "https://www.diariomotor.com/motos/letbe-arthur-precio/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-10T07:00:49Z",
+    "resumen": "Hay motos que cuestan un dineral y luego vienen tan peladas que casi tienes que pagar aparte por el manillar. Por suerte, también hay fabricantes que apuestan por ofrecer mucha moto por poco dinero . La protagonista de hoy juega precisamente esa carta, con una estética que entra por los ojos, un motor de 75 CV y un equipamiento que ya quisieran algunas rivales bastante más caras. Dos cilindros y…",
+    "imagen": "https://www.diariomotor.com/imagenes/2025/06/Letbe-Arthur-700-ABS14-684bed1d805ef.jpg?class=OG"
+  },
+  {
+    "titulo": "Alemania se enfrenta a su mayor dilema: tecnología china, o estadounidense, la elección que ha de resolver Volkswagen",
+    "link": "https://www.diariomotor.com/noticia/volkswagen-dilema-software-estados-unidos-china/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-10T06:30:41Z",
+    "resumen": "En Estados Unidos ha nacido uno de los proyectos - que parten desde cero - más prometedores de la industria. De alguna forma, la sensación que nos transmite ese la de estar contemplando los primeros tiempos de Tesla. Cuando Rivian nos desveló el R3, el que ilustra esta entrada, y en el que rápidamente hallamos similitudes con uno de los coches más representativos de la industria europea, el Golf…",
+    "imagen": "https://www.diariomotor.com/imagenes/2024/03/rivian-r3-2026-12.jpg?class=OG"
   },
   {
     "titulo": "Aunque no es muy conocido, Volkswagen tiene motores de combustión gigantes de 112.000 CV y varios pisos de altura, y venderá parte de ese negocio por 6.000 millones de euros",
