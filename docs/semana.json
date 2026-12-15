@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T12:47:05Z",
+  "actualizado": "2026-12-15T14:50:05Z",
   "desde": "2026-12-08",
   "hasta": "2026-12-15",
   "destacadas": [
@@ -19,13 +19,41 @@
       ]
     },
     {
+      "titulo": "Más barata que Toyota Hilux: la pick up de Fiat con precio competitivo, 200 CV y caja automática",
+      "link": "https://autotest.com.ar/noticias/mas-barata-que-toyota-hilux-la-pick-up-de-fiat-con-precio-competitivo-200-cv-y-caja-automatica/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T14:15:45Z",
+      "resumen": "La pick up nacional de Fiat ajustó su gama con rebajas en tres versiones y subas en dos. La Ranch automática 4×4 tuvo el recorte más fuerte y quedó a $72.370.000.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2025/10/Fiat-Titano-perfil-1.jpg",
+      "menciones": 22,
+      "fuentes": [
+        "Autotest",
+        "iProfesional",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "El Toyota Corolla Cross más barato: menos de 52 millones, 170 CV y caja automática",
+      "link": "https://autotest.com.ar/noticias/el-toyota-corolla-cross-mas-barato-menos-de-52-millones-170-cv-y-caja-automatica/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T13:30:50Z",
+      "resumen": "El Toyota Corolla Cross XLI ofrece un motor naftero 2.0 de 170 CV, caja automática CVT y seguridad activa Toyota Safety Sense a un precio de $51.918.000 en Argentina.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/07/Toyota-Corolla-Cross-XLI-perfil.jpg",
+      "menciones": 25,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)",
+        "iProfesional"
+      ]
+    },
+    {
       "titulo": "Jeep Compass: cuánto cuesta en diciembre el SUV con motor turbo y caja automática",
       "link": "https://autotest.com.ar/noticias/jeep-compass-cuanto-cuesta-en-diciembre-el-suv-con-motor-turbo-y-caja-automatica/",
       "fuente": "Autotest",
       "fecha": "2026-12-15T12:21:03Z",
       "resumen": "El Jeep Compass ha actualizado sus precios en diciembre y ahora parte de $72.500.000 en Argentina. Con opciones de tracción 4x2 o 4x4 y motores de hasta 272 CV, el SUV ofrece diversas configuraciones para distintos gustos y necesidades.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Jeep-Compass-Sport-3.jpg",
-      "menciones": 25,
+      "menciones": 8,
       "fuentes": [
         "Autotest",
         "El Economista",
@@ -39,38 +67,10 @@
       "fecha": "2026-12-15T12:19:00Z",
       "resumen": "La Cámara de Representantes de EE.UU. aprobó un proyecto de ley que prohíbe no sólo la ventas de los vehículos sino también las tecnologías del Gigante Asiático. China, en alerta, convocó a automotrices estadounidenses que dieron su apoyo. ¿Qué pasará en Senado?",
       "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2134bd80632__950x512.webp",
-      "menciones": 3,
+      "menciones": 4,
       "fuentes": [
         "Diariomotor (ES)",
         "El Economista",
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "El Skoda Octavia ya tiene un motor híbrido con la fórmula de Toyota, de 136 o 170 CV, y sólo gasta 4,6 litros cada 100 km",
-      "link": "https://www.diariomotor.com/noticia/skoda-octavia-hybrid-toma-de-contacto/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-15T08:00:49Z",
-      "resumen": "Han tardado años en lanzarlo y, cuando por fin lo han hecho, ha sido de manera muy discreta, como si se tratase de una tecnología más que llega para completar su gama y no de la que de verdad puede meterlos de lleno en la pelea comercial que, de momento, tienen ganada Toyota y Renault y en la que los chinos han conseguido entrar. Hablo del motor híbrido convencional de Volkswagen , que ya está…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Skoda-Octavia-hybrid-toma-de-contacto-29-6b1ffb76a4af2.jpg?class=OG",
-      "menciones": 9,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)",
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Nueva Toyota Hilux SRX: la pick up híbrida con 204 CV y caja automática de 8 marchas que se lanzará en 2027",
-      "link": "https://autotest.com.ar/noticias/nueva-toyota-hilux-srx-la-pick-up-hibrida-con-204-cv-y-caja-automatica-de-8-marchas-que-se-lanzara-en-2027/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-14T20:30:39Z",
-      "resumen": "La nueva Toyota Hilux SRX Mild Hybrid será lanzada en Argentina en el segundo semestre de 2027, con un motor 2.8 turbodiésel y asistencia eléctrica de 48 voltios.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Hilux-SRX-Mild-Hybrid-caja.jpg",
-      "menciones": 5,
-      "fuentes": [
-        "Autotest",
-        "iProfesional",
         "Megautos"
       ]
     },
@@ -88,13 +88,13 @@
       ]
     },
     {
-      "titulo": "Hyundai Creta: el SUV que cuesta desde 27.000 dólares y compite contra Toyota Yaris Cross",
-      "link": "https://autotest.com.ar/noticias/hyundai-creta-el-suv-que-cuesta-desde-27-000-dolares-y-compite-contra-toyota-yaris-cross/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-14T19:30:16Z",
-      "resumen": "La Hyundai Creta arranca en USD 27.500 en Argentina con motor 1.5 de 115 CV, caja automática IVT, tracción delantera y seis airbags de serie.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nueva-Hyundai-Creta-teaser-1.jpg",
-      "menciones": 21,
+      "titulo": "El Skoda Octavia ya tiene un motor híbrido con la fórmula de Toyota, de 136 o 170 CV, y sólo gasta 4,6 litros cada 100 km",
+      "link": "https://www.diariomotor.com/noticia/skoda-octavia-hybrid-toma-de-contacto/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-15T08:00:49Z",
+      "resumen": "Han tardado años en lanzarlo y, cuando por fin lo han hecho, ha sido de manera muy discreta, como si se tratase de una tecnología más que llega para completar su gama y no de la que de verdad puede meterlos de lleno en la pelea comercial que, de momento, tienen ganada Toyota y Renault y en la que los chinos han conseguido entrar. Hablo del motor híbrido convencional de Volkswagen , que ya está…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Skoda-Octavia-hybrid-toma-de-contacto-29-6b1ffb76a4af2.jpg?class=OG",
+      "menciones": 5,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -120,7 +120,7 @@
       "fecha": "2026-12-14T16:20:33Z",
       "resumen": "La nueva generación del Nissan Skyline llegará a Japón en 2027 con un diseño que revive aspectos clásicos y opciones mecánicas que los fanáticos del motor han estado esperando.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-Skyline-2027-perfil.jpg",
-      "menciones": 3,
+      "menciones": 2,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -179,6 +179,102 @@
       ]
     },
     {
+      "titulo": "El Salón de la Moto tiene fecha y lugar para 2027 con 71 marcas",
+      "link": "https://www.iprofesional.com/autos/472174-el-salon-de-la-moto-tiene-fecha-y-lugar-para-2027-con-71-marcas",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-15T14:24:00Z",
+      "resumen": "Una pista de Súper Enduro de 3.500 m², 71 marcas entre fabricantes y proveedores del sector, y una pista de Test Ride serán parte del encuentro (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632326.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Mantener un auto en Argentina en diciembre puede salir más de medio millón de pesos",
+      "link": "https://www.iprofesional.com/autos/472170-cuanto-cuesta-mantener-un-auto-en-argentina-en-diciembre-y-que-gastos-hay-que-sumar",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-15T14:04:00Z",
+      "resumen": "Tener un vehículo implica mucho más que cargar combustible. Seguro, patente, y estacionamiento llegan a igualar el alquiler de un monoambiente (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/618049.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Francia tiene un cementerio de coches nuevos: hay cientos de vehículos eléctricos chinos valorados en millones de euros aparcados en una campa desde hace años",
+      "link": "https://www.motorpasion.com/industria/francia-tiene-cementerio-coches-nuevos-hay-cientos-vehiculos-electricos-chinos-valorados-millones-euros-aparcados-campa-hace-anos",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-15T14:02:04Z",
+      "resumen": "Antes de que las marcas chinas invadieran Europa con sus coches eléctricos, el empresario francés Didier Sirgue se anticipó y tomó varias decisiones empresariales que, a priori, deberían de haber salido bien. De paso, apostó por Fisker. Finalmente, acuerdos comerciales inesperados y la bancarrota de Fisker han hecho que las apuestas de Didier salieran muy mal. Ahora tiene cientos de coches…",
+      "imagen": "https://i.blogs.es/2ce4c0/sn-diffusion-3/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Toyota prepara una pick up superior a la Hilux para competir contra la Ford Ranger Raptor",
+      "link": "https://autotest.com.ar/noticias/toyota-prepara-una-pick-up-superior-a-la-hilux-para-competir-contra-la-ford-ranger-raptor/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T13:54:04Z",
+      "resumen": "La pickup se fabricará en Zárate, apuntará al segmento mediano y sumará una mecánica híbrida flex con foco regional.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/Toyota-Tacoma-perfil-2.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Cuesta menos de 17000 dólares: Volkswagen lanzó el renovado sedán más compacto que Vento con motor turbo",
+      "link": "https://autotest.com.ar/noticias/cuesta-menos-de-17000-dolares-volkswagen-lanzo-el-renovado-sedan-mas-compacto-que-vento-con-motor-turbo/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T13:51:16Z",
+      "resumen": "Volkswagen ya lanzó el Virtus 2027 en México con una gama más corta, motor turbo, precios confirmados y algunas modificaciones clave para competir en lo más alto del segmento más económico. El sedán que se posiciona por debajo de Vento ya no se ofrece en la versión Comfortline y dejó la oferta dividida entre Trendline, […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Volkswagen-Virtus.jpg",
+      "menciones": 20,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Aston Martin rompe con un socio que fabrica drones para Israel: \"No puede ser que Fernando Alonso sea embajador de UNICEF y conduzca un coche con su logo\"",
+      "link": "https://www.motorpasion.com/formula1/aston-martin-rompe-socio-que-fabrica-drones-para-israel-no-puede-ser-que-fernando-alonso-sea-embajador-unicef-conduzca-coche-este-logo",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-15T13:31:58Z",
+      "resumen": "Tras su escalada de violencia en Gaza en los dos últimos años, los acuerdos de patrocinio con empresas israelíes generan no poca controversia. El último capítulo lo ha escrito Aston Martin . El equipo de Fórmula 1 de ha anunciado que rompe su contrato con Ondas , tecnológica con un contrato millonario con el Ministerio de Defensa de Israel para la fabricación de drones militares . Un matrimonio…",
+      "imagen": "https://i.blogs.es/4b8529/portada-mop-1797336997309/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "FOTON cierra una histórica temporada debut en el TC Pick Up",
+      "link": "https://autotest.com.ar/transportes/foton-cierra-una-historica-temporada-debut-en-el-tc-pick-up/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T13:24:14Z",
+      "resumen": "FOTON cierra una histórica temporada debut en el TC Pick Up peleando el campeonato hasta la última fecha. En su primer año en la categoría de la ACTC, la marca representada por Grupo Corven fue gran protagonista con tres camionetas Tunland en pista. Mariano Werner llegó con chances de título a la definición en La […]",
+      "imagen": "https://transportemundial.com.ar/wp-content/uploads/2026/12/FOTON-AUTODROMO-53.JPG.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Es oficial: Europa permitirá a los Tesla activar conducción autónoma FSD también en ciudad. La veremos pronto en España",
+      "link": "https://www.motorpasion.com/tecnologia/oficial-europa-permitira-a-tesla-activar-conduccion-autonoma-fsd-tambien-ciudad-veremos-pronto-espana",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-15T13:01:59Z",
+      "resumen": "A Tesla le ha costado bastante que su sistema de conducción seminautónoma se apruebe uniformemente en territorio comunitario. Ha tenido que hacer concesiones, porque tras la presión de Alemania, aceptó cambiar el nombre a 'Tesla Assisted Driving' o Full Self-Driving (Supervised)'. Pero según ha comunicado la firma de Elon Musk y posteriormente Reuters , los países de la UE han votado a favor de…",
+      "imagen": "https://i.blogs.es/272506/portada-mop-1797338745974/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
       "titulo": "Renault Clio: 17 millones de unidades vendidas y una nueva generación híbrida que consume solo 3,9 litros cada 100 km",
       "link": "https://autotest.com.ar/noticias/renault-clio-17-millones-de-unidades-vendidas-y-una-nueva-generacion-hibrida-que-consume-solo-39-litros-cada-100-km/",
       "fuente": "Autotest",
@@ -209,103 +305,7 @@
       "fecha": "2026-12-15T12:30:24Z",
       "resumen": "Toyota presentó en Malasia la actualización del Yaris 2027 con un diseño renovado, mejoras en tecnología y mayor equipamiento de seguridad.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Yaris-2027-teaser-1.jpg",
-      "menciones": 21,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Mercedes-Benz entregó un nuevo Actros para la formación de camioneros",
-      "link": "https://www.megautos.com/mercedes-benz-actros-dia-del-camionero-2026/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-15T12:08:09Z",
-      "resumen": "En el Día del Camionero, la compañía entregó un Actros 2548 LS/33 a la Fundación Profesional para el Transporte, institución con la que colabora desde hace 15 años en la capacitación de conductores profesionales. La entrada Mercedes-Benz entregó un nuevo Actros para la formación de camioneros aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Actros-2548-LS33.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Los alemanes crearon un tanque casi indestructible para la Segunda Guerra Mundial. Lo que no esperaban es que tampoco pudiera moverse",
-      "link": "https://www.motorpasion.com/tecnologia/alemanes-crearon-tanque-casi-indestructible-para-segunda-guerra-mundial-que-no-esperaban-que-tampoco-pudiera-moverse",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-15T12:01:57Z",
-      "resumen": "La Segunda Guerra Mundial dejó algunas de las máquinas más raras que el ser humano podría haber llegado a imaginar. En concreto las de la ingeniería alemana son de las más curiosas, y el Panzer II Ausf. J, código en clave VK 16.01 , probablemente tiene un sitio de honor en esa lista de experimentos raros . Era un tanque ligero, sí, pero con 80 mm de blindaje en el frontal (una barrabasada y una…",
-      "imagen": "https://i.blogs.es/d322db/portada-mop-1797330625710/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Peugeot 408: cuánto cuesta el modelo que combina características de sedán y SUV",
-      "link": "https://autotest.com.ar/noticias/peugeot-408-cuanto-cuesta-el-modelo-que-combina-caracteristicas-de-sedan-y-suv/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T12:00:16Z",
-      "resumen": "El fastback de Peugeot cuesta $79.170.000 en diciembre, mantiene el valor de noviembre y ofrece motor de 215 CV y baúl de 536 litros.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Peugeot-408-6.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "659 CV con dos motores y 170 funciones: Jeep presentó un nuevo SUV por encima de Compass",
-      "link": "https://autotest.com.ar/noticias/659-cv-con-dos-motores-y-mas-de-170-funciones-jeep-presento-un-nuevo-suv-por-encima-de-compass/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T11:35:24Z",
-      "resumen": "Jeep presentó el Recon, su primer SUV 100% eléctrico, con 659 CV de potencia, tracción 4×4 y múltiples novedades que explican por qué se posiciona por encima de Compass y en lo más alto de la gama. El SUV fue desarrollado desde cero para el manejo todoterreno y llega como el primer modelo a batería […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Jeep-Recon.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Así es el Peugeot 208 más barato que se puede comprar en diciembre",
-      "link": "https://autotest.com.ar/noticias/asi-es-el-peugeot-208-mas-barato-que-se-puede-comprar-en-diciembre/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T11:32:22Z",
-      "resumen": "El 208 Like MT quedó como acceso de gama: motor 1.3 de 96 CV, caja manual y precio oficial de $44.590.000.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Peugeot-208-Like.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "La Ford Maverick que cuesta casi lo mismo que una Territory full: 253 CV y tracción integral",
-      "link": "https://autotest.com.ar/noticias/la-ford-maverick-que-cuesta-casi-lo-mismo-que-una-territory-full-253-cv-y-traccion-integral/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T11:30:21Z",
-      "resumen": "La Ford Maverick XLT cuesta $63.613.100 en noviembre y queda a solo $1.386.400 de la Territory Platinum. La pick up compacta ofrece motor 2.0 EcoBoost de 253 CV, tracción integral permanente, caja automática de ocho marchas y buena dotación de seguridad.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Ford-Maverick-XLT-caja.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Nissan Versa 2027: seis versiones, bajo consumo y más tecnología para competir entre los sedanes",
-      "link": "https://autotest.com.ar/noticias/nissan-versa-2027-seis-versiones-bajo-consumo-y-mas-tecnologia-para-competir-entre-los-sedanes/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T11:13:50Z",
-      "resumen": "El sedán subcompacto mantiene motor 1.6 de 118 hp, ofrece seis versiones y arranca en 353,990 pesos en México.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-versa2.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Renault renovará el SUV que está arriba de Duster y enfrenta a Corolla Cross: 160 CV y precio más bajo",
-      "link": "https://autotest.com.ar/noticias/renault-renovara-el-suv-que-esta-arriba-de-duster-y-enfrenta-a-corolla-cross-160-cv-y-precio-mas-bajo/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T11:04:50Z",
-      "resumen": "Renault lanzará el renovado Austral, el SUV mediano rival de Toyota Corolla Cross, con una versión híbrida más accesible y una mecánica de 160 CV pensada para bajar consumo, reducir emisiones y quedar por debajo del precio de las E-Tech Full Hybrid de 200. La compañía francesa quiere ampliar la base de clientes para uno […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Renault-Austral.jpg",
-      "menciones": 1,
+      "menciones": 3,
       "fuentes": [
         "Autotest"
       ]
