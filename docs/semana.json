@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T10:48:23Z",
+  "actualizado": "2026-12-15T12:47:05Z",
   "desde": "2026-12-08",
   "hasta": "2026-12-15",
   "destacadas": [
@@ -13,6 +13,34 @@
       "menciones": 4,
       "fuentes": [
         "Autotest",
+        "Diariomotor (ES)",
+        "El Economista",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Jeep Compass: cuánto cuesta en diciembre el SUV con motor turbo y caja automática",
+      "link": "https://autotest.com.ar/noticias/jeep-compass-cuanto-cuesta-en-diciembre-el-suv-con-motor-turbo-y-caja-automatica/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T12:21:03Z",
+      "resumen": "El Jeep Compass ha actualizado sus precios en diciembre y ahora parte de $72.500.000 en Argentina. Con opciones de tracción 4x2 o 4x4 y motores de hasta 272 CV, el SUV ofrece diversas configuraciones para distintos gustos y necesidades.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Jeep-Compass-Sport-3.jpg",
+      "menciones": 25,
+      "fuentes": [
+        "Autotest",
+        "El Economista",
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "EE.UU. está a un paso de prohibir autos y tecnologías chinas al menos hasta 2042",
+      "link": "https://eleconomista.com.ar/autos/eeuu-esta-paso-prohibir-autos-tecnologias-chinas-menos-2042-n100487",
+      "fuente": "El Economista",
+      "fecha": "2026-12-15T12:19:00Z",
+      "resumen": "La Cámara de Representantes de EE.UU. aprobó un proyecto de ley que prohíbe no sólo la ventas de los vehículos sino también las tecnologías del Gigante Asiático. China, en alerta, convocó a automotrices estadounidenses que dieron su apoyo. ¿Qué pasará en Senado?",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2134bd80632__950x512.webp",
+      "menciones": 3,
+      "fuentes": [
         "Diariomotor (ES)",
         "El Economista",
         "Megautos"
@@ -39,10 +67,23 @@
       "fecha": "2026-12-14T20:30:39Z",
       "resumen": "La nueva Toyota Hilux SRX Mild Hybrid será lanzada en Argentina en el segundo semestre de 2027, con un motor 2.8 turbodiésel y asistencia eléctrica de 48 voltios.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Hilux-SRX-Mild-Hybrid-caja.jpg",
-      "menciones": 9,
+      "menciones": 5,
       "fuentes": [
         "Autotest",
         "iProfesional",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Día del Camionero: Mercedes-Benz Camiones y Buses reafirma su compromiso con quienes mantienen al país en movimiento",
+      "link": "https://autotest.com.ar/transportes/dia-del-camionero-mercedes-benz-camiones-y-buses-reafirma-su-compromiso/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T12:29:43Z",
+      "resumen": "En el Día del Camionero, Mercedes-Benz Camiones y Buses reconoce a los profesionales que recorren diariamente las rutas argentinas y acompañan el desarrollo de los sectores productivos que impulsan la economía del país. En este contexto, la compañía entregó un nuevo Actros 2548 LS/33 a la Fundación Profesional para el Transporte (FPT) —brazo académico de […]",
+      "imagen": "https://transportemundial.com.ar/wp-content/uploads/2026/12/img_FinaldelConcursoNacionaldeConductores2026.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest",
         "Megautos"
       ]
     },
@@ -53,7 +94,7 @@
       "fecha": "2026-12-14T19:30:16Z",
       "resumen": "La Hyundai Creta arranca en USD 27.500 en Argentina con motor 1.5 de 115 CV, caja automática IVT, tracción delantera y seis airbags de serie.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nueva-Hyundai-Creta-teaser-1.jpg",
-      "menciones": 26,
+      "menciones": 21,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -79,7 +120,7 @@
       "fecha": "2026-12-14T16:20:33Z",
       "resumen": "La nueva generación del Nissan Skyline llegará a Japón en 2027 con un diseño que revive aspectos clásicos y opciones mecánicas que los fanáticos del motor han estado esperando.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-Skyline-2027-perfil.jpg",
-      "menciones": 4,
+      "menciones": 3,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -96,19 +137,6 @@
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Auto 0km más barato: cuál es en diciembre de 2026 y cuánto cuesta en Argentina",
-      "link": "https://eleconomista.com.ar/autos/auto-0km-mas-barato-diciembre-2026-cuanto-cuesta-argentina-n100440",
-      "fuente": "El Economista",
-      "fecha": "2026-12-14T13:43:00Z",
-      "resumen": "El segmento de entrada ofrece alternativas de distintas marcas y motorizaciones. Qué modelo lidera la comparación por precio de lista y qué características tiene su versión más accesible.",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b1ff22461592__950x512.webp",
-      "menciones": 2,
-      "fuentes": [
-        "El Economista",
-        "iProfesional"
       ]
     },
     {
@@ -151,160 +179,135 @@
       ]
     },
     {
-      "titulo": "Volkswagen T-Cross full o Taos base: ¿cuál conviene por casi el mismo precio?",
-      "link": "https://autotest.com.ar/comparativos/volkswagen-t-cross-full-o-taos-base-cual-conviene-por-casi-el-mismo-precio/",
+      "titulo": "Renault Clio: 17 millones de unidades vendidas y una nueva generación híbrida que consume solo 3,9 litros cada 100 km",
+      "link": "https://autotest.com.ar/noticias/renault-clio-17-millones-de-unidades-vendidas-y-una-nueva-generacion-hibrida-que-consume-solo-39-litros-cada-100-km/",
       "fuente": "Autotest",
-      "fecha": "2026-12-15T10:47:26Z",
-      "resumen": "La versión de entrada del Taos queda $608.400 por debajo del T-Cross Highline, con más motor y baúl, pero menos asistencias.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Volkswagen-T-Cross-o-Taos.jpg",
-      "menciones": 2,
+      "fecha": "2026-12-15T12:33:53Z",
+      "resumen": "El compacto francés alcanzó una cifra histórica tras seis generaciones, 120 países y más de 35 años de presencia en el mercado.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Clio-generaciones.jpg",
+      "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "El Volkswagen Nivus turbo cuesta 3,7 millones menos que el Tera: qué ofrece cada uno",
-      "link": "https://autotest.com.ar/noticias/el-volkswagen-nivus-turbo-cuesta-37-millones-menos-que-el-tera-que-ofrece-cada-uno/",
+      "titulo": "Pagó 1.000 euros por un Aston Martin DB5 en 1973 y lo dejó abandonado durante 50 años. Ahora es una joya que vale más de un millón",
+      "link": "https://www.motorpasion.com/aston-martin/pago-1-000-euros-aston-martin-db5-1973-dejo-abandonado-durante-50-anos-ahora-joya-que-vale-millon",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-15T12:32:00Z",
+      "resumen": "El Aston Martin DB5 es mucho más que un coche clásico. Su silueta elegante ya es parte del imaginario colectivo, de la historia de la automoción e incluso del cine. Pero lo que nadie esperaba era que uno de ellos hubiera pasado cinco décadas oxidándose frente a una casa en Gales, bajo la lluvia y el olvido. El protagonista de esta historia es John Williams, un soldador galés que en 1973 vio un…",
+      "imagen": "https://i.blogs.es/1259ae/aston-oxidado/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Nuevo diseño y más seguridad: así es el Toyota Yaris 2027 con siete airbags y pantalla de 9 pulgadas",
+      "link": "https://autotest.com.ar/noticias/nuevo-diseno-y-mas-seguridad-asi-es-el-toyota-yaris-2027-con-siete-airbags-y-pantalla-de-9-pulgadas/",
       "fuente": "Autotest",
-      "fecha": "2026-12-15T10:38:17Z",
-      "resumen": "El Nivus Sense 170 TSI queda por debajo del Tera Trend 1.6 MSI en la lista de diciembre. Motor, baúl, seguridad y equipamiento.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/Volkswagen-Nivus-Sense-trasera-1.jpg",
+      "fecha": "2026-12-15T12:30:24Z",
+      "resumen": "Toyota presentó en Malasia la actualización del Yaris 2027 con un diseño renovado, mejoras en tecnología y mayor equipamiento de seguridad.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Yaris-2027-teaser-1.jpg",
       "menciones": 21,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "El todoterreno más barato de España ahora tiene una versión más puntera, aunque sigue con un motor diésel de 185 CV y \"la\" caja ZF8",
-      "link": "https://www.diariomotor.com/noticia/baw-212-x03/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-15T10:25:41Z",
-      "resumen": "El BAW 212 se ha convertido en una de las sorpresas del mercado español. Comercializado en nuestro país durante este año como Yudo 6 o Yooudooo 6, este todoterreno de estética retro ha conseguido matricular 549 unidades en lo que va de 2026 , situándose muy cerca de los números de consagrados 4x4 como el Toyota Land Cruiser o el Land Rover Defender. Ahora, la familia 212 crece en Europa con una…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/BAW-212-X03-2-6b2112df53d5e.jpeg?class=OG",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Florian Huettl, CEO de Opel: \"Tenemos que instalar tecnología que muchos clientes no quieren en sus coches\"",
-      "link": "https://www.motorpasion.com/industria/florian-huettl-ceo-opel-tenemos-que-instalar-tecnologia-que-muchos-clientes-no-quieren-sus-coches",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-15T09:58:00Z",
-      "resumen": "La UE es desde hace mucho tiempo un referente si de coches seguros se trata. Aquí Euro NCAP va endureciendo cada año los requisitos para que los fabricantes puedan llevarse las cinco estrellas en las pruebas de choque, y eso significa una cosa: cuanto más seguros tengan que ser los vehículos , serán más caros . En una reciente entrevista , el CEO de Opel, Florian Huettl, ha hablado sobre los…",
-      "imagen": "https://i.blogs.es/8e540e/portada-mop-1797328539690/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Precios de la gasolina hoy, 15 de diciembre",
-      "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-15-diciembre",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-15T08:33:50Z",
-      "resumen": "Llegamos al ecuador de diciembre continuando con la tendencia en el precio de los combustibles que llevamos viendo desde hace semanas: el gasóleo y la gasolina son hoy más baratos que ayer. Las bajadas diarias han sido tímidas, pero ya llevan mucho tiempo acumulándose y se notan mucho: ir a la gasolinera es bastante más llevadero que hace unos meses. Y es que, tras los últimos movimientos,…",
-      "imagen": "https://i.blogs.es/99ba55/gasolina/1024_2000.jpeg",
-      "menciones": 5,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Diseñada en Italia, y fabricada en Asia, esta nueva todoterreno para el A2 es espectacular, debería ser barata, y supone el regreso de una marca con mucha historia",
-      "link": "https://www.diariomotor.com/motos/phelon-and-moore-capetown-5/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-15T08:30:22Z",
-      "resumen": "Dos mujeres, una moto, un sidecar y un remolque con una tienda de campaña. Con semejante aparejo, Theresa Wallach y Florence Blenkiron salieron de Londres en 1934 para cruzar el Sáhara y, ya en 1935, llegar a Ciudad del Cabo, en Sudáfrica, después de haber recorrido 21.720 kilómetros en una Phelon & Moore Panther . Y ahora ya sabéis por qué esta suerte de Honda NX500 británica, que debería llegar…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/phelonandmoore-capetown-5-rally-2027-01-copia-6b20f61f363cb.jpg?class=OG",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "El error de contratar un seguro a todo riesgo para una camper: ni te cubre el portátil, ni la bici, ni ningún objeto de valor",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/error-contratar-seguro-a-todo-riesgo-para-camper-te-cubre-portatil-bici-ningun-objeto-valor",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-15T07:31:24Z",
-      "resumen": "Cuando hablamos del seguro de furgonetas camper y autocaravanas , siempre es recomendable contratar la póliza con aseguradoras especializadas en vehículos camper . Son las que mejor cobertura ofrecen para el equipamiento camperizado, pues no distinguen que sea de fábrica (camperización de serie) u homologado después (camperización independiente). Pero una de las preguntas habituales es si también…",
-      "imagen": "https://i.blogs.es/7816a5/camper-robo-buena-02/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "El mismo coche, con el mismo motor y el mismo cambio, puede remolcar 300 kg más, y la explicación está en una cuesta",
-      "link": "https://www.diariomotor.com/noticia/capacidad-remolque-coche-pendiente-homologacion/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-15T07:00:35Z",
-      "resumen": "Si consultas la ficha técnica de un Škoda Octavia 2.0 TDI de 115 CV en España, encontrarás que su capacidad de remolque con frenos es de 1.500 kg. Sin embargo, si acudes a la documentación técnica internacional del propio fabricante, encontrarás otra cifra: 1.800 kg. No estamos hablando de una versión con tracción total, de un motor más potente ni de una transmisión diferente; el mismo coche tiene…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/11/Skoda-Octavia14-6aedc8b235a18.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "El primer BMW M3 tenía 4 cilindros, el nuevo tiene 4 motores, 850 CV y ya sabemos cuándo lo conoceremos",
-      "link": "https://www.diariomotor.com/noticia/nuevo-bmw-m3-cuatro-motores/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-15T06:30:34Z",
-      "resumen": "¿Quién nos iba a decir hace 40 años que acabaríamos hablando de un BMW M3 con tantos motores como cilindros tenía el primero? Y mira que en estas cuatro décadas hemos visto de todo. Del cuatro cilindros del BMW M3 E30 pasamos a los seis cilindros en línea, por el camino nos encontramos con la bendita locura de un M3 con motor V8 atmosférico, para regresar de nuevo a los seis cilindros en línea,…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/11/bmw-m3-electrico-61-6b01677176a78.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Para Europa, un Nissan fabricado en Reino Unido podría ser más europeo que un Fiat fabricado en Serbia",
-      "link": "https://www.diariomotor.com/noticia/avance-europa-ley-contenido-europeo-coches/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-15T06:00:57Z",
-      "resumen": "¿Qué tienen en común el Nissan Leaf y el Fiat Grande Panda eléctrico? Aparte de que ambos sean eléctricos, y de que poco o nada tenga que ver el uno con el otro, que los dos se fabrican en Europa y ninguno de los dos se fabrica en la Unión Europea . El primero, en Sunderland, en Inglaterra. El segundo, en Kragujevac, en Serbia, en la misma fábrica de la que hasta hace unos años salían los Fiat…",
-      "imagen": "https://www.diariomotor.com/imagenes/2025/10/Nissan-Leaf-2026-11-68eec8f272d18.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "El Fórmula 1 fantasma que enamoró a Senna: un McLaren con motor V12 de Lamborghini que terminó desguazado por contrato",
-      "link": "https://www.motorpasion.com/formula1/formula-1-fantasma-que-enamoro-a-senna-mclaren-motor-v12-lamborghini-que-termino-desguazado-contrato",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-15T05:01:25Z",
-      "resumen": "La Fórmula 1 está llena de historias de coches frustrados, de máquinas más o menos prometedoras que nunca llegaron a pisar la pista. Pero seguramente ninguna alcance los niveles del McLambo: aquel coche con chasis de McLaren y motor V12 de Lamborghini que pudo tener a Ayrton Senna como piloto, pero Ron Dennis lo evitó. El McLambo llegó a existir. Totalmente vestido de blanco, rodó en manos de…",
-      "imagen": "https://i.blogs.es/b1391c/cats/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "La batería está perfecta pero el coche no arranca. Qué pasa en el depósito del coche cuando hiela y por qué tu coche puede dejarte tirado",
-      "link": "https://www.motorpasion.com/revision/bateria-esta-perfecta-coche-no-arranca-que-pasa-deposito-coche-cuando-hiela-que-tu-coche-puede-dejarte-tirado",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-15T05:01:25Z",
-      "resumen": "Ya sabemos que el frío del invierno afecta a la mecánica de los coches y también de forma negativa a las baterías de los coches eléctricos . Las bajas temperaturas hacen que las baterías pierdan efectividad y puede que haya que recurrir a usar de pinzas de arranque o a la técnica del empujón , algo que por cierto hay que evitar siempre que sea posible. Pero las bajas temperaturas no tienen sólo…",
-      "imagen": "https://i.blogs.es/5ceb65/a-revision1/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Estados Unidos avanza para prohibir los autos chinos hasta 2042",
-      "link": "https://www.megautos.com/estados-unidos-prohibicion-autos-chinos/",
+      "titulo": "Mercedes-Benz entregó un nuevo Actros para la formación de camioneros",
+      "link": "https://www.megautos.com/mercedes-benz-actros-dia-del-camionero-2026/",
       "fuente": "Megautos",
-      "fecha": "2026-12-11T00:53:43Z",
-      "resumen": "La Cámara de Representantes aprobó un proyecto que busca impedir la importación, fabricación y comercialización de vehículos chinos. También contempla restricciones al uso de software y componentes electrónicos. La entrada Estados Unidos avanza para prohibir los autos chinos hasta 2042 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Connected-Vehicle-Security-Act-2026-Timeline.jpg",
-      "menciones": 2,
+      "fecha": "2026-12-15T12:08:09Z",
+      "resumen": "En el Día del Camionero, la compañía entregó un Actros 2548 LS/33 a la Fundación Profesional para el Transporte, institución con la que colabora desde hace 15 años en la capacitación de conductores profesionales. La entrada Mercedes-Benz entregó un nuevo Actros para la formación de camioneros aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Actros-2548-LS33.jpg",
+      "menciones": 1,
       "fuentes": [
-        "Diariomotor (ES)",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "Los alemanes crearon un tanque casi indestructible para la Segunda Guerra Mundial. Lo que no esperaban es que tampoco pudiera moverse",
+      "link": "https://www.motorpasion.com/tecnologia/alemanes-crearon-tanque-casi-indestructible-para-segunda-guerra-mundial-que-no-esperaban-que-tampoco-pudiera-moverse",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-15T12:01:57Z",
+      "resumen": "La Segunda Guerra Mundial dejó algunas de las máquinas más raras que el ser humano podría haber llegado a imaginar. En concreto las de la ingeniería alemana son de las más curiosas, y el Panzer II Ausf. J, código en clave VK 16.01 , probablemente tiene un sitio de honor en esa lista de experimentos raros . Era un tanque ligero, sí, pero con 80 mm de blindaje en el frontal (una barrabasada y una…",
+      "imagen": "https://i.blogs.es/d322db/portada-mop-1797330625710/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Peugeot 408: cuánto cuesta el modelo que combina características de sedán y SUV",
+      "link": "https://autotest.com.ar/noticias/peugeot-408-cuanto-cuesta-el-modelo-que-combina-caracteristicas-de-sedan-y-suv/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T12:00:16Z",
+      "resumen": "El fastback de Peugeot cuesta $79.170.000 en diciembre, mantiene el valor de noviembre y ofrece motor de 215 CV y baúl de 536 litros.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Peugeot-408-6.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "659 CV con dos motores y 170 funciones: Jeep presentó un nuevo SUV por encima de Compass",
+      "link": "https://autotest.com.ar/noticias/659-cv-con-dos-motores-y-mas-de-170-funciones-jeep-presento-un-nuevo-suv-por-encima-de-compass/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T11:35:24Z",
+      "resumen": "Jeep presentó el Recon, su primer SUV 100% eléctrico, con 659 CV de potencia, tracción 4×4 y múltiples novedades que explican por qué se posiciona por encima de Compass y en lo más alto de la gama. El SUV fue desarrollado desde cero para el manejo todoterreno y llega como el primer modelo a batería […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Jeep-Recon.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Así es el Peugeot 208 más barato que se puede comprar en diciembre",
+      "link": "https://autotest.com.ar/noticias/asi-es-el-peugeot-208-mas-barato-que-se-puede-comprar-en-diciembre/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T11:32:22Z",
+      "resumen": "El 208 Like MT quedó como acceso de gama: motor 1.3 de 96 CV, caja manual y precio oficial de $44.590.000.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Peugeot-208-Like.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "La Ford Maverick que cuesta casi lo mismo que una Territory full: 253 CV y tracción integral",
+      "link": "https://autotest.com.ar/noticias/la-ford-maverick-que-cuesta-casi-lo-mismo-que-una-territory-full-253-cv-y-traccion-integral/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T11:30:21Z",
+      "resumen": "La Ford Maverick XLT cuesta $63.613.100 en noviembre y queda a solo $1.386.400 de la Territory Platinum. La pick up compacta ofrece motor 2.0 EcoBoost de 253 CV, tracción integral permanente, caja automática de ocho marchas y buena dotación de seguridad.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Ford-Maverick-XLT-caja.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Nissan Versa 2027: seis versiones, bajo consumo y más tecnología para competir entre los sedanes",
+      "link": "https://autotest.com.ar/noticias/nissan-versa-2027-seis-versiones-bajo-consumo-y-mas-tecnologia-para-competir-entre-los-sedanes/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T11:13:50Z",
+      "resumen": "El sedán subcompacto mantiene motor 1.6 de 118 hp, ofrece seis versiones y arranca en 353,990 pesos en México.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-versa2.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Renault renovará el SUV que está arriba de Duster y enfrenta a Corolla Cross: 160 CV y precio más bajo",
+      "link": "https://autotest.com.ar/noticias/renault-renovara-el-suv-que-esta-arriba-de-duster-y-enfrenta-a-corolla-cross-160-cv-y-precio-mas-bajo/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-15T11:04:50Z",
+      "resumen": "Renault lanzará el renovado Austral, el SUV mediano rival de Toyota Corolla Cross, con una versión híbrida más accesible y una mecánica de 160 CV pensada para bajar consumo, reducir emisiones y quedar por debajo del precio de las E-Tech Full Hybrid de 200. La compañía francesa quiere ampliar la base de clientes para uno […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Renault-Austral.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
       ]
     }
   ]
