@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T07:43:47Z",
+  "actualizado": "2026-12-16T08:59:40Z",
   "desde": "2026-12-09",
   "hasta": "2026-12-16",
   "destacadas": [
@@ -58,6 +58,19 @@
       "fuentes": [
         "Diariomotor (ES)",
         "El Economista",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Estos dos SUV deportivos suenan a seis cilindros, pero el más potente tiene 680 CV y ni un solo cilindro: así es el nuevo Mercedes-AMG GLC 53 eléctrico",
+      "link": "https://www.diariomotor.com/noticia/mercedes-amg-glc-53-electrico/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-16T08:00:45Z",
+      "resumen": "En febrero os podíamos contar que los seis cilindros en línea regresaban al Mercedes GLC . Y a estas alturas del año ya podemos hablaros de un segundo Mercedes-AMG GLC 53 que, como el primero, suena a seis cilindros en línea. El de gasolina, con 3 litros de desplazamiento y 449 CV, hace el 0 a 100 km/h en 4,2 segundos. El eléctrico, con 680 CV y 1.080 Nm, hace lo propio en tan solo 3,3 segundos. C…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/mercedes-amg-glc-53-2027-25-copia-6b21595e8159e.jpg?class=OG",
+      "menciones": 2,
+      "fuentes": [
+        "Diariomotor (ES)",
         "Megautos"
       ]
     },
@@ -179,6 +192,18 @@
       ]
     },
     {
+      "titulo": "El vicepresidente de Infiniti, Eric Ledieu, descarta versiones descafeinadas del nuevo Nissan Skyline: \"No vamos a reducir la cilindrada como hacíamos antes\"",
+      "link": "https://www.diariomotor.com/noticia/infiniti-q50s-skyline/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-16T08:30:20Z",
+      "resumen": "Si te digo que me he comprado un Infiniti Q50S , seguramente me preguntes qué motor lleva, cuánto me ha costado y hasta puede que tengas que echar mano de Google para ver qué coche es. Si te digo que me he comprado un Nissan Skyline , seguramente quieras que te dé una vuelta. Pues bien, resulta que en ambos casos me habría comprado el mismo coche y, por desgracia para mí, en ninguno de los dos me…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Nissan-Skyline-2027-y-CEO-de-Infiniti-6b2247ffacc69.png?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
       "titulo": "El Nissan Skyline Stagea de 2027 es el familiar con motor V6 y cambio manual que el mercado necesita",
       "link": "https://www.diariomotor.com/noticia/nissan-skyline-stagea-2027-recreaciones-theottle/",
       "fuente": "Diariomotor (ES)",
@@ -209,7 +234,7 @@
       "fecha": "2026-12-16T06:59:45Z",
       "resumen": "Arrancamos otro día analizando la evolución de los precios en los surtidores de todo el territorio nacional y las noticias son igual de buenas que cada día de las últimas semanas: la gasolina y el gasóleo son hoy más baratos que ayer. Esta vez, las bajadas son muy tímidas, pero no hay que fijarse únicamente en la rebaja respecto a ayer, sino en la bajada que se ha acumulado a lo largo de las…",
       "imagen": "https://i.blogs.es/68eb9b/gasolina/1024_2000.jpeg",
-      "menciones": 6,
+      "menciones": 5,
       "fuentes": [
         "Motorpasión (ES)"
       ]
@@ -284,30 +309,6 @@
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Dimite toda la policía de un pueblo de Oklahoma tras electrocutar tres veces con una pistola táser a una mujer de 70 años en un control",
-      "link": "https://www.motorpasion.com/videos-de-coches/dimite-toda-policia-pueblo-oklahoma-electrocutar-tres-veces-pistola-taser-a-mujer-70-anos-control",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-15T19:01:59Z",
-      "resumen": "\"Si no sales del coche en tres segundos te voy a rociar con gas pimienta\". El vídeo, tremendamente incómodo y desagradable de ver, se ha viralizado por ser otro caso más de violencia policial injustificada en EEUU . El agente, Logan Ester, había parado a Linda Mattox, de 70 años, para informarle de que había excedido los límites de velocidad mientras circulaba por Howe, Oklahoma. La mujer, que se…",
-      "imagen": "https://i.blogs.es/41171b/portada-mop-1797349145568/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Menos de 40.000 dólares: Nissan lanzó una nueva pick up híbrida con 350 HP y tracción 4×4",
-      "link": "https://autotest.com.ar/noticias/menos-de-40-000-dolares-nissan-lanzo-una-nueva-pick-up-hibrida-con-350-hp-y-traccion-4x4/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T18:30:57Z",
-      "resumen": "Nissan ha iniciado la preventa de su innovadora pick-up híbrida enchufable Navara Pro PHEV en Chile, marcando su regreso al segmento con una única versión de alta gama y destacadas capacidades tanto en ciudad como fuera de carretera.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-Frontier-Pro-Caja.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest"
       ]
     }
   ]
