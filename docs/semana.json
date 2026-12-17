@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-17T01:04:58Z",
+  "actualizado": "2026-12-17T18:26:54Z",
   "desde": "2026-12-10",
   "hasta": "2026-12-17",
   "destacadas": [
     {
-      "titulo": "Menos de 27.000 dólares: el SUV con motor turbo de 156 CV, caja automática y amplio equipamiento",
-      "link": "https://autotest.com.ar/noticias/menos-de-27-000-dolares-el-suv-con-motor-turbo-de-156-cv-caja-automatica-y-amplio-equipamiento/",
+      "titulo": "Toyota presentó una Hilux que cuesta menos de 26.000 dólares: tiene 150 CV y caja automática",
+      "link": "https://autotest.com.ar/noticias/toyota-presento-una-hilux-que-cuesta-menos-de-26-000-dolares-tiene-150-cv-y-caja-automatica/",
       "fuente": "Autotest",
-      "fecha": "2026-12-16T17:30:19Z",
-      "resumen": "Jetour aplicó una bonificación de 2.900 dólares para el X50 y dejó su SUV compacto en 24.000 dólares durante noviembre.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Jetour-X50-SUV-1.jpg",
-      "menciones": 52,
+      "fecha": "2026-12-17T13:30:12Z",
+      "resumen": "Toyota presentó en Tailandia una Hilux Travo Z Edition con carrocería más baja, tracción trasera y motor 2.4 turbodiésel de 150 CV.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Toyota-Hilux-Travo-Z-Edition-trasera.jpg",
+      "menciones": 56,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
@@ -35,17 +35,29 @@
       ]
     },
     {
-      "titulo": "EE.UU. está a un paso de prohibir autos y tecnologías chinas al menos hasta 2042",
-      "link": "https://eleconomista.com.ar/autos/eeuu-esta-paso-prohibir-autos-tecnologias-chinas-menos-2042-n100487",
-      "fuente": "El Economista",
-      "fecha": "2026-12-15T12:19:00Z",
-      "resumen": "La Cámara de Representantes de EE.UU. aprobó un proyecto de ley que prohíbe no sólo la ventas de los vehículos sino también las tecnologías del Gigante Asiático. China, en alerta, convocó a automotrices estadounidenses que dieron su apoyo. ¿Qué pasará en Senado?",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2134bd80632__950x512.webp",
-      "menciones": 4,
+      "titulo": "Gastando 4,2 litros, pero con diseño de todoterreno y tamaño de Skoda Octavia, este es el motor perfecto para el Dacia Striker",
+      "link": "https://www.diariomotor.com/noticia/dacia-striker-motor-perfecto/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-17T09:20:08Z",
+      "resumen": "Cuando uno busca un coche que cueste poco comprar y que gaste poco en el día a día, lo cierto es que en España todavía tiene donde elegir. El problema viene cuando, además, se necesita espacio para lidiar con las necesidades de una familia o para cargar con todos los trastos que requieren según qué aficiones. Y es aquí donde creo que el Dacia Striker es una compra maestra , un coche con el que, al…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/07/Dacia-Striker-llegada-Espana-51-6a4e2c88c8e6f.jpg?class=OG",
+      "menciones": 6,
       "fuentes": [
-        "Diariomotor (ES)",
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "El Gobierno asignó el cupo 2027 para importar autos electrificados sin impuestos: qué marcas fueron seleccionadas",
+      "link": "https://eleconomista.com.ar/autos/el-gobierno-asigno-cupo-2027-importar-autos-electrificados-impuestos-marcas-fueron-seleccionadas-n100566",
+      "fuente": "El Economista",
+      "fecha": "2026-12-17T04:17:00Z",
+      "resumen": "A través del Boletín Oficial, la ex Secretaría de Industria y Comercio del Ministerio de Economía comunicó cómo se distribuirán las 50.000 unidades que podrán ingresar sin pagar arancel. Vale tanto para terminales radicadas como para importadores.",
+      "imagen": "https://statics.eleconomista.com.ar/2026/09/crop/6a99c50ef1997__950x512.webp",
+      "menciones": 2,
+      "fuentes": [
         "El Economista",
-        "Megautos"
+        "iProfesional"
       ]
     },
     {
@@ -75,32 +87,6 @@
       ]
     },
     {
-      "titulo": "El Toyota accesible que consume apenas 3,8 litros cada 100 km: tiene 116 CV y más tecnología",
-      "link": "https://autotest.com.ar/noticias/el-toyota-accesible-que-consume-apenas-38-litros-cada-100-km-tiene-116-cv-y-mas-tecnologia/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T16:30:43Z",
-      "resumen": "El Toyota Aygo X Cross ofrece un modelo híbrido pensado para el uso urbano con opciones de financiación accesibles.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/02/Toyota-Aygo-X-Cross-Hybrid-perfil-accion.jpg",
-      "menciones": 7,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "RAM Rampage o Dakota: dos pick ups por casi el mismo precio, pero con diferencias clave",
-      "link": "https://autotest.com.ar/comparativos/ram-rampage-o-dakota-dos-pick-ups-por-casi-el-mismo-precio-pero-con-diferencias-clave/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T14:18:41Z",
-      "resumen": "Solo $520.000 separan a las dos pick ups. La Rampage ofrece 272 CV; la Dakota responde con diésel, reductora y más capacidad de carga.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2025/10/RAM-Rampage-record-1.jpg",
-      "menciones": 3,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
       "titulo": "El eléctrico más barato de Europa vuelve a 15.000 euros: Dacia Spring se fabricará en Europa",
       "link": "https://autotest.com.ar/noticias/el-electrico-mas-barato-de-europa-vuelve-a-15-000-euros-dacia-spring-se-fabricara-en-europa/",
       "fuente": "Autotest",
@@ -120,7 +106,7 @@
       "fecha": "2026-12-15T17:26:20Z",
       "resumen": "Los ángulos de ataque y salida no fueron difundidos en el anuncio oficial, pero el despeje libre y la distancia entre ejes son una buena base para la conducción off-road recreativa.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/185-cv-caja-zf8-y-reductora-el-4x4-m-s-b-1200x740-1.jpg",
-      "menciones": 3,
+      "menciones": 2,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -153,160 +139,172 @@
       ]
     },
     {
-      "titulo": "188 CV, doble embrague y ADAS por 12.000 € menos que un Peugeot 3008",
-      "link": "https://autotest.com.ar/noticias/188-cv-doble-embrague-y-adas-por-12-000-menos-que-un-peugeot-3008/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-14T16:22:19Z",
-      "resumen": "Eso obliga a una pregunta incómoda para los compradores: cuánto de esos 12.000 euros corresponde a elementos tangibles y cuánto a marca, posventa y valor de reventa.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/188-cv-doble-embrague-y-adas-por-12-000-1200x740-1.jpg",
-      "menciones": 2,
+      "titulo": "EE.UU. está a un paso de prohibir autos y tecnologías chinas al menos hasta 2042",
+      "link": "https://eleconomista.com.ar/autos/eeuu-esta-paso-prohibir-autos-tecnologias-chinas-menos-2042-n100487",
+      "fuente": "El Economista",
+      "fecha": "2026-12-15T12:19:00Z",
+      "resumen": "La Cámara de Representantes de EE.UU. aprobó un proyecto de ley que prohíbe no sólo la ventas de los vehículos sino también las tecnologías del Gigante Asiático. China, en alerta, convocó a automotrices estadounidenses que dieron su apoyo. ¿Qué pasará en Senado?",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2134bd80632__950x512.webp",
+      "menciones": 3,
       "fuentes": [
-        "Autotest",
+        "El Economista",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Un príncipe saudí hizo que en 1977 llevaran un iceberg de Alaska 5.400 km al sur: quería convertirlo en agua dulce. Acabó como cubitos de hielo en Martinis",
+      "link": "https://www.motorpasion.com/otros/principe-saudi-hizo-que-1977-llevaran-iceberg-alaska-5-400-km-al-sur-queria-convertirlo-agua-dulce-acabo-como-cubitos-hielo-martinis",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-17T18:01:54Z",
+      "resumen": "En octubre de 1977 llegó en camión a Ames, en Iowa, un bloque de hielo de 1.133 kilos procedente de Alaska. No era un bloque cualquiera, ese hielo tenía unos 10.000 años, era agua congelada desde el final de la última glaciación. El objetivo era ver si se podía usar como fuente de agua dulce. Esta idea, que a primera vista parece sacada de Homer Simpson, es muy real. Ingenieros y glaciólogos…",
+      "imagen": "https://i.blogs.es/582d5b/glaciar/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "\"Hemos pagado 85.000 euros por la autocaravana y no podemos ni utilizarla\". El peor caso de estafa camper en España es aún peor de lo que parecía",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/hemos-pagado-85-000-euros-autocaravana-no-podemos-utilizarla-peor-caso-estafa-camper-espana-peor-que-parecia",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-17T17:02:04Z",
+      "resumen": "89 familias afectadas, casi 5 millones de euros y compradores que siguen esperando su autocaravana o su furgoneta camper: la querella presentada por los afectados de la presunta estafa de Caravanas Osito sigue su curso. Mientras, seguimos conociendo casos en primera persona de los afectados, que se han unido en una plataforma . Hay quien ha desembolsado más de 130.000 euros . Algunos aún no han…",
+      "imagen": "https://i.blogs.es/d96c53/afectados-caravanas-osito-01/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Ni asientos con masaje ni pantallas gigantes: el mejor extra que ha existido en un coche lo tuvo el primer Honda CR-V, y nadie lo ha podido copiar",
+      "link": "https://www.motorpasion.com/honda/asientos-masaje-pantallas-gigantes-mejor-extra-que-ha-existido-coche-tuvo-primer-honda-cr-v-nadie-ha-podido-copiar",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-17T16:01:59Z",
+      "resumen": "Lo creas o no, hay gente que no conoce todo el equipamiento de su coche y lo tiene durante años sin utilizar ciertas cosas o funciones. Es el caso de la mesa secreta que traía el primer Honda CR-V de serie. Estaba tan bien escondida, que hubo gente que ni la estrenó. Honda ha recuperado este concepto recientemente El equipamiento de casi todos los coches actuales es tan completo que sus dueños…",
+      "imagen": "https://i.blogs.es/139c3b/honda-cr-v-mesa-3/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Importadores de autos chinos entre la preocupación y la bronca",
+      "link": "https://eleconomista.com.ar/autos/importadores-autos-chinos-preocupacion-bronca-n100578",
+      "fuente": "El Economista",
+      "fecha": "2026-12-17T16:00:00Z",
+      "resumen": "Conocido el cupo de unidades que cada uno podrá importar sin aranceles, los distintos representantes de las marcas asiáticas comienzan a delinear sus estrategias de cara a un 2027 que se les presenta desafiante.",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b23f190c1998__950x512.webp",
+      "menciones": 1,
+      "fuentes": [
+        "El Economista"
+      ]
+    },
+    {
+      "titulo": "Para qué quiere un camión 770 CV si circula a 80 km/h. El V8 de Scania responde a la pregunta en la primera cuesta subiendo con 76 toneladas",
+      "link": "https://www.diariomotor.com/noticia/para-que-quiere-un-camion-770-cv-scania-v8/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-17T15:30:45Z",
+      "resumen": "En el frontal del Scania de Harri Aho ponía 730. Tenía sentido. Su empresa transportaba madera y bloques de granito por el sur de Finlandia y él conocía bien los V8 de 730 CV que usaban para ese trabajo, pero aquel camión empujaba más de lo que recordaba. Aho había aceptado probarlo sin saber qué motor llevaba y tardó meses en enterarse de lo que tenía bajo los pies: un V8 diésel de 16,4 litros y…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Scania-770-V8-03-6b1ab76f5c51d.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "BMW M3 eléctrico: cuándo será presentado",
-      "link": "https://www.megautos.com/bmw-m3-electrico-lanzamiento/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-17T00:16:40Z",
-      "resumen": "El nuevo deportivo de BMW M será presentado en enero de 2027, durante el CES de Las Vegas. Tendrá cuatro motores eléctricos, tracción integral y una potencia estimada de 850 CV. La entrada BMW M3 eléctrico: cuándo será presentado aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/DI26_000503007.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Toyota Prius cortada al medio: pickup híbrida con caja de 1,83 m para laburar",
-      "link": "https://autotest.com.ar/noticias/toyota-prius-cortada-al-medio-pickup-hibrida-con-caja-de-1-83-m-para-laburar/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T20:54:46Z",
-      "resumen": "En Argentina, cortar un monocasco y reubicar una batería de alta tensión obliga a una certificación de ingeniería y a reempadronar el vehículo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/toyota-prius-cortada-al-medio-pickup-h-b-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Más potentes y más grandes: cómo los camiones gigantes hicieron posible la minería moderna",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/potentes-grandes-como-camiones-gigantes-hicieron-posible-mineria-moderna",
+      "titulo": "El presidente de Portugal se montó por sorpresa en un tren para comprobar las quejas de los usuarios. Llegó con una hora de retraso",
+      "link": "https://www.motorpasion.com/industria/presidente-portugal-se-monta-sorpresa-tren-para-comprobar-quejas-usuarios-llego-hora-retraso",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-16T20:01:58Z",
-      "resumen": "En 1903, Daniel Jackling , un ingeniero de minas y metalurgia estadounidense de Missouri, compró con su socio Enos Wall , unos terrenos en Bingham Canyon , en las montañas Oquirrh, al oeste de Salt Lake City. Querrían abrir una mina allí, pero nadie creía que fuera posible . La roca de Bingham Canyon contenía apenas un 2 % de cobre, y hasta entonces ningún método conseguía separar el cobre de la…",
-      "imagen": "https://i.blogs.es/020cd1/sin-titulo-1/1024_2000.jpeg",
+      "fecha": "2026-12-17T15:01:58Z",
+      "resumen": "Los problemas con los trenes no se limitan a España: en Portugal, muchos usuarios de la línea ferroviaria del Alentejo se quejan del servicio porque hay retrasos frecuentes, cancelaciones y averías que derivan en problemas para llegar puntualmente a cualquier sitio y en dificultades para organizar sus actividades cotidianas. Esas quejas han llegado hasta el presidente de Portugal, António José…",
+      "imagen": "https://i.blogs.es/e9d925/presidente-portugal-tren-1/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "La nueva Chevrolet S10 tomaría la base de la Colorado en 2029",
-      "link": "https://www.megautos.com/nueva-chevrolet-s10-base-colorado-2029/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-16T19:36:51Z",
-      "resumen": "Un medio brasileño anticipó que General Motors producirá en Brasil un desarrollo derivado de la camioneta norteamericana. Mantendría el nombre histórico y el motor 2.8 turbodiésel. La entrada La nueva Chevrolet S10 tomaría la base de la Colorado en 2029 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2027-colorado-gallery-exterior-10.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Llevaba pólvora bajo el capó y estallaba al chocar: el Peugeot 205 de juguete que hoy nunca llegaría a una tienda",
-      "link": "https://www.motorpasion.com/videos-de-coches/llevaba-polvora-capo-estallaba-al-chocar-peugeot-205-juguete-que-hoy-nunca-llegaria-a-tienda",
+      "titulo": "La Guardia Civil recula: los agentes no cobrarán más por poner más multas porque \"restaba peso a la prevención\"",
+      "link": "https://www.motorpasion.com/seguridad/guardia-civil-recula-agentes-no-cobraran-poner-multas-porque-restaba-peso-a-prevencion",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-16T19:31:55Z",
-      "resumen": "Si tuviste un coche de juguete, casi seguro que lo estampaste contra una pared. Es casi una ley natural. Lo que pocos recuerdan es que hubo un momento en que los propios fabricantes diseñaban los coches para eso : para chocar, desmontarse y, en algún caso, hasta hacer explotar algo, literalmente. El ejemplo más loco es francés y lleva la firma de Majorette. Se llamaba Turboom , se vendió entre…",
-      "imagen": "https://i.blogs.es/8df6f6/portada-mop-1797407548672/1024_2000.jpeg",
+      "fecha": "2026-12-17T13:16:38Z",
+      "resumen": "Ayer se celebró el último Pleno del Consejo de la Guardia Civil correspondiente al año 2026, en el que se han abordado numerosas cuestiones para el conjunto de los componentes del Cuerpo. Pero uno de los asuntos que ha generado mayor debate ha sido la modificación del sistema de productividad por objetivos de la Agrupación de Tráfico . Un borrador filtrado reflejaba una nueva instrucción que…",
+      "imagen": "https://i.blogs.es/342ed2/portada-mop-1797513264848/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Superior a Duster: el SUV híbrido de Renault con 200 CV y un 0 a 100 km/h en 8,4 segundos",
-      "link": "https://autotest.com.ar/noticias/superior-a-duster-el-suv-hibrido-de-renault-con-200-cv-y-un-0-a-100-km-h-en-84-segundos/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T19:30:30Z",
-      "resumen": "El Renault Austral E-Tech combina 200 CV, consumo homologado de 4,7 l/100 km y un interior con instrumental digital de 12,3 pulgadas. En España, la versión Evolution cuesta 36.909 euros al contado y se posiciona como una alternativa más tecnológica y potente que Duster dentro de la gama SUV de Renault.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renualt-Austral-cola.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Ni un rascador de plástico, ni poner la calefacción a tope: lo mejor para quitar el hielo del parabrisas del coche es evitar que se congele",
-      "link": "https://www.motorpasion.com/revision/rascador-plastico-poner-calefaccion-a-tope-mejor-para-quitar-hielo-parabrisas-coche-evitar-que-se-congele",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-16T19:01:56Z",
-      "resumen": "Una de las peores cosas que tiene el invierno son las heladas , al menos, cuando dejas el coche aparcado por la noche en la calle y tienes que cogerlo al día siguiente. La solución de muchos conductores para poder conducir después de encontrarse el coche con el parabrisas congelado es utilizar un rascador, echar alcohol en el cristal o poner la calefacción a tope, pero hay algo más eficaz, rápido…",
-      "imagen": "https://i.blogs.es/67345b/hielo-7_1/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Qué modelos de autos, SUV y camionetas Ford y Volkswagen traerán de México sin impuestos",
-      "link": "https://www.iprofesional.com/autos/472373-que-modelos-de-autos-traeran-ford-y-volkswagen-de-mexico-sin-impuestos",
+      "titulo": "Voge lanza un nuevo scooter en el país para uso urbano y rutero",
+      "link": "https://www.iprofesional.com/autos/472467-voge-lanza-un-nuevo-scooter-en-argentina-precio-motor-y-rivales",
       "fuente": "iProfesional",
-      "fecha": "2026-12-16T18:43:00Z",
-      "resumen": "A través de una autorización excepcional, ambas compañías podrán ingresar al país casi 3.700 unidades sin pagar el arancel de importación del 35% (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632481.jpg",
+      "fecha": "2026-12-17T13:07:00Z",
+      "resumen": "La marca china presentó un nuevo modelo pensado para el uso urbano y con prestaciones adaptadas para quienes necesitan salir a la ruta. Los detalles (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632579.jpg",
       "menciones": 1,
       "fuentes": [
         "iProfesional"
       ]
     },
     {
-      "titulo": "¿A qué edad deberías dejar de conducir? La ciencia y los médicos no miran tu DNI, pero la DGT cambia las reglas para los nacidos entre 1957 y 1962",
-      "link": "https://www.motorpasion.com/seguridad/a-que-edad-deberias-dejar-conducir-ciencia-medicos-no-miran-tu-dni-dgt-cambia-reglas-para-nacidos-1957-1962",
+      "titulo": "Primera Navidad con la baliza V16 obligatoria y controles a cualquier hora: así arranca la operación salida de la DGT",
+      "link": "https://www.motorpasion.com/seguridad/primera-navidad-baliza-v16-obligatoria-controles-a-cualquier-hora-asi-arranca-operacion-salida-dgt",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-16T18:31:58Z",
-      "resumen": "La pregunta suena incómoda porque lo es : ¿cuándo se es demasiado mayor para conducir? La respuesta rápida es que no existe una edad concreta ni un límite legal que marque cuándo hay que colgar las llaves del coche. La más concreta es que depende de cada conductor y de cuándo la edad empieza a afectar a la seguridad al volante . Lo señalan entidades sanitarias como Kaiser Permanente , que…",
-      "imagen": "https://i.blogs.es/ff7d4a/conductor-mayor/1024_2000.jpeg",
-      "menciones": 2,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "¿Mejor que Nissan Versa? El sedán que actualizó con nuevo diseño, 126 CV y seis airbags",
-      "link": "https://autotest.com.ar/noticias/mejor-que-nissan-versa-el-sedan-que-actualizo-con-nuevo-diseno-126-cv-y-seis-airbags/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T18:30:14Z",
-      "resumen": "Honda presentó el renovado City Sedán 2027, un modelo compacto que estrena diseño y ofrece mejoras en tecnología y seguridad, manteniendo su conocido motor de 126 CV.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Sedan-Honda-City-2027-teaser.jpg",
-      "menciones": 19,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Samuel Morales, militar español: “El ejército de Marruecos que yo conocí hace 30 años no es el de hoy”",
-      "link": "https://www.motorpasion.com/industria/samuel-morales-jefe-estado-mayor-fuerza-proteccion-armada-ejercito-marruecos-que-yo-conoci-hace-30-anos-no-hoy",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-16T18:00:00Z",
-      "resumen": "El hecho de que Marruecos no deje de reforzar sus relaciones con potencias militares tan grandes como EEUU e Israel, unido a los episodios que han tenido lugar a lo largo de los últimos años entre España y Marruecos, ha provocado que cada vez se hable más de la capacidad militar del país vecino y, sobre todo, de cómo se puede comparar con la capacidad militar de España. El teniente coronel español…",
-      "imagen": "https://i.blogs.es/24729b/marruecos-6/1024_2000.jpeg",
+      "fecha": "2026-12-17T13:02:02Z",
+      "resumen": "Si estás pensando en coger el coche estas fiestas, ve apuntando la fecha. La operación salida de Navidad empieza este viernes 18 de diciembre y, según el calendario oficial de la DGT , no termina hasta el miércoles 6 de enero, con Reyes incluido. Lo normal es que las medidas especiales arranquen el viernes por la tarde, sobre las 15:00 horas, aunque Tráfico todavía no ha confirmado ni la hora…",
+      "imagen": "https://i.blogs.es/e3246e/portada-mop-1797509044887/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Cuesta menos de la mitad que un Polo 0 km: ¿conviene comprar un Volkswagen Golf usado?",
-      "link": "https://autotest.com.ar/noticias/cuesta-menos-de-la-mitad-que-un-polo-0-km-conviene-comprar-un-volkswagen-golf-usado/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T17:22:34Z",
-      "resumen": "¿Conviene comprar un auto 0 km o apostar por un usado de un segmento superior? Es una pregunta que aparece con frecuencia entre quienes buscan renovar su vehículo y que dentro de la propia gama de Volkswagen tiene un ejemplo interesante. Por menos de la mitad de lo que cuesta actualmente un Volkswagen Polo Highline, […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Volkswagen-Polo-vs-golf.jpg",
+      "titulo": "Con 279 CV, etiqueta CERO y hasta 1.058 km de autonomía, este SUV compacto por menos de 28.000 €, va directo a por el Ebro s700",
+      "link": "https://www.diariomotor.com/noticia/lepas-l6-promo-lanzamiento/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-17T13:00:07Z",
+      "resumen": "Los fabricantes chinos no parecen dispuestos a dar un respiro a las marcas de toda la vida . Cada pocas semanas aterrizan en nuestro país nuevos automóviles que presumen de una relación valor-precio difícil de igualar y que además cada vez están mejor adaptados a los gustos europeos. La última novedad en llegar a España tiene mucha potencia, un equipamiento en el que no falta prácticamente de nada…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Lepas-L638-6b22f932cc345.jpg?class=OG",
       "menciones": 2,
       "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Esta es la única ciudad del mundo en la que tener un coche negro es delito. O tu coche es blanco, o multa",
+      "link": "https://www.motorpasion.com/videos-de-coches/esta-unica-ciudad-mundo-que-tener-coche-negro-delito-tu-coche-blanco-multa",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-17T12:31:59Z",
+      "resumen": "En un mundo donde la personalización del coche forma parte de la identidad de cada conductor, Turkmenistán es la excepción. En Europa, por ejemplo, elegimos mayoritariamente colores neutros como el blanco, el gris o el negro por valor de reventa, seguridad o costumbre. En su capital, Asjabad, en cambio, circular con un coche que no sea blanco puede acabar en multa , retirada del vehículo o en la…",
+      "imagen": "https://i.blogs.es/796cf7/turk/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "El Chevrolet más barato: menos de 35 millones, 115 CV, seis airbags y pantalla de 11 pulgadas",
+      "link": "https://autotest.com.ar/noticias/el-chevrolet-mas-barato-menos-de-35-millones-115-cv-seis-airbags-y-pantalla-de-11-pulgadas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-17T12:30:14Z",
+      "resumen": "El Chevrolet Onix LT Turbo MT cuesta $34.279.900 en diciembre de 2026 y queda como la versión más accesible del hatchback compacto.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Chevrolet-Onix-LT-Turbo-MT-perfil.jpg",
+      "menciones": 4,
+      "fuentes": [
         "Autotest"
+      ]
+    },
+    {
+      "titulo": "Adiós palanca de cambios: cuánto salen los autos de caja automática en Argentina",
+      "link": "https://www.iprofesional.com/autos/472457-autos-automaticos-modelos-accesibles-mas-opciones-diciembre-2026",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-17T12:30:00Z",
+      "resumen": "Al crecer la demanda de vehículos sin pedal de embrague, aumenta la oferta de modelos accesibles y se amplía la competencia entre opciones (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632568.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
       ]
     }
   ]
