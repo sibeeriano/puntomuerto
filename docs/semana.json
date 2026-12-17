@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T20:37:58Z",
+  "actualizado": "2026-12-17T23:04:44Z",
   "desde": "2026-12-10",
   "hasta": "2026-12-17",
   "destacadas": [
@@ -178,6 +178,30 @@
       ]
     },
     {
+      "titulo": "Marca china de motos lanzó dos modelos en el país: cómo son y cuánto salen",
+      "link": "https://www.iprofesional.com/autos/472566-marca-china-de-motos-lanzo-dos-modelos-en-el-pais-como-son-y-cuanto-salen",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-17T22:15:00Z",
+      "resumen": "Son la ATR 300, un scooter automático de 250 cc, y la SRT 300 DX, una trail de 292 cc. Cuánto cuestan, qué ofrecen y cuáles son sus rivales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632666.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Inédito: Audi lanzó un auto a un precio más barato en Argentina que en Alemania",
+      "link": "https://www.iprofesional.com/autos/472565-audi-a3-precio-argentina-impacta-cuesta-5400-menos-alemania-motivo",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-17T22:02:00Z",
+      "resumen": "El modelo ingresa sin pagar el arancel del 35% por ser electrificado y se posiciona u$s5.400 por debajo del mismo vehículo en su país de origen (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632667.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
       "titulo": "Bittor Ariel, mecánico: “Cuando llegue el invierno, no es conveniente poner el vehículo en marcha y dejarlo así hasta que el motor caliente”",
       "link": "https://www.motorpasion.com/seguridad/bittor-ariel-mecanico-cuando-llegue-invierno-no-conveniente-poner-vehiculo-marcha-dejarlo-asi-que-motor-caliente",
       "fuente": "Motorpasión (ES)",
@@ -283,30 +307,6 @@
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Ford Explorer ST: el SUV deportivo llegará a Argentina en 2027",
-      "link": "https://www.megautos.com/ford-explorer-st-2027-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-17T15:12:30Z",
-      "resumen": "La marca del óvalo ampliará su gama de SUV con el regreso de la Explorer. Lo hará a mediados del próximo año con la versión deportiva ST, equipada en Estados Unidos con un motor V6 biturbo y tracción integral. La entrada Ford Explorer ST: el SUV deportivo llegará a Argentina en 2027 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Ford-Explorer-ST-2027-01.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "El presidente de Portugal se montó por sorpresa en un tren para comprobar las quejas de los usuarios. Llegó con una hora de retraso",
-      "link": "https://www.motorpasion.com/industria/presidente-portugal-se-monta-sorpresa-tren-para-comprobar-quejas-usuarios-llego-hora-retraso",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-17T15:01:58Z",
-      "resumen": "Los problemas con los trenes no se limitan a España: en Portugal, muchos usuarios de la línea ferroviaria del Alentejo se quejan del servicio porque hay retrasos frecuentes, cancelaciones y averías que derivan en problemas para llegar puntualmente a cualquier sitio y en dificultades para organizar sus actividades cotidianas. Esas quejas han llegado hasta el presidente de Portugal, António José…",
-      "imagen": "https://i.blogs.es/e9d925/presidente-portugal-tren-1/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
       ]
     }
   ]
