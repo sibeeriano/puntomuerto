@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-16T23:07:37Z",
-  "desde": "2026-12-09",
-  "hasta": "2026-12-16",
+  "actualizado": "2026-12-17T01:04:58Z",
+  "desde": "2026-12-10",
+  "hasta": "2026-12-17",
   "destacadas": [
     {
       "titulo": "Menos de 27.000 dólares: el SUV con motor turbo de 156 CV, caja automática y amplio equipamiento",
@@ -45,6 +45,32 @@
       "fuentes": [
         "Diariomotor (ES)",
         "El Economista",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Expo Auto BA 2027: Buenos Aires tendrá un nuevo Salón del Automóvil",
+      "link": "https://www.megautos.com/expo-auto-ba-2027-salon-automovil-buenos-aires/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-16T19:56:19Z",
+      "resumen": "Tras el éxito de Expo Auto Chino, Dispar y Exponenciar anunciaron una muestra que convocará a todas las marcas del mercado argentino. Se realizará del 30 de septiembre al 3 de octubre en Costa Salguero. La entrada Expo Auto BA 2027: Buenos Aires tendrá un nuevo Salón del Automóvil aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/LA-Auto-show.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "El Economista",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Honda lanzó el City Hatchback en Argentina",
+      "link": "https://www.megautos.com/honda-city-hatchback-precios-argentina/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-16T17:15:13Z",
+      "resumen": "Culminada la preventa, el modelo brasileño está disponible en el país con las versiones EXL y Touring, que comparten el motor 1.5 de 121 CV y la caja automática CVT. La entrada Honda lanzó el City Hatchback en Argentina aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/11/City-HB-Touring-exterior-lado-A.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "iProfesional",
         "Megautos"
       ]
     },
@@ -140,6 +166,18 @@
       ]
     },
     {
+      "titulo": "BMW M3 eléctrico: cuándo será presentado",
+      "link": "https://www.megautos.com/bmw-m3-electrico-lanzamiento/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-17T00:16:40Z",
+      "resumen": "El nuevo deportivo de BMW M será presentado en enero de 2027, durante el CES de Las Vegas. Tendrá cuatro motores eléctricos, tracción integral y una potencia estimada de 850 CV. La entrada BMW M3 eléctrico: cuándo será presentado aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/DI26_000503007.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
       "titulo": "Toyota Prius cortada al medio: pickup híbrida con caja de 1,83 m para laburar",
       "link": "https://autotest.com.ar/noticias/toyota-prius-cortada-al-medio-pickup-hibrida-con-caja-de-1-83-m-para-laburar/",
       "fuente": "Autotest",
@@ -161,6 +199,18 @@
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "La nueva Chevrolet S10 tomaría la base de la Colorado en 2029",
+      "link": "https://www.megautos.com/nueva-chevrolet-s10-base-colorado-2029/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-16T19:36:51Z",
+      "resumen": "Un medio brasileño anticipó que General Motors producirá en Brasil un desarrollo derivado de la camioneta norteamericana. Mantendría el nombre histórico y el motor 2.8 turbodiésel. La entrada La nueva Chevrolet S10 tomaría la base de la Colorado en 2029 aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2027-colorado-gallery-exterior-10.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
       ]
     },
     {
@@ -255,54 +305,6 @@
       "resumen": "¿Conviene comprar un auto 0 km o apostar por un usado de un segmento superior? Es una pregunta que aparece con frecuencia entre quienes buscan renovar su vehículo y que dentro de la propia gama de Volkswagen tiene un ejemplo interesante. Por menos de la mitad de lo que cuesta actualmente un Volkswagen Polo Highline, […]",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Volkswagen-Polo-vs-golf.jpg",
       "menciones": 2,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Cinco autos usados para comprar por menos de $15 millones en diciembre",
-      "link": "https://www.iprofesional.com/autos/472362-que-autos-usados-se-pueden-comprar-por-menos-de-15-millones-en-diciembre",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-16T17:09:00Z",
-      "resumen": "Desde un hatch compacto hasta un sedán mediano, permiten comparar opciones de diferentes años y características por este presupuesto (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/03/592500.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "La URSS construyó un tanque descomunal de 50 toneladas y cinco torretas para arrasarlo todo. Lo único que destruyó fue a sí mismo",
-      "link": "https://www.motorpasion.com/tecnologia/urss-construyo-tanque-descomunal-50-toneladas-cinco-torretas-para-arrasar-se-destruyo-a",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-16T17:01:59Z",
-      "resumen": "En la Segunda Guerra Mundial, Hitler aprendió por las malas que las armas y los tanques mastodónticos no eran precisamente sinónimo de éxito. Pero el ejército de la Alemania nazi no fue el único que tropezó con esta piedra, también lo hizo la URSS . Cosas de dictadores y su megalomanía infinita. A Rusia se la tildó de gigante con pies de barro antes de la Unión Soviética y esa metáfora bien podría…",
-      "imagen": "https://i.blogs.es/0deb5a/tanque-gigante-sovietico-t35-01/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "iRacing Season 1 2027: 12 semanas y 5 pistas clave, cada una cuesta entre 12 y 15 dólares",
-      "link": "https://autotest.com.ar/carreras/iracing-season-1-2027-12-semanas-y-5-pistas-clave-cada-una-cuesta-entre-12-y-15-dolares/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T16:21:21Z",
-      "resumen": "Antes de pagar, conviene revisar el calendario de la serie a la que pensás anotarte y cruzar los circuitos que ya tenés con los que faltan.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/iracing-season-1-2027-12-semanas-y-5-pis-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Forza Horizon 6: la expansión Racers’ Paradise llega el 21 de enero sin precio ni lista de autos",
-      "link": "https://autotest.com.ar/carreras/forza-horizon-6-la-expansion-racers-paradise-llega-el-21-de-enero-sin-precio-ni-lista-de-autos/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-16T16:19:21Z",
-      "resumen": "Cada una de esas expansiones mantuvo el motor gráfico y la física del juego base, pero introdujo un mapa nuevo, actividades únicas y una tanda de autos temáticos.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/forza-horizon-6-la-expansi-n-racers-para-1200x740-1.jpg",
-      "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
