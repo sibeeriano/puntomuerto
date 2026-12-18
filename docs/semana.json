@@ -1,19 +1,34 @@
 {
-  "actualizado": "2026-12-17T23:04:44Z",
-  "desde": "2026-12-10",
-  "hasta": "2026-12-17",
+  "actualizado": "2026-12-18T18:07:46Z",
+  "desde": "2026-12-11",
+  "hasta": "2026-12-18",
   "destacadas": [
     {
-      "titulo": "Toyota presentó una Hilux que cuesta menos de 26.000 dólares: tiene 150 CV y caja automática",
-      "link": "https://autotest.com.ar/noticias/toyota-presento-una-hilux-que-cuesta-menos-de-26-000-dolares-tiene-150-cv-y-caja-automatica/",
+      "titulo": "Casi 12 millones menos que Fiat Toro: la pick up de Renault con 156 CV y caja automática",
+      "link": "https://autotest.com.ar/noticias/casi-12-millones-menos-que-fiat-toro-la-pick-up-de-renault-con-156-cv-y-caja-automatica/",
       "fuente": "Autotest",
-      "fecha": "2026-12-17T13:30:12Z",
-      "resumen": "Toyota presentó en Tailandia una Hilux Travo Z Edition con carrocería más baja, tracción trasera y motor 2.4 turbodiésel de 150 CV.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Toyota-Hilux-Travo-Z-Edition-trasera.jpg",
-      "menciones": 54,
+      "fecha": "2026-12-18T15:30:46Z",
+      "resumen": "Renault Niagara llega con precio de entrada más bajo, cuatro versiones y asistencias desde la base. Fiat Toro responde con más potencia, opción diésel, mayor capacidad de carga y más confort en su versión inicial.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Niagara-evolution-AT-trompa.jpg",
+      "menciones": 49,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
+        "El Economista",
+        "iProfesional",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Volkswagen podrá importar más de 3.000 autos sin arancel: qué modelos podrían llegar en 2027",
+      "link": "https://autotest.com.ar/noticias/volkswagen-podra-importar-mas-de-3-000-autos-sin-arancel-que-modelos-podrian-llegar-en-2027/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T15:25:36Z",
+      "resumen": "Volkswagen ha obtenido un cupo para importar más de 3.000 autos electrificados sin arancel en 2027, lo que podría permitir la llegada de nuevos modelos al país.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/07/Volkswagen-ID.Cross-trasera-1.jpg",
+      "menciones": 7,
+      "fuentes": [
+        "Autotest",
         "El Economista",
         "iProfesional",
         "Megautos"
@@ -26,24 +41,10 @@
       "fecha": "2026-12-14T15:00:14Z",
       "resumen": "2027 será un año muy importante para el mercado de las pick-up, y para Ford en concreto. El gigante americano tiene en las pick-up gran parte del núcleo duro de su negocio , y vende en estos momentos multitud de modelos. Todos conocemos las Ford Ranger y las Ford F-Series, pero en 2027 también llegarán vehículos como la Ford Fathom completamente eléctrica y la Ford Frontline . Al igual que la…",
       "imagen": "https://www.diariomotor.com/imagenes/2026/12/ford-frontline-teaser-6b1fff814d627.jpg?class=OG",
-      "menciones": 4,
+      "menciones": 3,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
-        "El Economista",
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Autos híbridos y eléctricos: cómo se repartió el cupo de importación para 2027",
-      "link": "https://www.megautos.com/cupo-autos-hibridos-electricos-2027-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-17T17:29:26Z",
-      "resumen": "El Gobierno adjudicó las 50.000 unidades que podrán ingresar al país sin pagar el arancel de importación extrazona durante el próximo año. Stellantis y Ford fueron los mayores beneficiados. El listado completo de empresas. La entrada Autos híbridos y eléctricos: cómo se repartió el cupo de importación para 2027 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Nuevos-limites-FOB-para-2027.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "iProfesional",
         "Megautos"
       ]
     },
@@ -54,23 +55,10 @@
       "fecha": "2026-12-17T09:20:08Z",
       "resumen": "Cuando uno busca un coche que cueste poco comprar y que gaste poco en el día a día, lo cierto es que en España todavía tiene donde elegir. El problema viene cuando, además, se necesita espacio para lidiar con las necesidades de una familia o para cargar con todos los trastos que requieren según qué aficiones. Y es aquí donde creo que el Dacia Striker es una compra maestra , un coche con el que, al…",
       "imagen": "https://www.diariomotor.com/imagenes/2026/07/Dacia-Striker-llegada-Espana-51-6a4e2c88c8e6f.jpg?class=OG",
-      "menciones": 6,
+      "menciones": 5,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "El Gobierno asignó el cupo 2027 para importar autos electrificados sin impuestos: qué marcas fueron seleccionadas",
-      "link": "https://eleconomista.com.ar/autos/el-gobierno-asigno-cupo-2027-importar-autos-electrificados-impuestos-marcas-fueron-seleccionadas-n100566",
-      "fuente": "El Economista",
-      "fecha": "2026-12-17T04:17:00Z",
-      "resumen": "A través del Boletín Oficial, la ex Secretaría de Industria y Comercio del Ministerio de Economía comunicó cómo se distribuirán las 50.000 unidades que podrán ingresar sin pagar arancel. Vale tanto para terminales radicadas como para importadores.",
-      "imagen": "https://statics.eleconomista.com.ar/2026/09/crop/6a99c50ef1997__950x512.webp",
-      "menciones": 2,
-      "fuentes": [
-        "El Economista",
-        "iProfesional"
       ]
     },
     {
@@ -126,19 +114,6 @@
       ]
     },
     {
-      "titulo": "185 CV, caja ZF8 y reductora: el 4×4 más barato de España suma equipamiento sin cambiar de motor",
-      "link": "https://autotest.com.ar/noticias/185-cv-caja-zf8-y-reductora-el-4x4-mas-barato-de-espana-suma-equipamiento-sin-cambiar-de-motor/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-15T17:26:20Z",
-      "resumen": "Los ángulos de ataque y salida no fueron difundidos en el anuncio oficial, pero el despeje libre y la distancia entre ejes son una buena base para la conducción off-road recreativa.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/185-cv-caja-zf8-y-reductora-el-4x4-m-s-b-1200x740-1.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
       "titulo": "El Hyundai Bayon 2027 deja de ser un i20 levantado: más grande y más SUV para pelearle el trono al Duster",
       "link": "https://autotest.com.ar/noticias/el-hyundai-bayon-2027-deja-de-ser-un-i20-levantado-mas-grande-y-mas-suv-para-pelearle-el-trono-al-duster/",
       "fuente": "Autotest",
@@ -165,148 +140,171 @@
       ]
     },
     {
-      "titulo": "EE.UU. está a un paso de prohibir autos y tecnologías chinas al menos hasta 2042",
-      "link": "https://eleconomista.com.ar/autos/eeuu-esta-paso-prohibir-autos-tecnologias-chinas-menos-2042-n100487",
-      "fuente": "El Economista",
-      "fecha": "2026-12-15T12:19:00Z",
-      "resumen": "La Cámara de Representantes de EE.UU. aprobó un proyecto de ley que prohíbe no sólo la ventas de los vehículos sino también las tecnologías del Gigante Asiático. China, en alerta, convocó a automotrices estadounidenses que dieron su apoyo. ¿Qué pasará en Senado?",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2134bd80632__950x512.webp",
-      "menciones": 3,
+      "titulo": "Nissan Leaf 2027: USD 5.200 más caro y 15 millas menos de autonomía que en 2026",
+      "link": "https://autotest.com.ar/noticias/nissan-leaf-2027-usd-5-200-mas-caro-y-15-millas-menos-de-autonomia-que-en-2026/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T18:06:18Z",
+      "resumen": "El Leaf 2026 arrancaba en USD 31.565 con el acabado S+, que ofrecía 303 millas de autonomía bajo el ciclo EPA, la homologación estadounidense.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-leaf-2027-usd-5-200-m-s-caro-y-15-1200x740-1.jpg",
+      "menciones": 1,
       "fuentes": [
-        "El Economista",
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Desde enero se podrán transferir autos y motos usados por Internet: cómo funcionará y su costo",
+      "link": "https://www.iprofesional.com/autos/472672-transferencia-autos-online-20-por-ciento-descuento-sin-ir-registro-diciembre-2026",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-18T17:49:00Z",
+      "resumen": "Desde inicios de 2027, los ciudadanos podrán usar un sistema digital para realizar transferencias de autos y motos de forma más ágil y segura (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/04/571720.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "El sedán chino que superó al Toyota Corolla: tiene hasta 235 CV y puede hacer historia",
+      "link": "https://autotest.com.ar/noticias/el-sedan-chino-que-supero-al-toyota-corolla-tiene-hasta-235-cv-y-puede-hacer-historia/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T17:30:21Z",
+      "resumen": "El sedán híbrido enchufable de BYD pasó al Corolla en los datos parciales de Fenabrave en Brasil. La diferencia es mínima, pero llega después de cinco meses favorables para el modelo chino.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/05/Sedan-BYD-King-perfil.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Lando Norris se mostró en Mónaco al volante de un P1 violeta oscuro, una de las 375 unidades que fabricó McLaren",
+      "link": "https://autotest.com.ar/noticias/lando-norris-se-mostro-en-monaco-al-volante-de-un-p1-violeta-oscuro-una-de-las-375-unidades-que-fabrico-mclaren/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T17:19:14Z",
+      "resumen": "Las tres joyas híbridas de comienzos de la década pasada representaron tres formas de entender la velocidad.",
+      "imagen": "https://apps.motorpress.com.ar/tools/mpa-content-os/img_tmp/card-20261218-171045-77a8a7.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "José María Páez, economista: “Una caravana con luz, agua y tres meses sin moverse ya no es una caravana, es una vivienda ilegal”",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/jose-maria-paez-economista-caravana-luz-agua-tres-meses-moverse-no-caravana-vivienda-ilegal",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-18T17:01:11Z",
+      "resumen": "Con los precios como están en España en la actualidad, es normal que cada vez más gente busque una alternativa a un techo sin necesidad de hipotecarse de por vida (si es que eso puede llegar a ser una opción). Alternativas hay unas cuantas: casas modulares, ‘mobile homes’, campers… O la más socorrida de todas: comprarse un terreno barato y plantar ahí una caravana para vivir en ella. Una solución…",
+      "imagen": "https://i.blogs.es/c99594/portada-mop-1797406224755/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Todos los candidatos para el Auto del año 2026 en Argentina",
+      "link": "https://www.iprofesional.com/autos/472665-todos-los-candidatos-para-el-auto-del-ano-2026-en-argentina",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-18T16:30:00Z",
+      "resumen": "Periodistas de la Industria Automotriz elegirán cuáles son los mejores modelos en tres categorías, en un año con muchas novedades y nuevas marcas (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632766.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "El M18 Hellcat no era solo un tanque: era un bólido de combate americano que demostró que correr mucho protegía mejor que toneladas de blindaje",
+      "link": "https://www.motorpasion.com/industria/m18-hellcat-no-era-solo-tanque-era-bolido-combate-americano-que-demostro-que-correr-mucho-protegia-mejor-que-toneladas-blindaje",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-18T16:01:10Z",
+      "resumen": "A lo largo de la historia, se han desarrollado miles de vehículos militares, pero solo algunos han logrado convertirse en leyendas. El tanque M18 Hellcat es uno de ellos. EEUU estrenó este cazacarros en 1944, fue decisivo en la Segunda Guerra Mundial y estuvo en activo hasta 1957. Hasta que no llegó el M1 Abrams en 1979, otra leyenda militar, fue el tanque más rápido. Esa velocidad fue su clave.…",
+      "imagen": "https://i.blogs.es/36e9cd/m18-hellcat-2/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Europa denuncia a España por el pago ilegal de los peajes en la AP-66 y AP-9: \"Recuérdalo y guarda todos los tickets\"",
+      "link": "https://www.motorpasion.com/industria/europa-denuncia-a-espana-pago-ilegal-peajes-ap-66-ap-9-recuerdalo-guarda-todos-tickets",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-18T15:01:10Z",
+      "resumen": "Es, tal y como han descrito los impulsores de esta iniciativa, David venciendo a Goliath . La Comisión Europea llevará a España al Tribunal de Justicia de la Unión Europea por incumplimiento de la normativa sobre contratación pública: según alega, se prorrogaron los peajes de las autopistas AP-66 y AP-9 durante 25 años de forma ilegal. El presidente de Asturias, Adrián Barbón, asegura que pedirá…",
+      "imagen": "https://i.blogs.es/dccc37/portada-mop-1797598149384/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Ford perdió casi la mitad de su cupo de importación: ¿qué pasará con la Territory en 2027?",
+      "link": "https://autotest.com.ar/noticias/ford-perdio-casi-la-mitad-de-su-cupo-de-importacion-que-pasara-con-la-territory-en-2027/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T14:52:28Z",
+      "resumen": "La marca recibió 5.825 unidades electrificadas sin arancel para 2027. La Territory híbrida queda bajo la lupa por precio y disponibilidad.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/01/Ford-Territory-HY.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Fiat Pulse: cómo sería la nueva generación",
+      "link": "https://www.megautos.com/fiat-pulse-nueva-generacion-anticipo/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-18T14:37:27Z",
+      "resumen": "El SUV de la marca italiana tendrá un cambio importante en sus dimensiones y adoptará una configuración más cercana al segmento superior. Compartirá componentes con el Citroën Aircross y estrenará una motorización con tecnología híbrida. La entrada Fiat Pulse: cómo sería la nueva generación aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/07/Fiat-Grizzly-and-Grizzly-Fastback4.jpg",
+      "menciones": 1,
+      "fuentes": [
         "Megautos"
       ]
     },
     {
-      "titulo": "Marca china de motos lanzó dos modelos en el país: cómo son y cuánto salen",
-      "link": "https://www.iprofesional.com/autos/472566-marca-china-de-motos-lanzo-dos-modelos-en-el-pais-como-son-y-cuanto-salen",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-17T22:15:00Z",
-      "resumen": "Son la ATR 300, un scooter automático de 250 cc, y la SRT 300 DX, una trail de 292 cc. Cuánto cuestan, qué ofrecen y cuáles son sus rivales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632666.jpg",
+      "titulo": "Denza Z: el superdeportivo eléctrico que hizo historia en Nürburgring",
+      "link": "https://www.megautos.com/denza-z-electrico-record-nurburgring/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-18T14:10:30Z",
+      "resumen": "El modelo de la marca premium de BYD completó una vuelta al circuito alemán en 6 minutos y 50,964 segundos. La marca fue establecida por la versión más radical, equipada con tres motores eléctricos y 1.604 CV. La entrada Denza Z: el superdeportivo eléctrico que hizo historia en Nürburgring aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/DENZA_Z_13.jpg",
       "menciones": 1,
       "fuentes": [
-        "iProfesional"
+        "Megautos"
       ]
     },
     {
-      "titulo": "Inédito: Audi lanzó un auto a un precio más barato en Argentina que en Alemania",
-      "link": "https://www.iprofesional.com/autos/472565-audi-a3-precio-argentina-impacta-cuesta-5400-menos-alemania-motivo",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-17T22:02:00Z",
-      "resumen": "El modelo ingresa sin pagar el arancel del 35% por ser electrificado y se posiciona u$s5.400 por debajo del mismo vehículo en su país de origen (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632667.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Bittor Ariel, mecánico: “Cuando llegue el invierno, no es conveniente poner el vehículo en marcha y dejarlo así hasta que el motor caliente”",
-      "link": "https://www.motorpasion.com/seguridad/bittor-ariel-mecanico-cuando-llegue-invierno-no-conveniente-poner-vehiculo-marcha-dejarlo-asi-que-motor-caliente",
+      "titulo": "Su John Deere se le quedó pequeño: un granjero sueco construyó un tractor articulado de 300 CV con dos viejas máquinas",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/su-john-deere-se-le-quedo-pequeno-granjero-sueco-construyo-tractor-articulado-300-cv-dos-viejas-maquinas",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-17T20:00:59Z",
-      "resumen": "Con el frío llega uno de los rituales más repetidos en garajes y calles: arrancar el coche, dejarlo en marcha unos minutos para que ‘se caliente’ y, mientras, rascar el hielo del parabrisas o terminar el café . Es casi una costumbre heredada por los siglos de los siglos. El problema es que no sirve de mucho, y hasta puede ser contraproducente . O eso es lo que dice un mecánico con bastantes años…",
-      "imagen": "https://i.blogs.es/2e70ee/mecanico/1024_2000.jpeg",
+      "fecha": "2026-12-18T14:01:12Z",
+      "resumen": "Per-Ake Akesson, agricultor sueco, se encontró en 2013 con que su John Deere ya no daba abasto en una explotación que no dejaba de crecer. La mayoría se habría puesto a buscar un nuevo tractor, pero no Akesson. Decidió juntar dos tractores John Deere para crear un nuevo modelo articulado y más potente, capaz de soportar la carga de trabajo de su granja. De un pequeño tractor a una imponente bestia…",
+      "imagen": "https://i.blogs.es/5cf821/johndeere8880/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Juan José Ebenezer, mecánico: “Con el truco del etanol y el aceite de girasol para pasar la ITV lo que te ahorres en los gases te lo vas a gastar en averías”",
-      "link": "https://www.motorpasion.com/revision/juan-jose-ebenezer-mecanico-truco-etanol-aceite-girasol-para-pasar-itv-que-te-ahorres-gases-te-vas-a-gastar-averias",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-17T19:01:57Z",
-      "resumen": "Para algunos conductores, llevar el coche a la ITV equivale a ir con el miedo en el cuerpo, sobre todo si sospechan que su coche no va a pasar la prueba de gases. Circulan toda clase de trucos para pasar la ITV sin arreglar el coche, como echar alcohol o aceite de girasol para poder pasar la ITV. El mecánico Juan José Ebenezer, que publica en TikTok y YouTube, desaconseja dos de los más populares:…",
-      "imagen": "https://i.blogs.es/8eb652/ebenezer-truco-itv/1024_2000.jpeg",
+      "titulo": "330 CV y pantalla de 14,6 pulgadas: el SUV chino más vendido rival de Ford Territory",
+      "link": "https://autotest.com.ar/noticias/330-cv-y-pantalla-de-146-pulgadas-el-suv-chino-mas-vendido-rival-de-ford-territory/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T14:00:21Z",
+      "resumen": "El BAIC BJ30 destacó entre los SUV más patentados en Argentina durante octubre de 2026, con una oferta interesante gracias a su motorización híbrida de 330 CV y un precio competitivo.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/BAIC-BJ30-teaser.jpg",
       "menciones": 1,
       "fuentes": [
-        "Motorpasión (ES)"
+        "Autotest"
       ]
     },
     {
-      "titulo": "Más todoterreno que SUV, ponemos a prueba al 4x4 que es diferente a todo lo demás (+vídeo)",
-      "link": "https://www.diariomotor.com/noticia/prueba-video-gwm-haval-h7-4x4/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-17T18:45:24Z",
-      "resumen": "Solemos encontrarnos con un claro dilema: ¿4x4 o SUV? Dilema que es más profundo porque, por norma general, los auténticos todoterreno suelen ser demasiado toscos para el día a día y los SUV demasiado ineficientes fuera del asfalto. Pero, ¿y si existe el equilibrio perfecto entre ambos mundos? El GWM Haval H7 es el SUV 4x4 diferente a todo lo demás Y esto mismo ha querido comprobar David Artés,…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/prueba-video-gwm-haval-h7-4x4-6b242d94b0ead.jpg?class=OG",
+      "titulo": "4.000 millones de dólares tirados y menos de 50 autos entregados: el fracaso del FF91 de 1.050 CV",
+      "link": "https://autotest.com.ar/noticias/4-000-millones-de-dolares-tirados-y-menos-de-50-autos-entregados-el-fracaso-del-ff91-de-1-050-cv/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T13:59:29Z",
+      "resumen": "La compañía californiana confirmó su salida de los autos eléctricos tras recibir un último rescate financiero que no alcanzó para torcer el rumbo.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/4-000-millones-de-d-lares-tirados-y-meno-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "La DGT desmonta el bulo de los radares invisibles por la noche sin flash ni destellos: así multa la Guardia Civil sin luz",
-      "link": "https://www.motorpasion.com/revision/dgt-desmonta-bulo-radares-invisibles-noche-flash-destellos-asi-multa-guardia-civil-luz",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-17T18:32:04Z",
-      "resumen": "Los controles de velocidad son, posiblemente, uno de los elementos sancionadores a los que más respeto se le tiene a la hora de ponernos detrás del volante. En torno a su funcionamiento hay infinidad de leyendas urbanas. Una de las dudas más manidas son las dudas sobre si los radares multan de noche . Si un radar no ve, no puede denunciar la infracción, pero que por la noche el ser humano vea con…",
-      "imagen": "https://i.blogs.es/146965/cats/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Un príncipe saudí hizo que en 1977 llevaran un iceberg de Alaska 5.400 km al sur: quería convertirlo en agua dulce. Acabó como cubitos de hielo en Martinis",
-      "link": "https://www.motorpasion.com/otros/principe-saudi-hizo-que-1977-llevaran-iceberg-alaska-5-400-km-al-sur-queria-convertirlo-agua-dulce-acabo-como-cubitos-hielo-martinis",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-17T18:01:54Z",
-      "resumen": "En octubre de 1977 llegó en camión a Ames, en Iowa, un bloque de hielo de 1.133 kilos procedente de Alaska. No era un bloque cualquiera, ese hielo tenía unos 10.000 años, era agua congelada desde el final de la última glaciación. El objetivo era ver si se podía usar como fuente de agua dulce. Esta idea, que a primera vista parece sacada de Homer Simpson, es muy real. Ingenieros y glaciólogos…",
-      "imagen": "https://i.blogs.es/582d5b/glaciar/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "\"Hemos pagado 85.000 euros por la autocaravana y no podemos ni utilizarla\". El peor caso de estafa camper en España es aún peor de lo que parecía",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/hemos-pagado-85-000-euros-autocaravana-no-podemos-utilizarla-peor-caso-estafa-camper-espana-peor-que-parecia",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-17T17:02:04Z",
-      "resumen": "89 familias afectadas, casi 5 millones de euros y compradores que siguen esperando su autocaravana o su furgoneta camper: la querella presentada por los afectados de la presunta estafa de Caravanas Osito sigue su curso. Mientras, seguimos conociendo casos en primera persona de los afectados, que se han unido en una plataforma . Hay quien ha desembolsado más de 130.000 euros . Algunos aún no han…",
-      "imagen": "https://i.blogs.es/d96c53/afectados-caravanas-osito-01/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Ni asientos con masaje ni pantallas gigantes: el mejor extra que ha existido en un coche lo tuvo el primer Honda CR-V, y nadie lo ha podido copiar",
-      "link": "https://www.motorpasion.com/honda/asientos-masaje-pantallas-gigantes-mejor-extra-que-ha-existido-coche-tuvo-primer-honda-cr-v-nadie-ha-podido-copiar",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-17T16:01:59Z",
-      "resumen": "Lo creas o no, hay gente que no conoce todo el equipamiento de su coche y lo tiene durante años sin utilizar ciertas cosas o funciones. Es el caso de la mesa secreta que traía el primer Honda CR-V de serie. Estaba tan bien escondida, que hubo gente que ni la estrenó. Honda ha recuperado este concepto recientemente El equipamiento de casi todos los coches actuales es tan completo que sus dueños…",
-      "imagen": "https://i.blogs.es/139c3b/honda-cr-v-mesa-3/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Importadores de autos chinos entre la preocupación y la bronca",
-      "link": "https://eleconomista.com.ar/autos/importadores-autos-chinos-preocupacion-bronca-n100578",
-      "fuente": "El Economista",
-      "fecha": "2026-12-17T16:00:00Z",
-      "resumen": "Conocido el cupo de unidades que cada uno podrá importar sin aranceles, los distintos representantes de las marcas asiáticas comienzan a delinear sus estrategias de cara a un 2027 que se les presenta desafiante.",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b23f190c1998__950x512.webp",
-      "menciones": 1,
-      "fuentes": [
-        "El Economista"
-      ]
-    },
-    {
-      "titulo": "Para qué quiere un camión 770 CV si circula a 80 km/h. El V8 de Scania responde a la pregunta en la primera cuesta subiendo con 76 toneladas",
-      "link": "https://www.diariomotor.com/noticia/para-que-quiere-un-camion-770-cv-scania-v8/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-17T15:30:45Z",
-      "resumen": "En el frontal del Scania de Harri Aho ponía 730. Tenía sentido. Su empresa transportaba madera y bloques de granito por el sur de Finlandia y él conocía bien los V8 de 730 CV que usaban para ese trabajo, pero aquel camión empujaba más de lo que recordaba. Aho había aceptado probarlo sin saber qué motor llevaba y tardó meses en enterarse de lo que tenía bajo los pies: un V8 diésel de 16,4 litros y…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Scania-770-V8-03-6b1ab76f5c51d.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
+        "Autotest"
       ]
     }
   ]
