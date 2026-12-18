@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T18:07:46Z",
+  "actualizado": "2026-12-18T20:36:57Z",
   "desde": "2026-12-11",
   "hasta": "2026-12-18",
   "destacadas": [
@@ -10,7 +10,7 @@
       "fecha": "2026-12-18T15:30:46Z",
       "resumen": "Renault Niagara llega con precio de entrada más bajo, cuatro versiones y asistencias desde la base. Fiat Toro responde con más potencia, opción diésel, mayor capacidad de carga y más confort en su versión inicial.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Niagara-evolution-AT-trompa.jpg",
-      "menciones": 49,
+      "menciones": 47,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
@@ -20,18 +20,31 @@
       ]
     },
     {
-      "titulo": "Volkswagen podrá importar más de 3.000 autos sin arancel: qué modelos podrían llegar en 2027",
-      "link": "https://autotest.com.ar/noticias/volkswagen-podra-importar-mas-de-3-000-autos-sin-arancel-que-modelos-podrian-llegar-en-2027/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T15:25:36Z",
-      "resumen": "Volkswagen ha obtenido un cupo para importar más de 3.000 autos electrificados sin arancel en 2027, lo que podría permitir la llegada de nuevos modelos al país.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/07/Volkswagen-ID.Cross-trasera-1.jpg",
-      "menciones": 7,
+      "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
+      "link": "https://www.iprofesional.com/autos/472682-marcas-de-autos-en-argentina-quieren-patentar-como-2027-modelos-viejos",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-18T20:01:00Z",
+      "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616194.jpg",
+      "menciones": 8,
       "fuentes": [
         "Autotest",
         "El Economista",
         "iProfesional",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "86 años y 35 inviernos: el Suzuki Vitara con orugas y pala quitanieves que se vendió",
+      "link": "https://autotest.com.ar/offroad/86-anos-y-35-inviernos-el-suzuki-vitara-con-orugas-y-pala-quitanieves-que-se-vendio/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T19:09:18Z",
+      "resumen": "Esa combinación de liviandad, mecánica simple y reductora convirtió al modelo en una base buscada para proyectos off-road.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/86-a-os-y-35-inviernos-el-suzuki-vitara-1200x740-1.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
       ]
     },
     {
@@ -140,6 +153,126 @@
       ]
     },
     {
+      "titulo": "La transferencia de autos usados podrá realizarse 100% online y será más económica",
+      "link": "https://www.megautos.com/transferencia-digital-autos-usados-argentina/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-18T20:03:13Z",
+      "resumen": "El Gobierno presentó RUNA Ciudadano, una plataforma que permitirá transferir vehículos sin concurrir a un Registro del Automotor. Su implementación está prevista para enero de 2027, con una reducción del arancel del 1% al 0,8%. La entrada La transferencia de autos usados podrá realizarse 100% online y será más económica aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Transferencia-digital-autos-usados-Mega-Autos.webp",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Audi tendrá su Clase G: chasis de largueros, hasta 800 km de autonomía y 0 a 96 km/h en 3,5 segundos",
+      "link": "https://autotest.com.ar/noticias/audi-tendra-su-clase-g-chasis-de-largueros-hasta-800-km-de-autonomia-y-0-a-96-km-h-en-3-5-segundos/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T19:03:18Z",
+      "resumen": "El riesgo es que la convivencia con Scout canibalice la imagen de ambas marcas: Scout venderá aspiraciones off-road a precio contenido, mientras Audi deberá justificar un posicionamiento de lujo sobre la misma base mecánica.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/audi-tendr-su-clase-g-chasis-de-larguero-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Se lanzó el Registro automotor on line para transferir autos más barato",
+      "link": "https://eleconomista.com.ar/autos/se-lanzo-registro-automotor-on-line-transferir-autos-mas-barato-n100643",
+      "fuente": "El Economista",
+      "fecha": "2026-12-18T18:42:00Z",
+      "resumen": "El Ministerio de Justicia presentó este viernes la plataforma que permitirá realizar transferencias de vehículos usados de forma no presencial. ¿Cuándo estará disponible y qué reducción de costos supone?",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2583cccc641__950x512.webp",
+      "menciones": 1,
+      "fuentes": [
+        "El Economista"
+      ]
+    },
+    {
+      "titulo": "El túnel submarino más grande del mundo unirá Alemania y Dinamarca en 7 minutos, pero ha sufrido un gran revés. Las obras siguen sin tuneladora ni perforaciones",
+      "link": "https://www.motorpasion.com/industria/tunel-submarino-grande-mundo-unira-alemania-dinamarca-7-minutos-ha-sufrido-gran-reves-obras-siguen-tuneladora-perforaciones",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-18T18:31:14Z",
+      "resumen": "Por culpa de la orografía, muchas poblaciones europeas han estado separadas durante décadas por horas de trayecto en barco o larguísimos viajes por carretera. Cada vez son más los países que lo están solucionando con túneles submarinos , como el que pretende unir España con Marruecos o el que atravesará Génova de oeste a este a través de su puerto. También hay otro de estos túneles en construcción…",
+      "imagen": "https://i.blogs.es/f774aa/tunel-submarino-7/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "El Nissan más accesible: 106 HP, caja manual, seis airbags y bajo consumo",
+      "link": "https://autotest.com.ar/noticias/el-nissan-mas-accesible-106-hp-caja-manual-seis-airbags-y-bajo-consumo/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T18:30:36Z",
+      "resumen": "El hatchback accesible de Nissan sigue a la venta en México con dos versiones manuales, mecánica conocida y una dotación de seguridad poco común para su segmento.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-March-2026-perfil.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Rivian D2: 480 km de autonomía, sin volante ni pedales y con puertas que se cierran solas para Uber",
+      "link": "https://autotest.com.ar/noticias/rivian-d2-480-km-de-autonomia-sin-volante-ni-pedales-y-con-puertas-que-se-cierran-solas-para-uber/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T18:19:18Z",
+      "resumen": "Esa misma plataforma promete más de 300 millas (unos 480 km) de autonomía, arquitectura de 800 V y variantes de hasta tres motores con 0-96 km/h en menos de 3 segundos en la versión deportiva.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/rivian-d2-480-km-de-autonom-a-sin-volant-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Mercedes E-Class 2004: 1.931.213 km con motor y caja originales, sin abrir el motor",
+      "link": "https://autotest.com.ar/noticias/mercedes-e-class-2004-1-931-213-km-con-motor-y-caja-originales-sin-abrir-el-motor/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T18:17:18Z",
+      "resumen": "Los W123 y W124 son famosos por acumular más de un millón de kilómetros como taxis en Europa, África y Oriente Medio.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/mercedes-e-class-2004-1-931-213-km-con-m-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "No hace falta gastarse una fortuna para conducir tranquilo en 2027 cuando por 11.000 € tienes coche nuevo, etiqueta ECO y 5 l/100 km",
+      "link": "https://www.diariomotor.com/noticia/oferta-fiat-pandina-diciembre-2026/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-18T18:16:33Z",
+      "resumen": "Si estáis pensando en comprar coche nuevo en el último coletazo de 2026 o a principios de 2027, es muy probable que os hayáis hecho muchas preguntas. Que si híbrido, que si PHEV o que si mejor un eléctrico. Pero resulta que por 11.384,98 euros podéis no solo conducir tranquilos en 2027, sino también tener etiqueta ECO y 5 l/100 km de consumo. Fiat lleva ofreciendo años un solución económica No es…",
+      "imagen": "https://www.diariomotor.com/imagenes/2025/03/Oferta-FIAT-Panda-Hybrid-10950-euros-2-67d021c0e8081.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Más corto que un Fiat 500: el SUV eléctrico de 2,92 metros y 200 km de autonomía que crearon los del Microlino",
+      "link": "https://autotest.com.ar/noticias/mas-corto-que-un-fiat-500-el-suv-electrico-de-2-92-metros-y-200-km-de-autonomia-que-crearon-los-del-microlino/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T18:16:18Z",
+      "resumen": "El antecedente directo de este lanzamiento es el Microlino, aquel microauto de 2,5 metros que Micro puso a la venta en Europa en 2022 tras un desarrollo que arrancó como concepto en 2016.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/m-s-corto-que-un-fiat-500-el-suv-el-ctri-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Ford F-150 2027: 725 CV con kit Roush, 325 CV más que de fábrica y bajo el capó original",
+      "link": "https://autotest.com.ar/offroad/ford-f-150-2027-725-cv-con-kit-roush-325-cv-mas-que-de-fabrica-y-bajo-el-capo-original/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-18T18:12:18Z",
+      "resumen": "A diferencia de un turbo, que depende de los gases de escape para cargar el aire, el supercargador es un compresor mecánico movido por una correa conectada al motor.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ford-f-150-2027-725-cv-con-kit-roush-325-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
       "titulo": "Nissan Leaf 2027: USD 5.200 más caro y 15 millas menos de autonomía que en 2026",
       "link": "https://autotest.com.ar/noticias/nissan-leaf-2027-usd-5-200-mas-caro-y-15-millas-menos-de-autonomia-que-en-2026/",
       "fuente": "Autotest",
@@ -170,138 +303,6 @@
       "fecha": "2026-12-18T17:30:21Z",
       "resumen": "El sedán híbrido enchufable de BYD pasó al Corolla en los datos parciales de Fenabrave en Brasil. La diferencia es mínima, pero llega después de cinco meses favorables para el modelo chino.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/05/Sedan-BYD-King-perfil.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Lando Norris se mostró en Mónaco al volante de un P1 violeta oscuro, una de las 375 unidades que fabricó McLaren",
-      "link": "https://autotest.com.ar/noticias/lando-norris-se-mostro-en-monaco-al-volante-de-un-p1-violeta-oscuro-una-de-las-375-unidades-que-fabrico-mclaren/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T17:19:14Z",
-      "resumen": "Las tres joyas híbridas de comienzos de la década pasada representaron tres formas de entender la velocidad.",
-      "imagen": "https://apps.motorpress.com.ar/tools/mpa-content-os/img_tmp/card-20261218-171045-77a8a7.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "José María Páez, economista: “Una caravana con luz, agua y tres meses sin moverse ya no es una caravana, es una vivienda ilegal”",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/jose-maria-paez-economista-caravana-luz-agua-tres-meses-moverse-no-caravana-vivienda-ilegal",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-18T17:01:11Z",
-      "resumen": "Con los precios como están en España en la actualidad, es normal que cada vez más gente busque una alternativa a un techo sin necesidad de hipotecarse de por vida (si es que eso puede llegar a ser una opción). Alternativas hay unas cuantas: casas modulares, ‘mobile homes’, campers… O la más socorrida de todas: comprarse un terreno barato y plantar ahí una caravana para vivir en ella. Una solución…",
-      "imagen": "https://i.blogs.es/c99594/portada-mop-1797406224755/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Todos los candidatos para el Auto del año 2026 en Argentina",
-      "link": "https://www.iprofesional.com/autos/472665-todos-los-candidatos-para-el-auto-del-ano-2026-en-argentina",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-18T16:30:00Z",
-      "resumen": "Periodistas de la Industria Automotriz elegirán cuáles son los mejores modelos en tres categorías, en un año con muchas novedades y nuevas marcas (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632766.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "El M18 Hellcat no era solo un tanque: era un bólido de combate americano que demostró que correr mucho protegía mejor que toneladas de blindaje",
-      "link": "https://www.motorpasion.com/industria/m18-hellcat-no-era-solo-tanque-era-bolido-combate-americano-que-demostro-que-correr-mucho-protegia-mejor-que-toneladas-blindaje",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-18T16:01:10Z",
-      "resumen": "A lo largo de la historia, se han desarrollado miles de vehículos militares, pero solo algunos han logrado convertirse en leyendas. El tanque M18 Hellcat es uno de ellos. EEUU estrenó este cazacarros en 1944, fue decisivo en la Segunda Guerra Mundial y estuvo en activo hasta 1957. Hasta que no llegó el M1 Abrams en 1979, otra leyenda militar, fue el tanque más rápido. Esa velocidad fue su clave.…",
-      "imagen": "https://i.blogs.es/36e9cd/m18-hellcat-2/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Europa denuncia a España por el pago ilegal de los peajes en la AP-66 y AP-9: \"Recuérdalo y guarda todos los tickets\"",
-      "link": "https://www.motorpasion.com/industria/europa-denuncia-a-espana-pago-ilegal-peajes-ap-66-ap-9-recuerdalo-guarda-todos-tickets",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-18T15:01:10Z",
-      "resumen": "Es, tal y como han descrito los impulsores de esta iniciativa, David venciendo a Goliath . La Comisión Europea llevará a España al Tribunal de Justicia de la Unión Europea por incumplimiento de la normativa sobre contratación pública: según alega, se prorrogaron los peajes de las autopistas AP-66 y AP-9 durante 25 años de forma ilegal. El presidente de Asturias, Adrián Barbón, asegura que pedirá…",
-      "imagen": "https://i.blogs.es/dccc37/portada-mop-1797598149384/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Ford perdió casi la mitad de su cupo de importación: ¿qué pasará con la Territory en 2027?",
-      "link": "https://autotest.com.ar/noticias/ford-perdio-casi-la-mitad-de-su-cupo-de-importacion-que-pasara-con-la-territory-en-2027/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T14:52:28Z",
-      "resumen": "La marca recibió 5.825 unidades electrificadas sin arancel para 2027. La Territory híbrida queda bajo la lupa por precio y disponibilidad.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/01/Ford-Territory-HY.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Fiat Pulse: cómo sería la nueva generación",
-      "link": "https://www.megautos.com/fiat-pulse-nueva-generacion-anticipo/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-18T14:37:27Z",
-      "resumen": "El SUV de la marca italiana tendrá un cambio importante en sus dimensiones y adoptará una configuración más cercana al segmento superior. Compartirá componentes con el Citroën Aircross y estrenará una motorización con tecnología híbrida. La entrada Fiat Pulse: cómo sería la nueva generación aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/07/Fiat-Grizzly-and-Grizzly-Fastback4.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Denza Z: el superdeportivo eléctrico que hizo historia en Nürburgring",
-      "link": "https://www.megautos.com/denza-z-electrico-record-nurburgring/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-18T14:10:30Z",
-      "resumen": "El modelo de la marca premium de BYD completó una vuelta al circuito alemán en 6 minutos y 50,964 segundos. La marca fue establecida por la versión más radical, equipada con tres motores eléctricos y 1.604 CV. La entrada Denza Z: el superdeportivo eléctrico que hizo historia en Nürburgring aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/DENZA_Z_13.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Su John Deere se le quedó pequeño: un granjero sueco construyó un tractor articulado de 300 CV con dos viejas máquinas",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/su-john-deere-se-le-quedo-pequeno-granjero-sueco-construyo-tractor-articulado-300-cv-dos-viejas-maquinas",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-18T14:01:12Z",
-      "resumen": "Per-Ake Akesson, agricultor sueco, se encontró en 2013 con que su John Deere ya no daba abasto en una explotación que no dejaba de crecer. La mayoría se habría puesto a buscar un nuevo tractor, pero no Akesson. Decidió juntar dos tractores John Deere para crear un nuevo modelo articulado y más potente, capaz de soportar la carga de trabajo de su granja. De un pequeño tractor a una imponente bestia…",
-      "imagen": "https://i.blogs.es/5cf821/johndeere8880/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "330 CV y pantalla de 14,6 pulgadas: el SUV chino más vendido rival de Ford Territory",
-      "link": "https://autotest.com.ar/noticias/330-cv-y-pantalla-de-146-pulgadas-el-suv-chino-mas-vendido-rival-de-ford-territory/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T14:00:21Z",
-      "resumen": "El BAIC BJ30 destacó entre los SUV más patentados en Argentina durante octubre de 2026, con una oferta interesante gracias a su motorización híbrida de 330 CV y un precio competitivo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/BAIC-BJ30-teaser.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "4.000 millones de dólares tirados y menos de 50 autos entregados: el fracaso del FF91 de 1.050 CV",
-      "link": "https://autotest.com.ar/noticias/4-000-millones-de-dolares-tirados-y-menos-de-50-autos-entregados-el-fracaso-del-ff91-de-1-050-cv/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T13:59:29Z",
-      "resumen": "La compañía californiana confirmó su salida de los autos eléctricos tras recibir un último rescate financiero que no alcanzó para torcer el rumbo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/4-000-millones-de-d-lares-tirados-y-meno-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
