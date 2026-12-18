@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T20:36:57Z",
+  "actualizado": "2026-12-18T23:05:36Z",
   "desde": "2026-12-11",
   "hasta": "2026-12-18",
   "destacadas": [
@@ -153,6 +153,30 @@
       ]
     },
     {
+      "titulo": "Comprar un 0km o transferir un usado será más barato: cómo funcionará el nuevo sistema",
+      "link": "https://www.iprofesional.com/autos/472690-comprar-un-auto-0km-o-transferir-un-usado-sera-mas-barato-como-funcionara-el-sistema",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-18T21:20:00Z",
+      "resumen": "Desde el 4 de enero de 2027 la inscripción de autos nuevos y la transferencia de usados será sin ir a un Registro Automotor. Y bajará el precio (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/03/569732.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Volvo lanzó el XC40 híbrido en Argentina",
+      "link": "https://www.megautos.com/volvo-xc40-hibrido-2027-precio-argentina/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-18T20:37:44Z",
+      "resumen": "El SUV compacto de la marca sueca vuelve al mercado local con tecnología híbrida suave y 197 CV de potencia. La versión inicial ya se puede reservar con USD 1.000. La entrada Volvo lanzó el XC40 híbrido en Argentina aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/volvo-xc40-2027-05.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
       "titulo": "La transferencia de autos usados podrá realizarse 100% online y será más económica",
       "link": "https://www.megautos.com/transferencia-digital-autos-usados-argentina/",
       "fuente": "Megautos",
@@ -279,30 +303,6 @@
       "fecha": "2026-12-18T18:06:18Z",
       "resumen": "El Leaf 2026 arrancaba en USD 31.565 con el acabado S+, que ofrecía 303 millas de autonomía bajo el ciclo EPA, la homologación estadounidense.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-leaf-2027-usd-5-200-m-s-caro-y-15-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Desde enero se podrán transferir autos y motos usados por Internet: cómo funcionará y su costo",
-      "link": "https://www.iprofesional.com/autos/472672-transferencia-autos-online-20-por-ciento-descuento-sin-ir-registro-diciembre-2026",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-18T17:49:00Z",
-      "resumen": "Desde inicios de 2027, los ciudadanos podrán usar un sistema digital para realizar transferencias de autos y motos de forma más ágil y segura (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/04/571720.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "El sedán chino que superó al Toyota Corolla: tiene hasta 235 CV y puede hacer historia",
-      "link": "https://autotest.com.ar/noticias/el-sedan-chino-que-supero-al-toyota-corolla-tiene-hasta-235-cv-y-puede-hacer-historia/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T17:30:21Z",
-      "resumen": "El sedán híbrido enchufable de BYD pasó al Corolla en los datos parciales de Fenabrave en Brasil. La diferencia es mínima, pero llega después de cinco meses favorables para el modelo chino.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/05/Sedan-BYD-King-perfil.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"

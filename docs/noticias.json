@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Volvo lanzó el XC40 híbrido en Argentina",
+    "link": "https://www.megautos.com/volvo-xc40-hibrido-2027-precio-argentina/",
+    "fuente": "Megautos",
+    "fecha": "2026-12-18T20:37:44Z",
+    "resumen": "El SUV compacto de la marca sueca vuelve al mercado local con tecnología híbrida suave y 197 CV de potencia. La versión inicial ya se puede reservar con USD 1.000. La entrada Volvo lanzó el XC40 híbrido en Argentina aparece primero en Mega Autos .",
+    "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/volvo-xc40-2027-05.jpg"
+  },
+  {
     "titulo": "La transferencia de autos usados podrá realizarse 100% online y será más económica",
     "link": "https://www.megautos.com/transferencia-digital-autos-usados-argentina/",
     "fuente": "Megautos",
@@ -8,12 +16,12 @@
     "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Transferencia-digital-autos-usados-Mega-Autos.webp"
   },
   {
-    "titulo": "El túnel submarino más grande del mundo unirá Alemania y Dinamarca en 7 minutos, pero ha sufrido un gran revés. Las obras siguen sin tuneladora ni perforaciones",
-    "link": "https://www.motorpasion.com/industria/tunel-submarino-grande-mundo-unira-alemania-dinamarca-7-minutos-ha-sufrido-gran-reves-obras-siguen-tuneladora-perforaciones",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-18T18:31:14Z",
-    "resumen": "Por culpa de la orografía, muchas poblaciones europeas han estado separadas durante décadas por horas de trayecto en barco o larguísimos viajes por carretera. Cada vez son más los países que lo están solucionando con túneles submarinos , como el que pretende unir España con Marruecos o el que atravesará Génova de oeste a este a través de su puerto. También hay otro de estos túneles en construcción…",
-    "imagen": "https://i.blogs.es/f774aa/tunel-submarino-7/1024_2000.jpeg"
+    "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
+    "link": "https://www.iprofesional.com/autos/472682-marcas-de-autos-en-argentina-quieren-patentar-como-2027-modelos-viejos",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-18T20:01:00Z",
+    "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616194.jpg"
   },
   {
     "titulo": "86 años y 35 inviernos: el Suzuki Vitara con orugas y pala quitanieves que se vendió",
@@ -32,12 +40,36 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/audi-tendr-su-clase-g-chasis-de-larguero-1200x740-1.jpg"
   },
   {
+    "titulo": "Se lanzó el Registro automotor on line para transferir autos más barato",
+    "link": "https://eleconomista.com.ar/autos/se-lanzo-registro-automotor-on-line-transferir-autos-mas-barato-n100643",
+    "fuente": "El Economista",
+    "fecha": "2026-12-18T18:42:00Z",
+    "resumen": "El Ministerio de Justicia presentó este viernes la plataforma que permitirá realizar transferencias de vehículos usados de forma no presencial. ¿Cuándo estará disponible y qué reducción de costos supone?",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2583cccc641__950x512.webp"
+  },
+  {
+    "titulo": "El túnel submarino más grande del mundo unirá Alemania y Dinamarca en 7 minutos, pero ha sufrido un gran revés. Las obras siguen sin tuneladora ni perforaciones",
+    "link": "https://www.motorpasion.com/industria/tunel-submarino-grande-mundo-unira-alemania-dinamarca-7-minutos-ha-sufrido-gran-reves-obras-siguen-tuneladora-perforaciones",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-18T18:31:14Z",
+    "resumen": "Por culpa de la orografía, muchas poblaciones europeas han estado separadas durante décadas por horas de trayecto en barco o larguísimos viajes por carretera. Cada vez son más los países que lo están solucionando con túneles submarinos , como el que pretende unir España con Marruecos o el que atravesará Génova de oeste a este a través de su puerto. También hay otro de estos túneles en construcción…",
+    "imagen": "https://i.blogs.es/f774aa/tunel-submarino-7/1024_2000.jpeg"
+  },
+  {
     "titulo": "El Nissan más accesible: 106 HP, caja manual, seis airbags y bajo consumo",
     "link": "https://autotest.com.ar/noticias/el-nissan-mas-accesible-106-hp-caja-manual-seis-airbags-y-bajo-consumo/",
     "fuente": "Autotest",
     "fecha": "2026-12-18T18:30:36Z",
     "resumen": "El hatchback accesible de Nissan sigue a la venta en México con dos versiones manuales, mecánica conocida y una dotación de seguridad poco común para su segmento.",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-March-2026-perfil.jpg"
+  },
+  {
+    "titulo": "Comprar un 0km o transferir un usado será más barato: cómo funcionará el nuevo sistema",
+    "link": "https://www.iprofesional.com/autos/472690-comprar-un-auto-0km-o-transferir-un-usado-sera-mas-barato-como-funcionara-el-sistema",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-18T21:20:00Z",
+    "resumen": "Desde el 4 de enero de 2027 la inscripción de autos nuevos y la transferencia de usados será sin ir a un Registro Automotor. Y bajará el precio (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/03/569732.jpg"
   },
   {
     "titulo": "Rivian D2: 480 km de autonomía, sin volante ni pedales y con puertas que se cierran solas para Uber",
@@ -120,14 +152,6 @@
     "imagen": "https://i.blogs.es/c99594/portada-mop-1797406224755/1024_2000.jpeg"
   },
   {
-    "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
-    "link": "https://www.iprofesional.com/autos/472682-marcas-de-autos-en-argentina-quieren-patentar-como-2027-modelos-viejos",
-    "fuente": "iProfesional",
-    "fecha": "2026-12-18T20:01:00Z",
-    "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616194.jpg"
-  },
-  {
     "titulo": "Todos los candidatos para el Auto del año 2026 en Argentina",
     "link": "https://www.iprofesional.com/autos/472665-todos-los-candidatos-para-el-auto-del-ano-2026-en-argentina",
     "fuente": "iProfesional",
@@ -136,20 +160,20 @@
     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632766.jpg"
   },
   {
+    "titulo": "Atención: Brasil determina que un auto ensamblado con piezas importadas no es nacional",
+    "link": "https://eleconomista.com.ar/autos/atencion-brasil-determina-auto-ensamblado-piezas-importadas-nacional-n100632",
+    "fuente": "El Economista",
+    "fecha": "2026-12-18T16:30:00Z",
+    "resumen": "Lo definió el Gobierno que, desde 2028, exigirá que los vehículos nuevos lleven una etiqueta que señale qué porcentaje de los componentes proceden del extranjero, así como el origen del motor y la transmisión.",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b255281a0f5d__950x512.webp"
+  },
+  {
     "titulo": "El M18 Hellcat no era solo un tanque: era un bólido de combate americano que demostró que correr mucho protegía mejor que toneladas de blindaje",
     "link": "https://www.motorpasion.com/industria/m18-hellcat-no-era-solo-tanque-era-bolido-combate-americano-que-demostro-que-correr-mucho-protegia-mejor-que-toneladas-blindaje",
     "fuente": "Motorpasión (ES)",
     "fecha": "2026-12-18T16:01:10Z",
     "resumen": "A lo largo de la historia, se han desarrollado miles de vehículos militares, pero solo algunos han logrado convertirse en leyendas. El tanque M18 Hellcat es uno de ellos. EEUU estrenó este cazacarros en 1944, fue decisivo en la Segunda Guerra Mundial y estuvo en activo hasta 1957. Hasta que no llegó el M1 Abrams en 1979, otra leyenda militar, fue el tanque más rápido. Esa velocidad fue su clave.…",
     "imagen": "https://i.blogs.es/36e9cd/m18-hellcat-2/1024_2000.jpeg"
-  },
-  {
-    "titulo": "Se lanzó el Registro automotor on line para transferir autos más barato",
-    "link": "https://eleconomista.com.ar/autos/se-lanzo-registro-automotor-on-line-transferir-autos-mas-barato-n100643",
-    "fuente": "El Economista",
-    "fecha": "2026-12-18T18:42:00Z",
-    "resumen": "El Ministerio de Justicia presentó este viernes la plataforma que permitirá realizar transferencias de vehículos usados de forma no presencial. ¿Cuándo estará disponible y qué reducción de costos supone?",
-    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2583cccc641__950x512.webp"
   },
   {
     "titulo": "Casi 12 millones menos que Fiat Toro: la pick up de Renault con 156 CV y caja automática",
@@ -254,14 +278,6 @@
     "fecha": "2026-12-18T13:30:42Z",
     "resumen": "La JMC Vigus Plus se renovó en Chile con motor 2.5 turbodiésel, caja manual de seis marchas, versiones 4x2 y 4x4, pantalla central de 12,8 pulgadas y precios promocionales entre 17.100 y 18.700 dólares.",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Pick-up-JMC-Vigus-Plus-trasera-1.jpg"
-  },
-  {
-    "titulo": "Atención: Brasil determina que un auto ensamblado con piezas importadas no es nacional",
-    "link": "https://eleconomista.com.ar/autos/atencion-brasil-determina-auto-ensamblado-piezas-importadas-nacional-n100632",
-    "fuente": "El Economista",
-    "fecha": "2026-12-18T16:30:00Z",
-    "resumen": "Lo definió el Gobierno que, desde 2028, exigirá que los vehículos nuevos lleven una etiqueta que señale qué porcentaje de los componentes proceden del extranjero, así como el origen del motor y la transmisión.",
-    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b255281a0f5d__950x512.webp"
   },
   {
     "titulo": "El Congreso de EE.UU. aprobó la prohibición de vender autos chinos",
