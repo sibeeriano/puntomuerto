@@ -1,21 +1,20 @@
 {
-  "actualizado": "2026-12-18T23:05:36Z",
-  "desde": "2026-12-11",
-  "hasta": "2026-12-18",
+  "actualizado": "2026-12-19T17:37:34Z",
+  "desde": "2026-12-12",
+  "hasta": "2026-12-19",
   "destacadas": [
     {
-      "titulo": "Casi 12 millones menos que Fiat Toro: la pick up de Renault con 156 CV y caja automática",
-      "link": "https://autotest.com.ar/noticias/casi-12-millones-menos-que-fiat-toro-la-pick-up-de-renault-con-156-cv-y-caja-automatica/",
+      "titulo": "Cuesta 55 millones: la nueva Toyota Hilux cabina simple con 204 CV, tracción 4×4 y caja manual",
+      "link": "https://autotest.com.ar/noticias/cuesta-55-millones-la-nueva-toyota-hilux-cabina-simple-con-204-cv-traccion-4x4-y-caja-manual/",
       "fuente": "Autotest",
-      "fecha": "2026-12-18T15:30:46Z",
-      "resumen": "Renault Niagara llega con precio de entrada más bajo, cuatro versiones y asistencias desde la base. Fiat Toro responde con más potencia, opción diésel, mayor capacidad de carga y más confort en su versión inicial.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Niagara-evolution-AT-trompa.jpg",
-      "menciones": 47,
+      "fecha": "2026-12-19T14:30:20Z",
+      "resumen": "La Toyota Hilux DX llega a Argentina con un motor renovado y más equipamiento, incluyendo opciones de cabina simple o doble y tracción 4x2 o 4x4.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nueva-Toyota-Hilux-DX-cabina-simple-4x4-MT-caja.jpg",
+      "menciones": 39,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
         "El Economista",
-        "iProfesional",
         "Megautos"
       ]
     },
@@ -35,6 +34,32 @@
       ]
     },
     {
+      "titulo": "El 4×4 nuevo más barato se agranda: BAW 212 X03 con 250 CV contra el Jimny Pro",
+      "link": "https://autotest.com.ar/noticias/el-4x4-nuevo-mas-barato-se-agranda-baw-212-x03-con-250-cv-contra-el-jimny-pro/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-19T11:25:37Z",
+      "resumen": "La versión estándar del BAW 212 ya había llamado la atención en España por su precio bajo y su estética retro, muy emparentada con el Mercedes Clase G o el Jeep Wrangler.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-4x4-nuevo-m-s-barato-se-agranda-baw-2-1200x740-1.jpg",
+      "menciones": 4,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Audi prepara un rival para el Mercedes-Benz Clase G y el Land Rover Defender",
+      "link": "https://www.megautos.com/audi-nuevo-todoterreno-scout-motors/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-19T02:32:01Z",
+      "resumen": "La marca alemana confirmó el desarrollo de un nuevo todoterreno con chasis de largueros y tracción integral quattro. Utilizará la plataforma de Scout Motors y será fabricado en Estados Unidos hacia 2030. La entrada Audi prepara un rival para el Mercedes-Benz Clase G y el Land Rover Defender aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2024/10/Scout-EV_Group_ext.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Diariomotor (ES)",
+        "Megautos"
+      ]
+    },
+    {
       "titulo": "86 años y 35 inviernos: el Suzuki Vitara con orugas y pala quitanieves que se vendió",
       "link": "https://autotest.com.ar/offroad/86-anos-y-35-inviernos-el-suzuki-vitara-con-orugas-y-pala-quitanieves-que-se-vendio/",
       "fuente": "Autotest",
@@ -45,20 +70,6 @@
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "La nueva pick-up global de Ford se llamará Frontline y será más barata que la Ranger, enorme en capacidad de carga y 4x4... pero asequible",
-      "link": "https://www.diariomotor.com/noticia/adelanto-ford-frontline-pick-up/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-14T15:00:14Z",
-      "resumen": "2027 será un año muy importante para el mercado de las pick-up, y para Ford en concreto. El gigante americano tiene en las pick-up gran parte del núcleo duro de su negocio , y vende en estos momentos multitud de modelos. Todos conocemos las Ford Ranger y las Ford F-Series, pero en 2027 también llegarán vehículos como la Ford Fathom completamente eléctrica y la Ford Frontline . Al igual que la…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/ford-frontline-teaser-6b1fff814d627.jpg?class=OG",
-      "menciones": 3,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)",
-        "Megautos"
       ]
     },
     {
@@ -153,159 +164,147 @@
       ]
     },
     {
-      "titulo": "Comprar un 0km o transferir un usado será más barato: cómo funcionará el nuevo sistema",
-      "link": "https://www.iprofesional.com/autos/472690-comprar-un-auto-0km-o-transferir-un-usado-sera-mas-barato-como-funcionara-el-sistema",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-18T21:20:00Z",
-      "resumen": "Desde el 4 de enero de 2027 la inscripción de autos nuevos y la transferencia de usados será sin ir a un Registro Automotor. Y bajará el precio (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/03/569732.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Volvo lanzó el XC40 híbrido en Argentina",
-      "link": "https://www.megautos.com/volvo-xc40-hibrido-2027-precio-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-18T20:37:44Z",
-      "resumen": "El SUV compacto de la marca sueca vuelve al mercado local con tecnología híbrida suave y 197 CV de potencia. La versión inicial ya se puede reservar con USD 1.000. La entrada Volvo lanzó el XC40 híbrido en Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/volvo-xc40-2027-05.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "La transferencia de autos usados podrá realizarse 100% online y será más económica",
-      "link": "https://www.megautos.com/transferencia-digital-autos-usados-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-18T20:03:13Z",
-      "resumen": "El Gobierno presentó RUNA Ciudadano, una plataforma que permitirá transferir vehículos sin concurrir a un Registro del Automotor. Su implementación está prevista para enero de 2027, con una reducción del arancel del 1% al 0,8%. La entrada La transferencia de autos usados podrá realizarse 100% online y será más económica aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Transferencia-digital-autos-usados-Mega-Autos.webp",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Audi tendrá su Clase G: chasis de largueros, hasta 800 km de autonomía y 0 a 96 km/h en 3,5 segundos",
-      "link": "https://autotest.com.ar/noticias/audi-tendra-su-clase-g-chasis-de-largueros-hasta-800-km-de-autonomia-y-0-a-96-km-h-en-3-5-segundos/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T19:03:18Z",
-      "resumen": "El riesgo es que la convivencia con Scout canibalice la imagen de ambas marcas: Scout venderá aspiraciones off-road a precio contenido, mientras Audi deberá justificar un posicionamiento de lujo sobre la misma base mecánica.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/audi-tendr-su-clase-g-chasis-de-larguero-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Se lanzó el Registro automotor on line para transferir autos más barato",
-      "link": "https://eleconomista.com.ar/autos/se-lanzo-registro-automotor-on-line-transferir-autos-mas-barato-n100643",
-      "fuente": "El Economista",
-      "fecha": "2026-12-18T18:42:00Z",
-      "resumen": "El Ministerio de Justicia presentó este viernes la plataforma que permitirá realizar transferencias de vehículos usados de forma no presencial. ¿Cuándo estará disponible y qué reducción de costos supone?",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2583cccc641__950x512.webp",
-      "menciones": 1,
-      "fuentes": [
-        "El Economista"
-      ]
-    },
-    {
-      "titulo": "El túnel submarino más grande del mundo unirá Alemania y Dinamarca en 7 minutos, pero ha sufrido un gran revés. Las obras siguen sin tuneladora ni perforaciones",
-      "link": "https://www.motorpasion.com/industria/tunel-submarino-grande-mundo-unira-alemania-dinamarca-7-minutos-ha-sufrido-gran-reves-obras-siguen-tuneladora-perforaciones",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-18T18:31:14Z",
-      "resumen": "Por culpa de la orografía, muchas poblaciones europeas han estado separadas durante décadas por horas de trayecto en barco o larguísimos viajes por carretera. Cada vez son más los países que lo están solucionando con túneles submarinos , como el que pretende unir España con Marruecos o el que atravesará Génova de oeste a este a través de su puerto. También hay otro de estos túneles en construcción…",
-      "imagen": "https://i.blogs.es/f774aa/tunel-submarino-7/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "El Nissan más accesible: 106 HP, caja manual, seis airbags y bajo consumo",
-      "link": "https://autotest.com.ar/noticias/el-nissan-mas-accesible-106-hp-caja-manual-seis-airbags-y-bajo-consumo/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T18:30:36Z",
-      "resumen": "El hatchback accesible de Nissan sigue a la venta en México con dos versiones manuales, mecánica conocida y una dotación de seguridad poco común para su segmento.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-March-2026-perfil.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Rivian D2: 480 km de autonomía, sin volante ni pedales y con puertas que se cierran solas para Uber",
-      "link": "https://autotest.com.ar/noticias/rivian-d2-480-km-de-autonomia-sin-volante-ni-pedales-y-con-puertas-que-se-cierran-solas-para-uber/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T18:19:18Z",
-      "resumen": "Esa misma plataforma promete más de 300 millas (unos 480 km) de autonomía, arquitectura de 800 V y variantes de hasta tres motores con 0-96 km/h en menos de 3 segundos en la versión deportiva.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/rivian-d2-480-km-de-autonom-a-sin-volant-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Mercedes E-Class 2004: 1.931.213 km con motor y caja originales, sin abrir el motor",
-      "link": "https://autotest.com.ar/noticias/mercedes-e-class-2004-1-931-213-km-con-motor-y-caja-originales-sin-abrir-el-motor/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T18:17:18Z",
-      "resumen": "Los W123 y W124 son famosos por acumular más de un millón de kilómetros como taxis en Europa, África y Oriente Medio.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/mercedes-e-class-2004-1-931-213-km-con-m-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "No hace falta gastarse una fortuna para conducir tranquilo en 2027 cuando por 11.000 € tienes coche nuevo, etiqueta ECO y 5 l/100 km",
-      "link": "https://www.diariomotor.com/noticia/oferta-fiat-pandina-diciembre-2026/",
+      "titulo": "Un 4x4 cada 90 segundos, Audi ya tiene su todoterreno, y detrás de él está el proyecto más ambicioso de Volkswagen en Estados Unidos",
+      "link": "https://www.diariomotor.com/noticia/audi-todoterreno-ambicioso-proyecto-volkswagen/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-18T18:16:33Z",
-      "resumen": "Si estáis pensando en comprar coche nuevo en el último coletazo de 2026 o a principios de 2027, es muy probable que os hayáis hecho muchas preguntas. Que si híbrido, que si PHEV o que si mejor un eléctrico. Pero resulta que por 11.384,98 euros podéis no solo conducir tranquilos en 2027, sino también tener etiqueta ECO y 5 l/100 km de consumo. Fiat lleva ofreciendo años un solución económica No es…",
-      "imagen": "https://www.diariomotor.com/imagenes/2025/03/Oferta-FIAT-Panda-Hybrid-10950-euros-2-67d021c0e8081.jpg?class=OG",
+      "fecha": "2026-12-19T17:00:35Z",
+      "resumen": "Un todoterreno cada minuto y medio. Se dice pronto. Y cuando hablamos de todoterrenos nos referimos a coches con su chasis de largueros y travesaños, su eje rígido trasero y sus bloqueos de diferencial. El Grupo Volkswagen está levantando en Estados Unidos una fábrica capaz de producir 200.000 de estos 4x4 al año . Y antes incluso de que se haya entregado el primero de ellos a un cliente ya se ha…",
+      "imagen": "https://www.diariomotor.com/imagenes/2025/11/audi-todoterreno-scout-traveler-aigen-69269ec667b37.png?class=OG",
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "Más corto que un Fiat 500: el SUV eléctrico de 2,92 metros y 200 km de autonomía que crearon los del Microlino",
-      "link": "https://autotest.com.ar/noticias/mas-corto-que-un-fiat-500-el-suv-electrico-de-2-92-metros-y-200-km-de-autonomia-que-crearon-los-del-microlino/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T18:16:18Z",
-      "resumen": "El antecedente directo de este lanzamiento es el Microlino, aquel microauto de 2,5 metros que Micro puso a la venta en Europa en 2022 tras un desarrollo que arrancó como concepto en 2016.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/m-s-corto-que-un-fiat-500-el-suv-el-ctri-1200x740-1.jpg",
+      "titulo": "La renovada Nissan Frontier 2027 avanza en Latinoamérica",
+      "link": "https://www.megautos.com/nissan-frontier-2027-latinoamerica-argentina/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-19T16:22:58Z",
+      "resumen": "Tras su presentación en México, la actualización de la pick up mediana fue anticipada en Colombia, donde llegará a comienzos de 2027. Es el modelo que podría reemplazar a la Frontier de producción argentina. La entrada La renovada Nissan Frontier 2027 avanza en Latinoamérica aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Foto-2_.jpg",
       "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Tóxico, inflamable y en una caja de juguete: el combustible de los coches de carreras de los años 40",
+      "link": "https://www.motorpasion.com/cine-tv-juegos/toxico-inflamable-caja-juguete-combustible-coches-carreras-anos-40",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-19T16:01:11Z",
+      "resumen": "En los años treinta y cuarenta, no había coches de radio control, pero sí c arreras de coches de juguete con motores de combustión interna , al menos en Estados Unidos. Los aficionados hacían correr esos coches miniatura en un circuito en forma de círculo (lo de correr dando vueltas a un óvalo les viene de lejos) y atados a un poste central. Corrían solos contra el reloj o enfrentados en una pista…",
+      "imagen": "https://i.blogs.es/fd33d8/cox-thimble-drome-coche-y-kit/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "240 CV en un Ford Focus no deberían sorprenderte, pero el motor de los que emanan y a las ruedas a las que son enviados te van a dejar desconcertado (y fascinado)",
+      "link": "https://www.diariomotor.com/noticia/ford-focus-mk1-v8/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-19T16:00:16Z",
+      "resumen": "Cuando piensas en un Ford Focus deportivo posiblemente piensas en un coche con apellido ST o RS. Ha habido maravillosos Ford Focus con esos apellidos, desde el primer ST de 173 CV hasta el RS Mk3, con tracción total, 350 CV y uno de los mejores chasis que jamás he probado. Lo que seguro que no esperabas es encontrarte un motor V8 de 240 CV bajo el capó de un Ford Focus Mk1 , con carrocería sedán y…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/ford-focus-v8-9-6b22c7c43fd33.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "La Ford Ranger con motor V6 y 4×4 que ganó el premio a la mejor pick up de 2026",
+      "link": "https://autotest.com.ar/noticias/la-ford-ranger-con-motor-v6-y-4x4-que-gano-el-premio-a-la-mejor-pick-up-de-2026/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-19T15:20:19Z",
+      "resumen": "La Ford Ranger Super Duty XLT ganó la categoría de más de 85000 dólares australianos en el 4×4 Ute of the Year 2026 tras imponerse con una fórmula muy concreta: más carga y remolque y un chasis preparado para trabajo pesado desde el concesionario. La evaluación reunió 13 pick up 4×4 divididas en tres rangos […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Ranger-Super-Duty.jpg",
+      "menciones": 2,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Ford F-150 2027: 725 CV con kit Roush, 325 CV más que de fábrica y bajo el capó original",
-      "link": "https://autotest.com.ar/offroad/ford-f-150-2027-725-cv-con-kit-roush-325-cv-mas-que-de-fabrica-y-bajo-el-capo-original/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T18:12:18Z",
-      "resumen": "A diferencia de un turbo, que depende de los gases de escape para cargar el aire, el supercargador es un compresor mecánico movido por una correa conectada al motor.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ford-f-150-2027-725-cv-con-kit-roush-325-1200x740-1.jpg",
+      "titulo": "Toyota Tacoma y Tundra 2027: novedades para las pick ups híbridas",
+      "link": "https://www.megautos.com/toyota-tacoma-tundra-hibridas-2027-mexico/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-19T15:09:33Z",
+      "resumen": "La marca japonesa actualizó la gama de sus camionetas en México. La Tacoma suma una nueva versión todoterreno híbrida de 331 CV. El modelo también será producido en Argentina a partir de 2030. La entrada Toyota Tacoma y Tundra 2027: novedades para las pick ups híbridas aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2027_Toyota_Tacoma_TRDOffRoad_BronzeOxide_001.jpg",
       "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Se acumulan miles de autos chinos en los puertos y crece la preocupación por el stock parado",
+      "link": "https://www.iprofesional.com/autos/472732-autos-chinos-llegan-miles-de-unidades-a-puertos-y-crece-preocupacion-por-stock",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-19T15:06:00Z",
+      "resumen": "El desembarco de marcas chinas multiplicó la oferta pero las ventas no acompañan. Un video que muestra los vehículos en el puerto refleja el fenómeno (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632824.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Mitsubishi Montero 2027: el rival de la Toyota SW4 suma nuevos mercados",
+      "link": "https://www.megautos.com/mitsubishi-montero-2027-rival-toyota-sw4/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-19T14:06:19Z",
+      "resumen": "El renovado todoterreno japonés inició su comercialización en Japón, Australia y Nueva Zelanda. Superó las expectativas de ventas y prepara su expansión hacia nuevos mercados, entre ellos los de Latinoamérica. La entrada Mitsubishi Montero 2027: el rival de la Toyota SW4 suma nuevos mercados aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/mitsubishi-montero-2027-02.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "La esperanza de la gasolina viene de Japón, tiene 6 cilindros, 2 turbos, más de 400 CV, y un tercer pedal que ya echábamos de menos",
+      "link": "https://www.diariomotor.com/noticia/nissan-skyline-2027-motor/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-19T14:00:38Z",
+      "resumen": "¿Qué le pedirías a una berlina deportiva que ya dispone de un motor de gasolina de seis cilindros en uve, con dos turbos, 405 CV de potencia y tracción trasera? ¿Más potencia? Puestos a pedir, ¿por qué no un cambio manual? La esperanza de los que aún queremos seguir quemando gasolina Hoy os hablábamos del que, con cuatro motores eléctricos, será el BMW M3 más potente de todos los tiempos . Y…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/nissan-skyline-2027-01-6b20eb43a9a4c.jpg?class=OG",
+      "menciones": 2,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Motor Turbo, caja de 7 marchas y más: Fiat renovará la Strada para enfrentar a Chevrolet Montana",
+      "link": "https://autotest.com.ar/noticias/motor-turbo-caja-de-7-marchas-y-mas-fiat-renovara-la-strada-para-enfrentar-a-chevrolet-montana/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-19T13:40:18Z",
+      "resumen": "Fiat confirmó que renovará la Strada, la pick up más compacta, vendida y líder de su segmento para competir contra Chevrolet Montana. Será más grande, presentará cambios de diseño e incluirá motorización con turbo. Ya circula en pruebas en Brasil bajo el nombre interno Proyecto XBP y representará una de las novedades más importantes en […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nueva-Fiat-Strada.jpg",
+      "menciones": 2,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Nissan Leaf 2027: USD 5.200 más caro y 15 millas menos de autonomía que en 2026",
-      "link": "https://autotest.com.ar/noticias/nissan-leaf-2027-usd-5-200-mas-caro-y-15-millas-menos-de-autonomia-que-en-2026/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-18T18:06:18Z",
-      "resumen": "El Leaf 2026 arrancaba en USD 31.565 con el acabado S+, que ofrecía 303 millas de autonomía bajo el ciclo EPA, la homologación estadounidense.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-leaf-2027-usd-5-200-m-s-caro-y-15-1200x740-1.jpg",
+      "titulo": "Le quitaron el volante, le pusieron ruedas de tren y terminó inspeccionando vías en Hungría. El destino de la limusina soviética más rara",
+      "link": "https://www.motorpasion.com/otros/le-quitaron-volante-le-pusieron-ruedas-tren-termino-inspeccionando-vias-hungria-destino-limusina-sovietica-rara",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-19T13:31:13Z",
+      "resumen": "Hace ya un tiempo, en la antigua Unión Soviética y sus países satélites se producían toda clase de turismos bajo diferentes marcas y algunos (muy pocos) llegaron a tener cierto éxito en mercados como el norteamericano o el europeo, como el Skoda 1000MB o el Trabant. Pero también se fabricaron algunas rarezas como “ superdeportivos” rusos con motor LADA e incluso coches de lujo que contradecían lo…",
+      "imagen": "https://i.blogs.es/274f93/coche-tren/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
-        "Autotest"
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Smart baja hasta USD 13.910 los precios de sus autos en Argentina",
+      "link": "https://www.megautos.com/smart-nuevos-precios-argentina-2027/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-19T13:22:22Z",
+      "resumen": "Los eléctricos #1 y #3 tendrán una reducción promedio del 18,3% a partir de enero de 2027, con valores desde USD 39.990. La marca también reconocerá la diferencia de precio a quienes ya adquirieron sus vehículos. La entrada Smart baja hasta USD 13.910 los precios de sus autos en Argentina aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/smart-nuevos-precios-argentina-2027-mega-autos.webp",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
       ]
     }
   ]
