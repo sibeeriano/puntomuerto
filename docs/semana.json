@@ -1,23 +1,8 @@
 {
-  "actualizado": "2026-12-20T17:45:33Z",
+  "actualizado": "2026-12-20T20:09:20Z",
   "desde": "2026-12-13",
   "hasta": "2026-12-20",
   "destacadas": [
-    {
-      "titulo": "El SUV de Toyota más accesible que Yaris Cross: motor turbo, seis airbags y 369 litros de baúl",
-      "link": "https://autotest.com.ar/noticias/el-suv-de-toyota-mas-accesible-que-yaris-cross-motor-turbo-seis-airbags-y-369-litros-de-baul/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-20T14:30:58Z",
-      "resumen": "El Toyota Raize se comercializa en México a partir de 390.400 pesos mexicanos, un precio más accesible que el del Yaris Cross, con un paquete de equipamiento de seguridad completo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Raize-teaser-1.jpg",
-      "menciones": 36,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)",
-        "El Economista",
-        "Megautos"
-      ]
-    },
     {
       "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
       "link": "https://www.iprofesional.com/autos/472682-marcas-de-autos-en-argentina-quieren-patentar-como-2027-modelos-viejos",
@@ -31,6 +16,20 @@
         "El Economista",
         "iProfesional",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "El SUV de Toyota más accesible que Yaris Cross: motor turbo, seis airbags y 369 litros de baúl",
+      "link": "https://autotest.com.ar/noticias/el-suv-de-toyota-mas-accesible-que-yaris-cross-motor-turbo-seis-airbags-y-369-litros-de-baul/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-20T14:30:58Z",
+      "resumen": "El Toyota Raize se comercializa en México a partir de 390.400 pesos mexicanos, un precio más accesible que el del Yaris Cross, con un paquete de equipamiento de seguridad completo.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Raize-teaser-1.jpg",
+      "menciones": 35,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)",
+        "El Economista"
       ]
     },
     {
@@ -122,6 +121,18 @@
       "fuentes": [
         "iProfesional",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "Un mecánico dice que hay que sustituir el líquido refrigerante cada 10.000 km y otro cada cinco años: los dos están equivocados",
+      "link": "https://www.motorpasion.com/revision/mecanico-dice-que-hay-que-sustituir-liquido-refrigerante-cada-10-000-km-otro-cada-cinco-anos-dos-estan-equivocados",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-20T18:31:10Z",
+      "resumen": "El refrigerante , normalmente una mezcla de glicol, agua y aditivos, desempeña un papel crucial para que el coche funcione correctamente. Y a pesar del nombre, es también crucial en invierno . Si bien disipa el calor y mantiene bajas las temperaturas del motor en verano, pero también evita que el motor se congele en invierno y protege sus componentes del óxido y la corrosión. Pero el líquido…",
+      "imagen": "https://i.blogs.es/c33ec6/echando-liquido-refrigerante/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
       ]
     },
     {
@@ -290,18 +301,6 @@
       "menciones": 2,
       "fuentes": [
         "Autotest"
-      ]
-    },
-    {
-      "titulo": "La idea del todoterreno de tamaño urbano se hace realidad y llega con este diseño retro para ser un FIAT 500 con aspecto de 4x4",
-      "link": "https://www.diariomotor.com/noticia/idea-microverdi-es-fiat-500-del-4x4/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-20T09:00:01Z",
-      "resumen": "Allá por el pasado mes de mayo os traía a la portada de Diariomotor un coche del que, por aquel entonces, lamentaba que estuviéramos tan lejos de ver algo parecido en las calles europeas. Se llamaba Hasbik y venía a mejorar, en cierta medida, la idea de todoterreno pequeño y barato que tan bien le había funcionado a Suzuki con el Jimny. Pues bien, siete meses después, cualquiera diría que alguien…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Microverdi-1-6b22ad1c4e887.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
       ]
     }
   ]
