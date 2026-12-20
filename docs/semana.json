@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T20:09:20Z",
+  "actualizado": "2026-12-20T22:51:33Z",
   "desde": "2026-12-13",
   "hasta": "2026-12-20",
   "destacadas": [
@@ -19,13 +19,13 @@
       ]
     },
     {
-      "titulo": "El SUV de Toyota más accesible que Yaris Cross: motor turbo, seis airbags y 369 litros de baúl",
-      "link": "https://autotest.com.ar/noticias/el-suv-de-toyota-mas-accesible-que-yaris-cross-motor-turbo-seis-airbags-y-369-litros-de-baul/",
+      "titulo": "Más barato que el Yaris Cross: el SUV de Toyota que consume 3,5 litros cada 100 km y estrenó una nueva versión",
+      "link": "https://autotest.com.ar/noticias/mas-barato-que-el-yaris-cross-el-suv-de-toyota-que-consume-35-litros-cada-100-km-y-estreno-una-nueva-version/",
       "fuente": "Autotest",
-      "fecha": "2026-12-20T14:30:58Z",
-      "resumen": "El Toyota Raize se comercializa en México a partir de 390.400 pesos mexicanos, un precio más accesible que el del Yaris Cross, con un paquete de equipamiento de seguridad completo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Raize-teaser-1.jpg",
-      "menciones": 35,
+      "fecha": "2026-12-20T21:29:04Z",
+      "resumen": "Toyota actualizó en Japón el Raize, un SUV compacto por debajo del Yaris Cross, con versión Powerful, más seguridad y consumo de 3,5 l/100 km.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/toyota-raize-daihatsu-rocky3.jpg",
+      "menciones": 41,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)",
@@ -72,19 +72,6 @@
       ]
     },
     {
-      "titulo": "Gastando 4,2 litros, pero con diseño de todoterreno y tamaño de Skoda Octavia, este es el motor perfecto para el Dacia Striker",
-      "link": "https://www.diariomotor.com/noticia/dacia-striker-motor-perfecto/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-17T09:20:08Z",
-      "resumen": "Cuando uno busca un coche que cueste poco comprar y que gaste poco en el día a día, lo cierto es que en España todavía tiene donde elegir. El problema viene cuando, además, se necesita espacio para lidiar con las necesidades de una familia o para cargar con todos los trastos que requieren según qué aficiones. Y es aquí donde creo que el Dacia Striker es una compra maestra , un coche con el que, al…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/07/Dacia-Striker-llegada-Espana-51-6a4e2c88c8e6f.jpg?class=OG",
-      "menciones": 4,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
       "titulo": "Mercedes-AMG presentó el GLC 53 eléctrico con 680 CV",
       "link": "https://www.megautos.com/mercedes-amg-glc-53-electrico/",
       "fuente": "Megautos",
@@ -108,6 +95,30 @@
       "fuentes": [
         "El Economista",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "Renault y Geely desarrollaron un motor para transformar autos eléctricos en híbridos",
+      "link": "https://www.megautos.com/renault-geely-horse-f20-motor-electricos-hibridos/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-20T21:27:32Z",
+      "resumen": "A través de Horse Powertrain, ambas automotrices presentaron el F20, un sistema de propulsión de 252 CV que permite incorporar mecánicas híbridas a plataformas concebidas originalmente para vehículos eléctricos. La entrada Renault y Geely desarrollaron un motor para transformar autos eléctricos en híbridos aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/horse-f20-01.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Por encima del Vento: el nuevo sedán de Volkswagen con 220 CV, 10 airbags y pantalla de 12,9 pulgadas",
+      "link": "https://autotest.com.ar/noticias/por-encima-del-vento-el-nuevo-sedan-de-volkswagen-con-220-cv-10-airbags-y-pantalla-de-129-pulgadas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-20T21:21:11Z",
+      "resumen": "Volkswagen sumó en México el Lamando GTS, un liftback de origen chino con motor 2.0 TSI, 10 airbags y alto nivel de equipamiento.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/volkswagen-lamando-sedan4.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
       ]
     },
     {
@@ -289,18 +300,6 @@
       "menciones": 2,
       "fuentes": [
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "¿Un Renault Boreal con caja? Qué tiene en común la nueva Niagara con el SUV mediano",
-      "link": "https://autotest.com.ar/noticias/un-renault-boreal-con-caja-que-tiene-en-comun-la-nueva-niagara-con-el-suv-mediano/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-20T10:00:16Z",
-      "resumen": "La Renault Niagara comparte base, motor y tecnología con el Boreal, pero gracias a su suspensión trasera independiente, ofrece un confort superior.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Niagara-vs-Boreal.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest"
       ]
     }
   ]
