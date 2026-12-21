@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T21:40:15Z",
+  "actualizado": "2026-12-21T23:05:39Z",
   "desde": "2026-12-14",
   "hasta": "2026-12-21",
   "destacadas": [
@@ -15,6 +15,19 @@
         "Autotest",
         "El Economista",
         "iProfesional",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Audi recibe luz verde para construir su primera fábrica en Estados Unidos",
+      "link": "https://www.megautos.com/audi-primera-fabrica-estados-unidos/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-21T22:12:40Z",
+      "resumen": "El Consejo de Supervisión del Grupo Volkswagen aprobó por unanimidad el proyecto industrial de la marca alemana en Georgia. La inversión será de 4.000 millones de dólares y permitirá fabricar unos 200.000 vehículos al año. La entrada Audi recibe luz verde para construir su primera fábrica en Estados Unidos aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Audi-Q9-Estados-Unidos.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Diariomotor (ES)",
         "Megautos"
       ]
     },
@@ -292,18 +305,6 @@
       "menciones": 1,
       "fuentes": [
         "Megautos"
-      ]
-    },
-    {
-      "titulo": "Tu camper con placas solares está muy bien, pero esta pareja cruzó el Sáhara en 1957 con un Land Rover, una cama plegable y una tetera",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/tu-camper-placas-solares-esta-muy-bien-esta-pareja-cruzo-sahara-1957-land-rover-cama-plegable-tetera",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-21T17:01:16Z",
-      "resumen": "Hay coches que tienen alma; depende de quién se la de. Por ejemplo, Mzuri, como llamaron George y Jinx Rodger a su Land Rover, una palabra en suajili que significa \"muy bueno\". Y vaya que si lo fue, porque en 1957 este matrimonio cruzó con él el Sáhara: más de 4.000 millas, unos 6.400 kilómetros, en apenas tres meses, desde Marruecos y a través del desierto argelino en lo que hoy sería un viaje…",
-      "imagen": "https://i.blogs.es/6199d4/land-rover/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
       ]
     }
   ]
