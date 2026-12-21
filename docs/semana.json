@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-20T22:51:33Z",
-  "desde": "2026-12-13",
-  "hasta": "2026-12-20",
+  "actualizado": "2026-12-21T21:40:15Z",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-21",
   "destacadas": [
     {
       "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
@@ -10,7 +10,7 @@
       "fecha": "2026-12-18T20:01:00Z",
       "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
       "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616194.jpg",
-      "menciones": 8,
+      "menciones": 7,
       "fuentes": [
         "Autotest",
         "El Economista",
@@ -19,30 +19,133 @@
       ]
     },
     {
-      "titulo": "Más barato que el Yaris Cross: el SUV de Toyota que consume 3,5 litros cada 100 km y estrenó una nueva versión",
-      "link": "https://autotest.com.ar/noticias/mas-barato-que-el-yaris-cross-el-suv-de-toyota-que-consume-35-litros-cada-100-km-y-estreno-una-nueva-version/",
+      "titulo": "Cuesta 44 millones: el Toyota Corolla más barato con 171 CV, caja automática y siete airbags",
+      "link": "https://autotest.com.ar/noticias/cuesta-44-millones-el-toyota-corolla-mas-barato-con-171-cv-caja-automatica-y-siete-airbags/",
       "fuente": "Autotest",
-      "fecha": "2026-12-20T21:29:04Z",
-      "resumen": "Toyota actualizó en Japón el Raize, un SUV compacto por debajo del Yaris Cross, con versión Powerful, más seguridad y consumo de 3,5 l/100 km.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/toyota-raize-daihatsu-rocky3.jpg",
-      "menciones": 41,
+      "fecha": "2026-12-21T17:30:03Z",
+      "resumen": "El Toyota Corolla XLI 2.0 CVT conserva en diciembre de 2026 el precio de noviembre y queda en 44.082.000 pesos, con motor naftero de 171 CV, caja automática CVT, siete airbags y Toyota Safety Sense.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Corolla-XLI-cola.jpg",
+      "menciones": 35,
       "fuentes": [
         "Autotest",
-        "Diariomotor (ES)",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Verano 2027: Mercedes-Benz Camiones y Buses presenta su propuesta en Pinamar",
+      "link": "https://autotest.com.ar/transportes/verano-2027-mercedes-benz-camiones-y-buses-presenta-su-propuesta-en-pinamar/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T17:13:02Z",
+      "resumen": "Mercedes-Benz Camiones y Buses se prepara para una nueva temporada de verano en Pinamar, donde abrirá las puertas de su exclusivo Mercedes-Benz Beach Club. La propuesta combina servicios, gastronomía y actividades recreativas en un entorno pensado para disfrutar de las vacaciones. Ubicado en uno de los destinos más elegidos de la costa argentina, el Beach […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Mercedes-Benz-Pinamar.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Corolla 2027: el híbrido más barato de Toyota llega con 4,3 L/100 km y 170 CV intactos",
+      "link": "https://autotest.com.ar/noticias/corolla-2027-el-hibrido-mas-barato-de-toyota-llega-con-4-3-l-100-km-y-170-cv-intactos/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T16:54:29Z",
+      "resumen": "En seguridad, la generación actual ofrece Toyota Safety Sense en versiones altas: frenado autónomo de emergencia, alerta de cambio de carril y control crucero adaptativo.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/corolla-2027-el-h-brido-m-s-barato-de-to-1200x740-1.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Land Cruiser 70: 130 CV y 285 Nm que la reductora convierte en más de 700 Nm para llevar 13 personas",
+      "link": "https://autotest.com.ar/offroad/land-cruiser-70-130-cv-y-285-nm-que-la-reductora-convierte-en-mas-de-700-nm-para-llevar-13-personas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T15:19:24Z",
+      "resumen": "El caso de este Land Cruiser muestra una filosofía que los vehículos modernos tienden a esconder: menos caballos y más relación de caja, menos electrónica y más control directo.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/land-cruiser-70-130-cv-y-285-nm-que-la-r-1200x740-1.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "KGM Rexton diésel: 202 CV, 7 plazas y reductora por 41.200 euros, la mitad que un Land Cruiser",
+      "link": "https://autotest.com.ar/offroad/kgm-rexton-diesel-202-cv-7-plazas-y-reductora-por-41-200-euros-la-mitad-que-un-land-cruiser/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T15:12:24Z",
+      "resumen": "El KGM Rexton —hasta hace poco SsangYong Rexton— representa una fórmula que el mercado está dejando atrás: SUV grande con bastidor separado de la carrocería, motor turbodiésel y reductora para uso severo fuera del asfalto.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/kgm-rexton-di-sel-202-cv-7-plazas-y-redu-1200x740-1.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Audi ya tiene su Clase G: 517 CV, ejes portales y un 4×4 que nació hace 70 años con 40 CV",
+      "link": "https://autotest.com.ar/offroad/audi-ya-tiene-su-clase-g-517-cv-ejes-portales-y-un-4x4-que-nacio-hace-70-anos-con-40-cv/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T15:04:24Z",
+      "resumen": "El concept presentado ahora tiene dos motores eléctricos, una potencia combinada de 380 kW (517 CV) y una batería de 100 kWh.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/audi-ya-tiene-su-clase-g-517-cv-ejes-por-1200x740-1.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Qué Honda podés comprar por menos de 46 millones en diciembre",
+      "link": "https://autotest.com.ar/noticias/que-honda-podes-comprar-por-menos-de-46-millones-en-diciembre/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T13:33:17Z",
+      "resumen": "City Hatchback, WR-V y HR-V integran la lista de Honda con caja CVT en diciembre. Precios, baúl y asistencias cambian según versión.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Honda-City-hatchback-frente.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest",
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Peugeot 208 full o 2008 base: qué ofrece cada uno por menos de 4 millones de diferencia",
+      "link": "https://autotest.com.ar/comparativos/peugeot-208-full-o-2008-base-que-ofrece-cada-uno-por-menos-de-4-millones-de-diferencia/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T11:35:14Z",
+      "resumen": "El Peugeot 208 GT ofrece más tecnología y ayudas a la conducción, mientras que el 2008 Like cuenta con más espacio y capacidad de carga, ambos con el mismo motor T200.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Peugeot-208-vs-2008.jpg",
+      "menciones": 4,
+      "fuentes": [
+        "Autotest",
         "El Economista"
       ]
     },
     {
-      "titulo": "La moto deportiva que está dejando en evidencia a las japonesas tiene 95 CV, cuesta menos de 8.000 € y acaba de recibir muchas mejoras",
-      "link": "https://www.diariomotor.com/noticia/promo-zontes-703rr-dic/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-20T13:00:24Z",
-      "resumen": "El éxito que están teniendo las motocicletas chinas en el mercado español es incontestable. Si hasta hace poco era habitual que buena parte de sus ventas estuviesen concentradas en los segmentos de menor cilindrada, en estos últimos meses han conseguido poner contra las cuerdas a los fabricantes japoneses también con productos de mayores prestaciones. La deportiva que hoy te traemos acaba de…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/02/zontes703rr-6988844f4081e.jpg?class=OG",
-      "menciones": 6,
+      "titulo": "Una marca de autos baja sus precios hasta US$ 13.900",
+      "link": "https://eleconomista.com.ar/autos/una-marca-autos-baja-sus-precios-us-13900-n100687",
+      "fuente": "El Economista",
+      "fecha": "2026-12-21T11:08:00Z",
+      "resumen": "Se trata de smart, comercializada en la Argentina por Prestige Auto. Es porque logró acceder al cupo de importación sin arancel para electrificados que otroga el Gobierno. ¿Les devolverán la diferencia a los clientes que habían comprado al precio anterior?",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b29098a3fba7__950x512.webp",
+      "menciones": 2,
+      "fuentes": [
+        "El Economista",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "El Audi A3 sale menos de 36.000 dólares y más barato que autos de marcas masivas",
+      "link": "https://www.iprofesional.com/autos/472791-por-menos-de-36000-dolares-se-puede-comprar-un-audi-0km-en-argentina",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-21T09:55:00Z",
+      "resumen": "Se vende en dos versiones, y al estar dentro del cupo sin arancel de importación, tiene un valor más accesible. Cómo es y sus rivales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632899.jpg",
+      "menciones": 2,
       "fuentes": [
         "Autotest",
-        "Diariomotor (ES)"
+        "iProfesional"
       ]
     },
     {
@@ -72,234 +175,135 @@
       ]
     },
     {
-      "titulo": "Mercedes-AMG presentó el GLC 53 eléctrico con 680 CV",
-      "link": "https://www.megautos.com/mercedes-amg-glc-53-electrico/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-17T01:48:46Z",
-      "resumen": "La división deportiva de Mercedes-Benz desarrolló una versión eléctrica de altas prestaciones de su SUV. Tiene dos motores, tracción integral y puede acelerar de 0 a 100 km/h en 3,3 segundos. La entrada Mercedes-AMG presentó el GLC 53 eléctrico con 680 CV aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/26c0367_010.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)",
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Expo Auto BA 2027: Buenos Aires tendrá un nuevo Salón del Automóvil",
-      "link": "https://www.megautos.com/expo-auto-ba-2027-salon-automovil-buenos-aires/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-16T19:56:19Z",
-      "resumen": "Tras el éxito de Expo Auto Chino, Dispar y Exponenciar anunciaron una muestra que convocará a todas las marcas del mercado argentino. Se realizará del 30 de septiembre al 3 de octubre en Costa Salguero. La entrada Expo Auto BA 2027: Buenos Aires tendrá un nuevo Salón del Automóvil aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/LA-Auto-show.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "El Economista",
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Renault y Geely desarrollaron un motor para transformar autos eléctricos en híbridos",
-      "link": "https://www.megautos.com/renault-geely-horse-f20-motor-electricos-hibridos/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-20T21:27:32Z",
-      "resumen": "A través de Horse Powertrain, ambas automotrices presentaron el F20, un sistema de propulsión de 252 CV que permite incorporar mecánicas híbridas a plataformas concebidas originalmente para vehículos eléctricos. La entrada Renault y Geely desarrollaron un motor para transformar autos eléctricos en híbridos aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/horse-f20-01.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Por encima del Vento: el nuevo sedán de Volkswagen con 220 CV, 10 airbags y pantalla de 12,9 pulgadas",
-      "link": "https://autotest.com.ar/noticias/por-encima-del-vento-el-nuevo-sedan-de-volkswagen-con-220-cv-10-airbags-y-pantalla-de-129-pulgadas/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-20T21:21:11Z",
-      "resumen": "Volkswagen sumó en México el Lamando GTS, un liftback de origen chino con motor 2.0 TSI, 10 airbags y alto nivel de equipamiento.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/volkswagen-lamando-sedan4.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Honda lanzó el City Hatchback en Argentina",
-      "link": "https://www.megautos.com/honda-city-hatchback-precios-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-16T17:15:13Z",
-      "resumen": "Culminada la preventa, el modelo brasileño está disponible en el país con las versiones EXL y Touring, que comparten el motor 1.5 de 121 CV y la caja automática CVT. La entrada Honda lanzó el City Hatchback en Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/11/City-HB-Touring-exterior-lado-A.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "iProfesional",
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Un mecánico dice que hay que sustituir el líquido refrigerante cada 10.000 km y otro cada cinco años: los dos están equivocados",
-      "link": "https://www.motorpasion.com/revision/mecanico-dice-que-hay-que-sustituir-liquido-refrigerante-cada-10-000-km-otro-cada-cinco-anos-dos-estan-equivocados",
+      "titulo": "Esta madre utilizaba a diario su Corvette, hasta que tuvo que dejarlo guardado en el garaje. Varias décadas después, lo han dejado impecable para que lo herede su hijo",
+      "link": "https://www.motorpasion.com/deportivos/esta-madre-utilizaba-a-diario-su-corvette-que-tuvo-que-dejarlo-guardado-garaje-varias-decadas-despues-han-dejado-impecable-herede-su-hijo",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-20T18:31:10Z",
-      "resumen": "El refrigerante , normalmente una mezcla de glicol, agua y aditivos, desempeña un papel crucial para que el coche funcione correctamente. Y a pesar del nombre, es también crucial en invierno . Si bien disipa el calor y mantiene bajas las temperaturas del motor en verano, pero también evita que el motor se congele en invierno y protege sus componentes del óxido y la corrosión. Pero el líquido…",
-      "imagen": "https://i.blogs.es/c33ec6/echando-liquido-refrigerante/1024_2000.jpeg",
+      "fecha": "2026-12-21T20:01:11Z",
+      "resumen": "Susie siempre ha sido aficionada al Corvette, pero su trabajo y la vida, en general, le han impedido disfrutar de su Corvette C3 durante décadas. Ahora, ha llegado el momento de volver a disfrutarlo, junto a su hijo, que algún día lo heredará, pero el coche llevaba parado tantos años que no ha sido tan fácil como meter la llave y arrancarlo. El último Corvette con carburador Para algunas personas,…",
+      "imagen": "https://i.blogs.es/9d1ac2/corvette-1/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Ya es oficial el Mercedes Clase G de Audi, lo más curioso es que hace 70 años ya había un todoterreno con los cuatro aros",
-      "link": "https://www.diariomotor.com/noticia/historia-primer-todoterreno-audi/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-20T17:00:33Z",
-      "resumen": "¿Qué os parecería si os dijera que en Ingolstadt ya se fabricaban todoterrenos cuando aún faltaban 23 años para que Mercedes-Benz lanzase su primer Clase G? Ahora que Audi acaba de hacer oficial que tendrá su propio Mercedes Clase G , me vais a permitir que recupere la historia de dos todoterrenos que mucho tuvieron que ver con lo que es Audi hoy en día. Y ninguno de los dos se vendió como Audi.…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/dkw-munga-02-copia-6b24c8d5aa3b7.jpg?class=OG",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Rely Hi800: así es la pick up híbrida diésel que desafía a las tradicionales medianas",
-      "link": "https://www.megautos.com/rely-hi800-pick-up-diesel-hibrida-enchufable/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-20T16:34:34Z",
-      "resumen": "La marca china, que desembarcó este año en Argentina de la mano del Grupo La Emilia, reveló nuevos detalles de su camioneta electrificada. Tiene 800 Nm de torque y promete más de 1.350 kilómetros de autonomía. La entrada Rely Hi800: así es la pick up híbrida diésel que desafía a las tradicionales medianas aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Rely-Hi800-04a.jpg",
+      "titulo": "Volvo le vende el 75% de una de sus fábricas europeas a Geely",
+      "link": "https://eleconomista.com.ar/autos/volvo-le-vende-75-una-sus-fabricas-europeas-geely-n100711",
+      "fuente": "El Economista",
+      "fecha": "2026-12-21T19:40:00Z",
+      "resumen": "La legendaria marca sueca, controlada por el Grupo Geely, le cede el control de su fábrica de Bélgica a los chinos. De esta manera, ambos salen ganando.",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2981a665fe5__950x512.webp",
       "menciones": 1,
       "fuentes": [
-        "Megautos"
+        "El Economista"
       ]
     },
     {
-      "titulo": "24.700 juguetes retirados, fuego y cinco heridos por quemaduras: el todoterreno que costaba 500 euros y era demasiado peligroso",
-      "link": "https://www.motorpasion.com/cine-tv-juegos/24-700-juguetes-retirados-fuego-cinco-heridos-quemaduras-todoterreno-que-costaba-500-euros-era-demasiado-peligroso",
+      "titulo": "La pick up base de Chevrolet que cuesta 46 millones: tiene 207 CV y más de una tonelada de carga",
+      "link": "https://autotest.com.ar/noticias/la-pick-up-base-de-chevrolet-que-cuesta-46-millones-tiene-207-cv-y-mas-de-una-tonelada-de-carga/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T19:30:44Z",
+      "resumen": "La versión más accesible de la Chevrolet S10 cuesta $45.032.900 en noviembre, ofrece motor 2.8 turbodiésel de 207 CV, caja manual de seis marchas, tracción 4x2 y una carga útil de 1.190 kilos.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Chevrolet-S10-WT-cabina-simple-4x2-trasera.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Ni derrama ni indemnización automática: lo que dice la Ley de Propiedad Horizontal de un cargador estropeado por una gotera",
+      "link": "https://www.motorpasion.com/coches-electricos/derrama-indemnizacion-automatica-que-dice-ley-propiedad-horizontal-cargador-estropeado-gotera",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-20T15:01:15Z",
-      "resumen": "Disfraces, coches teledirigidos, coches eléctricos para conducir... no es ningún secreto que los juguetes son los artículos que más alertas de seguridad y retiradas acumulan (en España acapararon el 45% de todas las notificaciones el año pasado). Los vehículos eléctricos de juguete de gran tamaño (mini todoterrenos, UTV y pick-ups) concentran las alertas más graves por fallos en el cableado y la…",
-      "imagen": "https://i.blogs.es/e097d8/portada-mop-1797593737264/1024_2000.jpeg",
+      "fecha": "2026-12-21T19:01:15Z",
+      "resumen": "Cargar el coche eléctrico o el patinete eléctrico en la plaza de garaje con su propio cargador es ya algo cotidiano en muchos edificios, pero una filtración de agua puede dejar el cargador o el enchufe inservibles. Cuando pasa, la pregunta es quién asume el coste, ¿la comunidad o el vecino afectado? La respuesta depende de una cuestión previa, de dónde viene el agua. Y, sobre todo, de si alguien…",
+      "imagen": "https://i.blogs.es/5de251/punto-de-carga-coche-electrico-en-parking/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Toyota ya lanzó una pick up por encima de Hilux: motor V6, 443 CV y llantas de 20 pulgadas",
-      "link": "https://autotest.com.ar/noticias/toyota-ya-lanzo-una-pick-up-por-encima-de-hilux-motor-v6-443-cv-y-llantas-de-20-pulgadas/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-20T14:20:37Z",
-      "resumen": "La Toyota Tundra 2027 ya se vende en México con una actualización centrada en seguridad, equipamiento y diseño. Conserva la mecánica híbrida eléctrica con más de 400 CV y suma mejoras clave para una pick up grande que apunta al uso familiar, recreativo y de trabajo liviano. El fabricante nipón conserva la base mecánica conocida […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/toyota-tundra-20273.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Toyota Corolla 2027: manteniendo el motor indestructible que todos desean, pero igualmente barato, así será el coche por el que merece la pena esperar al próximo año",
-      "link": "https://www.diariomotor.com/noticia/toyota-corolla-2027-adelanto-hibrido-barato/",
+      "titulo": "Probamos el SUV PHEV que hace temblar tanto a EUROPA como a CHINA (+vídeo)",
+      "link": "https://www.diariomotor.com/noticia/prueba-video-dongfeng-mage/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-20T14:00:23Z",
-      "resumen": "¿Cuánto más barato sería un Toyota Corolla si prescindiera de su motor híbrido? Lo cierto es que en España hace ya muchos años que no podemos comprarnos un Toyota Corolla que no sea híbrido. Y me atrevería a decir que buena parte de los que hoy se compran un Corolla lo hacen, precisamente, por su motor híbrido. De ahí que resulte cuanto menos curioso que para que el nuevo Toyota Corolla siga…",
-      "imagen": "https://www.diariomotor.com/imagenes/2025/10/toyota-corolla-concept-12-6901aa428e522.jpg?class=OG",
+      "fecha": "2026-12-21T18:46:08Z",
+      "resumen": "Las marcas chinas ya no son como hace años. Ahora hay infinidad de firmas, modelos y lo más importante: te quedas con sus nombres. Pero claro, esta situación también provoca un problema, y es que con tanto donde elegir, ¿cuál elegimos? Dongfeng quiere poner fin al dilema sobre qué coche comprar A esta pregunta hemos querido responder no solo nosotros, sino también Dongfeng con el Dongfeng Mage . O…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/prueba-video-dongfeng-mage-6b2973a5cd8de.jpg?class=OG",
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "Fiat Strada: apareció la nueva generación en Brasil",
-      "link": "https://www.megautos.com/fiat-strada-nueva-generacion-prueba/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-20T13:47:18Z",
-      "resumen": "La pick up estrenará generación en 2028 con una carrocería más grande, nueva plataforma y una conexión estética con el Argo X. Mantendrá las opciones de cabina simple y doble. La entrada Fiat Strada: apareció la nueva generación en Brasil aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Nueva-Fiat-Strada-2029-projecto-XBB-foto-espia.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "España tiene un submarino capaz de hundir barcos que amenaza con torpedear los presupuestos de 2027 con 1.000 millones de euros",
-      "link": "https://www.motorpasion.com/tecnologia/espana-tiene-submarino-capaz-hundir-barcos-que-amenaza-torpedear-presupuestos-2027-1-000-millones-euros",
+      "titulo": "El hombre que cambió los videojuegos para siempre convirtió a Ferrari en su 'final boss': inauguró la lista negra de la marca desafiándola cuatro veces",
+      "link": "https://www.motorpasion.com/ferrari/hombre-que-cambio-videojuegos-para-siempre-convirtio-a-ferrari-su-final-boss-inauguro-lista-negra-marca-desafiandola-cuatro-veces",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-20T12:01:15Z",
-      "resumen": "Una de las piedras angulares de la Armada española son los nuevos submarinos de la clase S-80 Plus : únicos en el mundo, capaces de producir su propio hidrógeno a bordo y de pasar hasta tres semanas sin salir a superficie. La semana pasada se tendría que haber entregado el segundo de esta serie de avanzada tecnología, el S-82 Narciso Monturiol . Pero no ha sido así. La paradoja es que este retraso…",
-      "imagen": "https://i.blogs.es/9d3806/s-82-narciso-monturiol/1024_2000.jpeg",
+      "fecha": "2026-12-21T18:31:13Z",
+      "resumen": "Ferrari tiene reglas no escritas y una lista negra para los que no las cumplan que, en general, tienen que ver con alterar sus sacrosantos modelos para protegerla identidad de la marca. El veto de Ferrari supone que no puedes comprar sus coches, independientemente del dinero que tengas, pues consideran que no eres digno de tener un cavallino . Algo que, por otra parte, es habitual en la industria…",
+      "imagen": "https://i.blogs.es/8015ac/carmack-ferrari-03/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Este bóxer te costará 170.000 euros, pero girando a 11.000 rpm y refrigerado por aire, llevará tu Porsche (o el coche que tu quieras) a la estratosfera",
-      "link": "https://www.diariomotor.com/noticia/boxer-11000-rpm-porsche/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-20T12:00:30Z",
-      "resumen": "Hoy os quiero hablar de uno de los crate engines más interesantes del momento. \"Crate engine\" significa literalmente \"motor en una caja\" y se refiere a motores vendidos con el fin de ser instalados en restauraciones o preparaciones. Es muy habitual en sitios como Estados Unidos o Reino Unido, con normativas laxas al respecto. En este caso hablamos de la joya de Swindon Powertrain, una empresa…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/swindon-powertrain-flat-6-2027-12-copia-6b1baf860207e.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Abajo de Amarok y con 150 CV: la nueva pick up de Volkswagen para enfrentar a Fiat Toro",
-      "link": "https://autotest.com.ar/noticias/abajo-de-amarok-y-con-150-cv-la-nueva-pick-up-de-volkswagen-para-enfrentar-a-fiat-toro/",
+      "titulo": "Chevrolet confirmó dos nuevos SUV: hasta nueve asientos y motores de más de 400 CV",
+      "link": "https://autotest.com.ar/noticias/chevrolet-confirmo-dos-nuevos-suv-hasta-nueve-asientos-y-motores-de-mas-de-400-cv/",
       "fuente": "Autotest",
-      "fecha": "2026-12-20T11:40:07Z",
-      "resumen": "La Volkswagen Tukan GTS aparece por ahora como una proyección digital, pero muestra cómo podría verse una versión deportiva de la futura pick up compacta que se posicionará por debajo de Amarok y que competirá contra Fiat Toro y Renault Niagara. El diseño fue realizado por Kleber Silva, diseñador brasileño conocido por sus trabajos en […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/volkswagen-tukan-gts1.jpg",
+      "fecha": "2026-12-21T18:30:14Z",
+      "resumen": "Chevrolet sumará en 2027 dos SUV de gran tamaño a su oferta argentina: Traverse y Suburban, que serán exhibidos en Cariló antes de su llegada.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Chevrolet-Traverse-2027-teaser.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Peugeot ya tiene su Renault 5, el nuevo Peugeot 208 2027 es un Made in Spain con apariencia de coche de rally",
-      "link": "https://www.diariomotor.com/noticia/peugeot-208-2027-adelanto/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-20T11:00:41Z",
-      "resumen": "Si Renault ha recuperado el Renault 5, ¿por qué Peugeot no hace lo propio con el Peugeot 205? He de reconocer que viendo estas imágenes lo primero que se me viene a la cabeza es que a Peugeot únicamente le ha faltado cambiar el 8 por el 5. Porque el coche que estáis viendo es el adelanto del nuevo Peugeot 208 , que conoceremos el año que viene y que, como aquel Peugeot 205 que se fabricaba en…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/10/peugeot-e-t16-concept-22-6acc8fadc6b59.jpg?class=OG",
-      "menciones": 1,
+      "titulo": "Hasta 200 CV, siete airbags y tracción 4×4: cuánto cuesta la Fiat Toro",
+      "link": "https://autotest.com.ar/noticias/hasta-200-cv-siete-airbags-y-traccion-4x4-cuanto-cuesta-la-fiat-toro/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-21T18:25:40Z",
+      "resumen": "La pick up compacta de Fiat subió en diciembre: la Freedom pasó a $61.430.000 y la Volcano diésel 4x4 quedó en $69.390.000.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Fiat-Toro-pick-up.jpg",
+      "menciones": 6,
       "fuentes": [
-        "Diariomotor (ES)"
+        "Autotest"
       ]
     },
     {
-      "titulo": "Probamos la Yamaha Ténéré 700, una de las motos más icónicas para la tierra y el ripio",
-      "link": "https://www.iprofesional.com/autos/472007-como-anda-la-moto-yamaha-tenere-700-la-trail-hecha-para-la-tierra-y-el-ripio",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-20T10:22:00Z",
-      "resumen": "Con 208 kg, aceleración contundente y suspensiones de primer nivel, esta trail combina una gran agilidad en tierra con firmeza en ruta (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632182.jpg",
+      "titulo": "Los conductores multirreincidentes son un peligro. Los Mossos tienen un plan para sacarlos de la carretera",
+      "link": "https://www.motorpasion.com/seguridad/conductores-multirreincidentes-peligro-mossos-tienen-plan-para-sacarlos-carretera",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-21T18:01:11Z",
+      "resumen": "La multirreincidencia es un problema muy grave en cualquier ámbito, incluido el de la conducción. Por nuestras carreteras, circulan personas que cometen delitos de forma recurrente después de haber sido condenadas en firme al menos tres veces por delitos del mismo título y naturaleza. En España, la multirreincidencia es una circunstancia agravante en Derecho penal, pero ni si quiera así se…",
+      "imagen": "https://i.blogs.es/d9caf9/mossos-1/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
-        "iProfesional"
+        "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Cómo reemplazar multas de tránsito por traslados comunitarios en CABA",
-      "link": "https://www.iprofesional.com/servicios/472437-como-sustituir-multas-de-transito-en-caba",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-20T10:19:00Z",
-      "resumen": "La Ciudad permite compensar determinadas infracciones con viajes gratuitos para personas mayores. Quiénes pueden acceder y cómo hacer el trámite (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632541.jpg",
+      "titulo": "Chevrolet confirmó el lanzamiento de las Traverse y Suburban en Argentina",
+      "link": "https://www.megautos.com/chevrolet-traverse-suburban-argentina-2027/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-21T17:38:04Z",
+      "resumen": "La marca estadounidense ampliará su gama local en 2027 con dos SUV de gran porte y tres filas de asientos. Ambos serán exhibidos por primera vez en Cariló durante la temporada de verano. La entrada Chevrolet confirmó el lanzamiento de las Traverse y Suburban en Argentina aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2027-traverse-all-new-high-country-01-v03.jpg",
       "menciones": 1,
       "fuentes": [
-        "iProfesional"
+        "Megautos"
       ]
     },
     {
-      "titulo": "Llega a España el Jaecoo 7 de 2027, el todoterreno más inesperado con 4x4, motor híbrido, bloqueo trasero y haciendo 114 km antes de gastar gasolina",
-      "link": "https://www.diariomotor.com/noticia/jaecoo-7-2027-todoterreno-mas-inesperado/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-20T10:00:52Z",
-      "resumen": "Estoy cansado (no tanto, en realidad) de decir que por mucho que nos gusten los coches de tipo todoterreno, prácticamente nadie podría sacar partido a sus capacidades fuera de asfalto. Por eso mismo, coches como el que recientemente ha confirmado una de las marcas de Chery para España tienen mucho más sentido para la inmensa mayoría de quienes queremos un todoterreno. Es el conocido Jaecoo 7 ,…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/JAECOO_7-6b254fae7ca5a.jpg?class=OG",
-      "menciones": 2,
+      "titulo": "Tu camper con placas solares está muy bien, pero esta pareja cruzó el Sáhara en 1957 con un Land Rover, una cama plegable y una tetera",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/tu-camper-placas-solares-esta-muy-bien-esta-pareja-cruzo-sahara-1957-land-rover-cama-plegable-tetera",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-21T17:01:16Z",
+      "resumen": "Hay coches que tienen alma; depende de quién se la de. Por ejemplo, Mzuri, como llamaron George y Jinx Rodger a su Land Rover, una palabra en suajili que significa \"muy bueno\". Y vaya que si lo fue, porque en 1957 este matrimonio cruzó con él el Sáhara: más de 4.000 millas, unos 6.400 kilómetros, en apenas tres meses, desde Marruecos y a través del desierto argelino en lo que hoy sería un viaje…",
+      "imagen": "https://i.blogs.es/6199d4/land-rover/1024_2000.jpeg",
+      "menciones": 1,
       "fuentes": [
-        "Diariomotor (ES)"
+        "Motorpasión (ES)"
       ]
     }
   ]
