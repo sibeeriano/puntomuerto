@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-21T23:05:39Z",
-  "desde": "2026-12-14",
-  "hasta": "2026-12-21",
+  "actualizado": "2026-12-22T01:52:54Z",
+  "desde": "2026-12-15",
+  "hasta": "2026-12-22",
   "destacadas": [
     {
       "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
-      "link": "https://www.iprofesional.com/autos/472682-marcas-de-autos-en-argentina-quieren-patentar-como-2027-modelos-viejos",
+      "link": "https://www.iprofesional.com/autos/472682-sobran-autos-y-marcas-quieren-patentar-como-2027-modelos-viejos",
       "fuente": "iProfesional",
-      "fecha": "2026-12-18T20:01:00Z",
+      "fecha": "2026-12-21T23:25:00Z",
       "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616194.jpg",
-      "menciones": 7,
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/02/592202.jpg",
+      "menciones": 8,
       "fuentes": [
         "Autotest",
         "El Economista",
@@ -188,6 +188,18 @@
       ]
     },
     {
+      "titulo": "Se acumulan miles de autos chinos en los puertos y crece la preocupación por el stock parado",
+      "link": "https://www.iprofesional.com/autos/472732-llegan-miles-de-autos-chinos-a-argentina-y-crece-la-preocupacion-por-el-stock",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-21T23:28:00Z",
+      "resumen": "El desembarco de marcas chinas multiplicó la oferta pero las ventas no acompañan. Un video que muestra los vehículos en el puerto refleja el fenómeno (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632824.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
       "titulo": "Esta madre utilizaba a diario su Corvette, hasta que tuvo que dejarlo guardado en el garaje. Varias décadas después, lo han dejado impecable para que lo herede su hijo",
       "link": "https://www.motorpasion.com/deportivos/esta-madre-utilizaba-a-diario-su-corvette-que-tuvo-que-dejarlo-guardado-garaje-varias-decadas-despues-han-dejado-impecable-herede-su-hijo",
       "fuente": "Motorpasión (ES)",
@@ -293,18 +305,6 @@
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Chevrolet confirmó el lanzamiento de las Traverse y Suburban en Argentina",
-      "link": "https://www.megautos.com/chevrolet-traverse-suburban-argentina-2027/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-21T17:38:04Z",
-      "resumen": "La marca estadounidense ampliará su gama local en 2027 con dos SUV de gran porte y tres filas de asientos. Ambos serán exhibidos por primera vez en Cariló durante la temporada de verano. La entrada Chevrolet confirmó el lanzamiento de las Traverse y Suburban en Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2027-traverse-all-new-high-country-01-v03.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
       ]
     }
   ]
