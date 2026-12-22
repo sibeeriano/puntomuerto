@@ -1,11 +1,467 @@
 [
   {
-    "titulo": "Audi recibe luz verde para construir su primera fábrica en Estados Unidos",
-    "link": "https://www.megautos.com/audi-primera-fabrica-estados-unidos/",
+    "titulo": "Conducir sin puntos es delito: hasta seis meses de cárcel por circular con el permiso sin vigencia",
+    "link": "https://www.motorpasion.com/revision/conducir-puntos-delito-seis-meses-carcel-circular-permiso-vigencia",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T19:01:12Z",
+    "resumen": "Tengo un conocido que insiste en conducir al mismo tiempo que se está sacando el carnet. No es una buena idea y las consecuencias pueden ser nefastas. Mientras, conductores con el carnet de conducir retirado siguen conduciendo, como esta viguesa a la que tuvieron que confiscar el coche. En ambos casos es un delito, pero las consecuencias legales en el segundo son aún más severas. Conducir con el…",
+    "imagen": "https://i.blogs.es/b8f950/conduciendo/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Javi Calseca, ganadero, sobre los coches de turistas mal aparcados: “Sí queremos al turismo, pero hostias, con cuatro dedos de frente”",
+    "link": "https://www.motorpasion.com/seguridad/javi-calseca-ganadero-coches-turistas-mal-aparcados-queremos-al-turismo-hostias-cuatro-dedos-frente",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T18:01:14Z",
+    "resumen": "Javi Calseca , además de ser un ganadero que trabaja en la Ganadería La Colladia , es un creador digital que comparte a través de las redes sociales su vida en el pueblo y su trabajo, y eso incluye una queja recurrente entre muchas personas que viven en el entorno rural: la actitud de los turistas. A través de un vídeo que se ha hecho viral, Javi pone un ejemplo de una de las situaciones a las que…",
+    "imagen": "https://i.blogs.es/8672b5/paso-canadiense-1/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Cuesta 7 millones menos que una Toyota Hilux base: la pick up de Nissan con 160 CV y caja manual",
+    "link": "https://autotest.com.ar/noticias/cuesta-7-millones-menos-que-una-toyota-hilux-base-la-pick-up-de-nissan-con-160-cv-y-caja-manual/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T18:30:21Z",
+    "resumen": "La Nissan Frontier S 4x2 MT es la versión de entrada de la gama, con un motor 2.3 turbodiésel de 160 CV y un precio competitivo.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Nissan-Frontier-S-4x2-MT-trasera.jpg"
+  },
+  {
+    "titulo": "Pablo, 55 años y separado, cerró su ferretería y convirtió un viejo camión de bomberos en su casa: “No me lo perdonaría si no lo pruebo",
+    "link": "https://www.motorpasion.com/furgonetas-y-caravanas/pablo-55-anos-separado-cerro-su-ferreteria-convirtio-viejo-camion-bomberos-su-casa-no-me-perdonaria-no-pruebo",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T17:01:11Z",
+    "resumen": "Pablo Mel está entre los que han decidido dejarlo todo, casa y trabajo, y lanzarse a la vida nómada. Lo hizo al cumplir 50 años. \"Listo, vamos por este sueño. Hay que cambiar de mentalidad y aprender a vivir con menos\". Lleva cuatro años viajando y viviendo en su llamativo camión camper : un Mercedes de los años 70 que nació como camión de bomberos. El proyecto lo comenzó junto a su entonces…",
+    "imagen": "https://i.blogs.es/e12a61/camion-bomberos-camper-autocaravana-02/1024_2000.jpeg"
+  },
+  {
+    "titulo": "¿Por qué el Q5 PHEV de 367 CV no se vende en Canadá hasta 2027 si Europa ya lo tiene?",
+    "link": "https://autotest.com.ar/noticias/por-que-el-q5-phev-de-367-cv-no-se-vende-en-canada-hasta-2027-si-europa-ya-lo-tiene/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T17:53:33Z",
+    "resumen": "En Canadá, los vehículos enchufables ayudan a los fabricantes a cumplir con los estándares de emisiones y pueden generar incentivos para los compradores, según la provincia.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/por-qu-el-q5-phev-de-367-cv-no-se-vende-1200x740-1.jpg"
+  },
+  {
+    "titulo": "4×4 diésel con reductora y 1.000 kg de carga: cuesta lo mismo que un Toyota Yaris",
+    "link": "https://autotest.com.ar/offroad/4x4-diesel-con-reductora-y-1-000-kg-de-carga-cuesta-lo-mismo-que-un-toyota-yaris/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T17:51:33Z",
+    "resumen": "El Cross4 es un utilitario off-road de origen chino que se comercializa en Chile bajo la marca Evo, una denominación que agrupa modelos de bajo costo orientados al trabajo.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/4x4-di-sel-con-reductora-y-1-000-kg-de-c-1200x740-1.jpg"
+  },
+  {
+    "titulo": "43.941 SUVs de Volkswagen y Audi a revisión: un perno M14 mal apretado puede hacer perder el control",
+    "link": "https://autotest.com.ar/noticias/43-941-suvs-de-volkswagen-y-audi-a-revision-un-perno-m14-mal-apretado-puede-hacer-perder-el-control/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T17:49:33Z",
+    "resumen": "Esa arquitectura compartida es la que permite que un recall masivo de dos marcas se resuelva con la misma solución técnica: el reapriete o el reemplazo del perno en el taller oficial.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/43-941-suvs-de-volkswagen-y-audi-a-revis-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Golf 160 CV con etiqueta ECO: 10 CV más que el eTSI y listo para la Euro 7",
+    "link": "https://autotest.com.ar/noticias/golf-160-cv-con-etiqueta-eco-10-cv-mas-que-el-etsi-y-listo-para-la-euro-7/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T17:45:33Z",
+    "resumen": "La decisión de Volkswagen de sumar potencia y certificar hacia Euro 7 en un producto que ya estaba en el mercado demuestra que la transición no será un apagón abrupto.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/golf-160-cv-con-etiqueta-eco-10-cv-m-s-q-1200x740-1.jpg"
+  },
+  {
+    "titulo": "¿De US$30.000? La pick up híbrida compacta que Toyota tiene en carpeta",
+    "link": "https://autotest.com.ar/noticias/de-us-30-000-la-pick-up-hibrida-compacta-que-toyota-tiene-en-carpeta/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T17:45:33Z",
+    "resumen": "La suspensión Old Man Emu es una firma australiana especializada en off-road, con kits que elevan la altura y mejoran el control en terrenos difíciles.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/de-us-30-000-la-pick-up-h-brida-compact.jpg"
+  },
+  {
+    "titulo": "El Nissan Kicks que cuesta menos de 49 millones: motor turbo de 120 CV y caja automática",
+    "link": "https://autotest.com.ar/noticias/el-nissan-kicks-que-cuesta-menos-de-49-millones-motor-turbo-de-120-cv-y-caja-automatica/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T17:30:12Z",
+    "resumen": "El Nissan Kicks Sense 2026 ofrece un motor turbo de 120 CV y caja automática, destacando en su categoría por su equipamiento tecnológico y de seguridad.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Nissan-Kicks-Sense-trasera-2.jpg"
+  },
+  {
+    "titulo": "Bombas soviéticas con alas y GPS: el arma barata que se ha convertido en la pesadilla de las defensas aéreas de Ucrania",
+    "link": "https://www.motorpasion.com/industria/bombas-sovieticas-alas-gps-arma-barata-que-se-ha-convertido-pesadilla-defensas-aereas-ucrania",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T16:01:13Z",
+    "resumen": "La guerra de Ucrania se ha convertido en el mayor campo de pruebas de tecnología militar de las últimas décadas. Y si hay un arma que ha cambiado la forma de combatir en el frente, no es un misil hipersónico ni un dron de última generación, sino algo mucho más rudimentario : una bomba soviética de las de toda la vida a la que le han puesto alas . Son las llamadas bombas planeadoras, y la cifra da…",
+    "imagen": "https://i.blogs.es/aba188/portada-mop-1797951183193/1024_2000.jpeg"
+  },
+  {
+    "titulo": "218 CV y tamaño de SEAT León: el eléctrico que se fabrica en Zaragoza y esquiva aranceles del 35%",
+    "link": "https://autotest.com.ar/noticias/218-cv-y-tamano-de-seat-leon-el-electrico-que-se-fabrica-en-zaragoza-y-esquiva-aranceles-del-35/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T16:59:29Z",
+    "resumen": "El B05 aterriza en un terreno dominado por el MG4, el Volkswagen ID.3, el Cupra Born y el Renault Mégane E-Tech, modelos que suelen arrancar por encima de los 35.000 euros antes de ayudas.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/218-cv-y-tama-o-de-seat-le-n-el-el-ctric-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Cuenta atrás para comprar un coche eléctrico con ayudas: aún puedes deducirte en la renta de 2026 hasta 3.000 euros",
+    "link": "https://www.motorpasion.com/observatorio-motorpasion/cuenta-atras-para-comprar-coche-electrico-ayudas-puedes-deducirte-renta-2026-3-000-euros",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T15:01:10Z",
+    "resumen": "Empieza la cuenta atrás para que termine un incentivo muy interesante a la hora de comprar un coche eléctrico , un híbrido enchufable o incluso uno de hidrógeno: la deducción en el Impuesto sobre la Renta del 15% de cara a 2026. Una ventaja fiscal que puede llegar a los 3.000 euros y que finaliza el 31 de diciembre de 2026. Te contamos cómo funciona. Índice de Contenidos (5) ¿Qué requisitos tienen…",
+    "imagen": "https://i.blogs.es/e31974/portada-mop-1797947300818/1024_2000.jpeg"
+  },
+  {
+    "titulo": "El SUV híbrido enchufable más vendido de Argentina logró la máxima nota en seguridad",
+    "link": "https://www.iprofesional.com/autos/473076-el-suv-hibrido-enchufable-mas-vendido-de-argentina-es-el-mas-seguro",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T19:00:00Z",
+    "resumen": "El vehículo fue calificado con cinco estrellas por Euro NCAP. En Argentina, en menos de un año se posicionó como líder dentro del segmento B (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/617876.jpg"
+  },
+  {
+    "titulo": "El sedán de Volkswagen con motor turbo de 150 HP, caja automática de 8 marchas y 510 litros de baúl",
+    "link": "https://autotest.com.ar/noticias/el-sedan-de-volkswagen-con-motor-turbo-de-150-hp-caja-automatica-de-8-marchas-y-510-litros-de-baul/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T15:30:33Z",
+    "resumen": "El Volkswagen Jetta 2027 renovó su gama en México con tres versiones, todas con motor 1.4 TSI de 150 HP, caja automática Tiptronic de ocho marchas y tracción delantera. El sedán, conocido históricamente como Vento en Argentina, apunta al Toyota Corolla con motor turbo, baúl grande y asistencias avanzadas en las variantes más caras.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Volkswagen-Jetta-2027-trompa.jpg"
+  },
+  {
+    "titulo": "Compraron un coche eléctrico, pero la marca va a reducir permanentemente su autonomía: afecta a los Jaguar I-Pace en España",
+    "link": "https://www.motorpasion.com/coches-electricos/compraron-coche-electrico-marca-va-a-reducir-permanentemente-su-autonomia-afecta-a-jaguar-i-pace-espana",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T14:01:15Z",
+    "resumen": "En marzo se anunció una llamada a revisión para los Jaguar I-Pace por un defecto en la batería y posible riesgo de incendio. Esta campaña fue global y afectó también a España. Ahora, Jaguar Land Rover ha optado por una solución permanente para reducir este riesgo: limitar permanentemente la carga máxima de la baterí a. Lo que a efectos significa una reducción de la autonomía disponible, pudiendo…",
+    "imagen": "https://i.blogs.es/8e931e/jaguar-i-pace-reduccion-autonomia-espana-02/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Arriba de Tiguan: el SUV de Volkswagen con 3 motores y 517 CV que es el más seguro",
+    "link": "https://autotest.com.ar/noticias/arriba-de-tiguan-el-suv-de-volkswagen-con-3-motores-y-517-cv-que-es-el-mas-seguro/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T14:47:19Z",
+    "resumen": ".",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Volkswagen-ID.-Era-9.jpg"
+  },
+  {
+    "titulo": "Vale menos de 26000 dólares: el renovado SUV con 643 CV y 805 km de autonomía",
+    "link": "https://autotest.com.ar/noticias/vale-menos-de-26000-dolares-el-renovado-suv-con-643-cv-y-805-km-de-autonomia/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T14:31:25Z",
+    "resumen": "Nio presentó en China el ET5 Touring 2027, una nueva generación de su familiar eléctrico con plataforma NT3.0, arquitectura de 900 V, batería de 102 kWh y hasta 643 CV y 805 km de autonomía. Y va más allá de lo que se aprecia a simple vista. La compañía china mantiene la silueta baja del […]",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nio-et5-touring2.jpg"
+  },
+  {
+    "titulo": "215 CV y mejor equipado que Toyota Corolla Cross: el SUV que ofrece hasta 1.150 km de autonomía",
+    "link": "https://autotest.com.ar/noticias/215-cv-y-mejor-equipado-que-toyota-corolla-cross-el-suv-que-ofrece-hasta-1-150-km-de-autonomia/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T14:30:15Z",
+    "resumen": "Leapmotor lanzó en Argentina el C10, un SUV del segmento D con motor eléctrico de 215 CV, generador naftero y hasta 1.150 km de autonomía combinada declarada bajo ciclo NEDC.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/SUV-Leapmotor-C10-accion-perfil.jpg"
+  },
+  {
+    "titulo": "Más grande que Hilux: la nueva pick up híbrida diésel con 476 CV que promete 1.350 km de autonomía",
+    "link": "https://autotest.com.ar/noticias/chery-rely-hi800-la-pick-up-hibrida-diesel-promete-1-350-km-de-autonomia/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T14:26:52Z",
+    "resumen": "La Rely Hi800 llegará a China en 2027 con motor 2.5 turbodiésel, batería LFP y una configuración distinta para Australia.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Chery-Pick-up.jpg"
+  },
+  {
+    "titulo": "Así es el Grail Galahad: el hipercoche alemán V12 que se acaba de ver en la carretera por primera vez con 1.100 CV",
+    "link": "https://www.motorpasion.com/superdeportivos/grail-galahad-2027-teaser",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T13:01:16Z",
+    "resumen": "Es un hecho que la industria del automóvil alemana está pasando por uno de sus peores momentos, si no por el peor, pero también es un hecho que algunos de los coches que fabrica el país europeo siguen siendo la referencia a nivel internacional, especialmente si hablamos de modelos deportivos, como el Porsche 911, los Mercedes-AMG, los BMW M y los Audi RS. De momento, parece que Alemania no está…",
+    "imagen": "https://i.blogs.es/b460c8/grail-galahad-2/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Acaba de llegar a España y ya es la quinta moto más vendida en diciembre, un scooter campero fabricado en Europa de gran calidad y diseño atractivo",
+    "link": "https://www.diariomotor.com/noticia/promo-honda-adv-125-dic/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T14:00:58Z",
+    "resumen": "Los fabricantes chinos están dando mucha guerra en el segmento de los scooters de 125 cc, especialmente con sus propuestas de estética aventurera. En Honda no se han quedado de brazos cruzados y han decidido poner en el mercado una alternativa que apenas ha necesitado unas semanas para colarse entre las motos más vendidas de España. Y lo más interesante es que tampoco se han vuelto locos con el…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/honda-adv-125-2027-exterior-27-6ae8b960714fa.jpg?class=OG"
+  },
+  {
+    "titulo": "Menos de 50 millones: la Renault Niagara automática más barata con 156 CV y 651 kg de carga",
+    "link": "https://autotest.com.ar/noticias/menos-de-50-millones-la-renault-niagara-automatica-mas-barata-con-156-cv-y-651-kg-de-carga/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T14:00:30Z",
+    "resumen": "La Renault Niagara evolution+ AT es la automática más accesible de la gama. Ofrece un motor 1.3 turbo y un amplio paquete de seguridad.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Renault-Niagara-Evolution-AT-trasera.jpg"
+  },
+  {
+    "titulo": "Manejamos la Chevrolet Suburban, el gigantesco SUV que llegará al país en 2027",
+    "link": "https://autotest.com.ar/noticias/manejamos-la-chevrolet-suburban-el-gigantesco-suv-que-llegara-al-pais-en-2027/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T13:49:26Z",
+    "resumen": "Chevrolet anunció que durante 2027 ampliará su gama de SUV en la Argentina con la incorporación de dos modelos de grandes dimensiones: Traverse y Suburban. Ambos serán exhibidos en Cariló entre el 26 de diciembre y el 14 de febrero. Si bien todavía no se confirmaron las versiones ni las motorizaciones para nuestro mercado, en […]",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Chevrolet-Suburban.jpg"
+  },
+  {
+    "titulo": "No habrá importación de autos estadounidenses sin arancel",
+    "link": "https://eleconomista.com.ar/autos/no-habra-importacion-autos-estadounidenses-arancel-n100748",
+    "fuente": "El Economista",
+    "fecha": "2026-12-22T16:35:00Z",
+    "resumen": "El oficialismo no logró este martes el quórum en el Senado y se cayó el tratamiento del acuerdo comercial entre la Argentina y EE.UU.",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2aabf547329__950x512.webp"
+  },
+  {
+    "titulo": "El Toyota Corolla que consume apenas 3,2 litros cada 100 km: tiene 138 HP y ocho airbags",
+    "link": "https://autotest.com.ar/noticias/el-toyota-corolla-que-consume-apenas-32-litros-cada-100-km-tiene-138-hp-y-ocho-airbags/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T13:30:09Z",
+    "resumen": "Toyota México ofrece una variedad de vehículos híbridos que promueven la eficiencia de combustible y reducen las emisiones, asegurando confort y tecnología avanzada.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Corolla-HEV-2027-perfil.jpg"
+  },
+  {
+    "titulo": "Seguro automotor: qué cambia en las reparaciones y las indemnizaciones",
+    "link": "https://www.iprofesional.com/autos/473051-seguros-autos-nuevas-reglas-siniestro-grave-cambia-compensacion-diciembre-2026",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T16:21:00Z",
+    "resumen": "Nuevas disposiciones oficiales modifican los parámetros para evaluar daños severos en automóviles y ofrecen alternativas de compensación (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/09/583600.jpg"
+  },
+  {
+    "titulo": "RAM House: así es el espacio que combina pick ups, indumentaria y el estilo de vida de la marca",
+    "link": "https://autotest.com.ar/noticias/ram-inaugura-sus-primeros-ram-house-en-argentina-que-acompanan-el-lanzamiento-de-la-nueva-dakota/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T13:17:03Z",
+    "resumen": "Tomar un café, renovar el guardarropa y conocer las últimas novedades de RAM son algunas de las actividades que se pueden realizar en un mismo lugar. La marca cuenta con dos espacios de estas características en Argentina, uno en Buenos Aires y otro en Córdoba. Bajo el nombre de RAM House, estos establecimientos buscan ofrecer […]",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/RAM-House-03.jpg"
+  },
+  {
+    "titulo": "Tiene 145 CV, consume menos y cuesta casi 4 millones menos: el híbrido de Fiat que desafía al Pulse",
+    "link": "https://autotest.com.ar/noticias/tiene-145-cv-consume-menos-y-cuesta-casi-4-millones-menos-el-hibrido-de-fiat-que-desafia-al-pulse/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T13:10:33Z",
+    "resumen": "Tras la lista de diciembre, el Fiat 600 Hybrid queda por debajo del Pulse Impetus en precio y suma más potencia, menor consumo y seis airbags.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/Fiat-600-SUV-2.jpg"
+  },
+  {
+    "titulo": "Aparece intacto en el fondo de un lago un barco cargado con más de 2.000 barriles de pólvora hundido en 1880",
+    "link": "https://www.motorpasion.com/tecnologia/aparece-intacto-fondo-lago-barco-cargado-2-000-barriles-polvora-hundido-1880",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T12:01:12Z",
+    "resumen": "A veces, lo mejor aparece cuando estás buscando otra cosa, como le ha pasado a la Great Lakes Shipwreck Historical Society , una asociación estadounidense dedicada a localizar naufragios. Su equipo estaba rastreando el fondo del lago Superior (el mayor lago de agua dulce del mundo), en busca de un F-101 Voodoo, un caza de la Fuerza Aérea de EEUU que se perdió allí en 1962. No dieron con el avión,…",
+    "imagen": "https://i.blogs.es/4e9209/portada-mop-1797939715320/1024_2000.jpeg"
+  },
+  {
+    "titulo": "El Volkswagen Golf GTI que pocos podrán tener: 265 CV y solo 265 unidades",
+    "link": "https://autotest.com.ar/noticias/el-volkswagen-golf-gti-que-pocos-podran-tener-265-cv-y-solo-265-unidades/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T13:00:07Z",
+    "resumen": "Volkswagen recupera el nombre Rabbit para una serie especial del Golf GTI con motor 2.0 TSI, llantas de 19 pulgadas y precio desde 38.400 euros.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/gti-rabbit-1.jpg"
+  },
+  {
+    "titulo": "El Volkswagen T-Cross más barato: motor turbo, caja manual, seis airbags y frenado autónomo",
+    "link": "https://autotest.com.ar/noticias/el-volkswagen-t-cross-mas-barato-motor-turbo-caja-manual-seis-airbags-y-frenado-autonomo/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T12:30:48Z",
+    "resumen": "El Volkswagen T-Cross Sense 2026 llega con un precio de $40.840.600 en Argentina. Esta versión de entrada se destaca por su motor 1.0 turbo, seis airbags y frenado autónomo de emergencia. Descubrí todos los detalles del equipamiento y diferencias con otras versiones.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Volkswagen-T-Cross-Sense-teaser-1.jpg"
+  },
+  {
+    "titulo": "Julio Gómez, mecánico de neumáticos: \"Hay que utilizar marchas largas al arrancar o avanzar sobre nieve para evitar que las ruedas patinen\"",
+    "link": "https://www.motorpasion.com/seguridad/julio-gomez-mecanico-neumaticos-hay-que-utilizar-marchas-largas-al-arrancar-avanzar-nieve-para-evitar-que-ruedas-patinen",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T11:01:13Z",
+    "resumen": "Los coches han cambiado mucho en los últimos 50 años, pero los consejos para conducir en invierno siguen siendo los mismos . Nieve, lluvia, hielo... qué marcha llevar o cómo adecuar la velocidad en estas situaciones, con el firme resbaladizo o baja visibilidad. Lo que sí ha cambiado este año son algunas normas de la DGT . Julio Gómez, que es responsable de neumáticos en la red de talleres Norauto,…",
+    "imagen": "https://i.blogs.es/bec810/mecanico-consejos-nieve-hielo-dgt/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Chevrolet prepara una nueva pick up compacta",
+    "link": "https://www.megautos.com/nueva-pick-up-chevrolet-caracteristicas/",
     "fuente": "Megautos",
-    "fecha": "2026-12-21T22:12:40Z",
-    "resumen": "El Consejo de Supervisión del Grupo Volkswagen aprobó por unanimidad el proyecto industrial de la marca alemana en Georgia. La inversión será de 4.000 millones de dólares y permitirá fabricar unos 200.000 vehículos al año. La entrada Audi recibe luz verde para construir su primera fábrica en Estados Unidos aparece primero en Mega Autos .",
-    "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Audi-Q9-Estados-Unidos.jpg"
+    "fecha": "2026-12-22T11:53:45Z",
+    "resumen": "La futura camioneta se desarrollará junto a SAIC y tendrá producción en Brasil. Se posicionará por encima de la Montana y podría incorporar una mecánica híbrida enchufable. Nueva rIval para la Toro. La entrada Chevrolet prepara una nueva pick up compacta aparece primero en Mega Autos .",
+    "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/nueva-pickup-media-compacta-Chevrolet-proyeccion-2.jpg"
+  },
+  {
+    "titulo": "Menos de 39 millones, 99 CV y 650 kg de carga: cuánto cuesta el utilitario más barato de Fiat",
+    "link": "https://autotest.com.ar/noticias/menos-de-39-millones-99-cv-y-650-kg-de-carga-cuanto-cuesta-el-utilitario-mas-barato-de-fiat/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T11:41:13Z",
+    "resumen": "La Fiorino Endurance subió a $38.040.000 en Argentina. Mantiene motor 1.3 de 99 CV, caja manual y 650 kg de carga.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Fiat-Fiorino.jpg"
+  },
+  {
+    "titulo": "Por encima de Montana: Chevrolet prepara una nueva pick up híbrida con 204 CV para enfrentar a Fiat Toro",
+    "link": "https://autotest.com.ar/noticias/por-encima-de-montana-chevrolet-prepara-una-nueva-pick-up-hibrida-con-204-cv-para-enfrentar-a-fiat-toro/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T11:30:56Z",
+    "resumen": "General Motors fabricará en Horizonte, Ceará, una nueva pick-up híbrida enchufable. Está diseñada junto a Saic y utilizará la plataforma Tianyu D del Captiva brasileño. Se espera su llegada para 2028.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Chevrolet-nueva-pick-up-caja.jpg"
+  },
+  {
+    "titulo": "Del tamaño de un SEAT León y con 218 CV, este compacto que se fabricará en Zaragoza pone patas arriba los precios del segmento",
+    "link": "https://www.diariomotor.com/noticia/leapmotor-b05-diciembre-2026/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T11:24:33Z",
+    "resumen": "Cada vez son menos las excusas que se pueden poner para no comprar un coche eléctrico, al menos si hablamos de precios . En los últimos meses han llegado al mercado propuestas muy interesantes que cuestan incluso menos que muchos modelos de gasolina de prestaciones similares. El protagonista de hoy presume además de una estética deportiva, tracción posterior y una dotación de serie que poco tiene…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/06/Leapmotor-B0532-6a3bc1182414b.jpg?class=OG"
+  },
+  {
+    "titulo": "Las aseguradoras de autos cambian la forma de determinar la destrucción total",
+    "link": "https://www.iprofesional.com/autos/473032-seguros-de-autos-cambia-la-forma-de-determinar-la-destruccion-total",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T14:24:00Z",
+    "resumen": "Una resolución de la Superintendencia de Seguros diferencia la destrucción total de la pérdida total económica y fija condiciones para los arreglos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/628142.jpg"
+  },
+  {
+    "titulo": "Motor turbodiésel de 200 CV y seis airbags: cuánto cuesta la pick up que aumentó hasta 4,7 millones",
+    "link": "https://autotest.com.ar/noticias/motor-turbodiesel-de-200-cv-y-seis-airbags-cuanto-cuesta-la-pick-up-que-aumento-hasta-47-millones/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T11:13:18Z",
+    "resumen": "La Fiat Titano ajustó toda su gama en diciembre de 2026: la Endurance 4x2 quedó en $55.000.000 y la Ranch llegó a $75.990.000.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/03/Fiat-Titano-Pick-up.jpg"
+  },
+  {
+    "titulo": "Tesla avanza con su centro de entregas y service para los autos",
+    "link": "https://www.iprofesional.com/autos/473025-tesla-avanza-con-su-centro-de-entregas-y-service-para-los-autos",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T14:07:00Z",
+    "resumen": "La automotriz de Elon Musk prepara una base operativa en Munro. También tendrá espacios de exhibición en shoppings y un showroom a la calle (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630169.jpg"
+  },
+  {
+    "titulo": "Casi 19% menos: Honda bajó el precio del HR-V para enfrentar a Toyota Corolla Cross",
+    "link": "https://autotest.com.ar/noticias/casi-19-menos-honda-bajo-el-precio-del-hr-v-para-enfrentar-a-toyota-corolla-cross/",
+    "fuente": "Autotest",
+    "fecha": "2026-12-22T11:05:30Z",
+    "resumen": "El Honda HR-V bajó su un 18.5% su precio en diciembre y pasó de 35360 euros a 28800, lo que lo convierte en una de las opciones más fuertes para el segmento de los SUVs compactos. Así, busca competir más que nunca contra Toyota Corolla Cross, su principal rival. Se trata de un SUV híbrido […]",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/honda-hr-v4.jpg"
+  },
+  {
+    "titulo": "Iker Casillas iba a entrenar en un Renault 19 y nunca ha tenido un Ferrari: “Si eso es ser agarrado, pues soy agarrado”",
+    "link": "https://www.motorpasion.com/videos-de-coches/iker-casillas-iba-a-entrenar-renault-19-nunca-ha-tenido-ferrari-eso-ser-agarrado-pues-soy-agarrado",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T10:01:16Z",
+    "resumen": "Que un futbolista de élite tenga un garaje lleno de superdeportivos es casi un cliché. Ferrari, Lamborghini, Bentley... Por eso llaman tanto la atención los que van a contracorriente . Y uno de ellos es Iker Casillas, que hace ya unos años dejó una frase que ahora vuelve a dar vueltas por las redes. Fue en una entrevista con XL Semanal en 2016, cuando todavía jugaba en el Oporto. Le preguntaron…",
+    "imagen": "https://i.blogs.es/a09bbe/portada-mop-1797932059370/1024_2000.jpeg"
+  },
+  {
+    "titulo": "La DGT se une al calendario de adviento de los ciberataques: miDGT y la sede electrónica están fuera de juego",
+    "link": "https://www.motorpasion.com/seguridad/dgt-ha-sido-ultima-victima-oleada-ciberataques-gracias-a-ia-productividad-hackers-esta-nubes",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T09:44:00Z",
+    "resumen": "A estas alturas la verdadera noticia es qué empresa ha logrado no ser hackeada. La última ha sido la DGT : según ha informado en Ministerio del Interior, determinados servicios del organismo podrán experimentar limitaciones temporales durante los próximos días debido a un \"incidente de seguridad\". Desde Renfe a la Agencia Tributaria, pasando por empresas de mensajería y bancos: nadie está a salvo.…",
+    "imagen": "https://i.blogs.es/1d9ecb/portada-mop-1797932270409/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Tesla desembarca en Munro: oficinas, taller y centro de entrega de sus autos eléctricos",
+    "link": "https://www.iprofesional.com/autos/473016-tesla-abre-su-primera-sede-en-argentina-donde-estara-y-que-servicios-ofrecera",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T13:43:00Z",
+    "resumen": "Con un espacio propio en Munro Center, la compañía impulsa el arribo de vehículos eléctricos al país y anticipa detalles sobre los modelos disponibles (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2022/07/538817.jpeg"
+  },
+  {
+    "titulo": "Chevrolet anticipa que traerá dos modelos \"americanos\"",
+    "link": "https://eleconomista.com.ar/autos/chevrolet-anticipa-traera-dos-modelos-americanos-n100735",
+    "fuente": "El Economista",
+    "fecha": "2026-12-22T13:41:00Z",
+    "resumen": "La marca del Moño estará este verano en Cariló, donde aprovechará para mostrarle a los visitantes dos de sus lanzamientos 2027. ¿Cómo son las Traverse y Suburban que importará?",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2a7ea5d6310__950x512.webp"
+  },
+  {
+    "titulo": "En los 80, Corea del Norte quiso fabricar su propio Mercedes: solo tenía un viejo motor soviético y ningún pudor",
+    "link": "https://www.motorpasion.com/clasicos/80-corea-norte-quiso-fabricar-su-propio-mercedes-solo-tenia-viejo-motor-sovietico-ningun-pudor",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T09:01:10Z",
+    "resumen": "Corea del Norte y Mercedes son dos términos que rara vez se asocian, pero en los años 80, el régimen de Kim Il-sung intentó emular a la marca alemana con un proyecto tan ambicioso como fallido, el Mercedes norcoreano . En esa alocada década, Corea del Norte fabricó un Mercedes-Benz 190 E , el modelo que rompió las reglas en la marca, pero más básico que un Lada pelado y motorizado por un viejo…",
+    "imagen": "https://i.blogs.es/9a7b83/kaengsaeng-88-naranja-ok/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Precios de la gasolina hoy, 22 de diciembre",
+    "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-22-diciembre",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T08:35:39Z",
+    "resumen": "Un día más ponemos la lupa sobre los paneles de precios de las gasolineras españolas para ofrecer una radiografía exacta de lo que nos costará llenar el depósito en las próximas horas. Como novedad, el Gobierno ha confirmado una prórroga de los descuentos en la gasolina y el diésel , por lo que durante el mes de enero la gasolina tendrá un descuento de 15 céntimos y el diésel de 20 céntimos por…",
+    "imagen": "https://i.blogs.es/76429a/portada-mop-1797928140384/1024_2000.jpeg"
+  },
+  {
+    "titulo": "MG2",
+    "link": "https://www.diariomotor.com/coche/mg2/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T09:28:28Z",
+    "resumen": "El MG2 es un utilitario eléctrico previsto por MG para el segmento B que MG se está desarrollando con el objetivo de convertirlo en el coche más pequeño de su gama en Europa. El MG2 se caracterizará por su diseño de inspiración retro, su carácter urbano y una mecánica completamente eléctrica . Su primera generación tiene como anticipo el MG Go! Concept, un prototipo presentado en julio de 2026.…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/MG-Go-es-MG2-4-6b06b7cc47b71.jpg?class=OG"
+  },
+  {
+    "titulo": "Parece un yate por dentro y es un camión camper todoterreno con motor diésel Mercedes de 7.7L, triple bloqueo diferencial y precio de pisito en Madrid",
+    "link": "https://www.diariomotor.com/noticia/krug-expedition-rhino-xl/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T09:00:01Z",
+    "resumen": "Existen autocaravanas pensadas para pasar un fin de semana en la playa y otras con las que podrías irte a buscar una playa que todavía no tenga nombre. La de este post pertenece al segundo grupo y equipa un motor diésel de seis cilindros en línea con un descomunal par motor y neumáticos de más de un metro de diámetro. Encima, puedes pedirla con zona de despacho para teletrabajar donde te de la…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/12/Krrug-expedition-project-rhino-xl-vadeo-6b2a24e8c03b2.png?class=OG"
+  },
+  {
+    "titulo": "El Mitsubishi Montero de 2027, con más de 13.000 reservas, es la perfecta alternativa al Toyota Land Cruiser en Europa, si llega",
+    "link": "https://www.diariomotor.com/noticia/mitsubishi-montero-reservas-2027/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T08:30:54Z",
+    "resumen": "La industria del automóvil y el mercado que lo sustenta no comportan un sector fácil, en ningún sentido, pero hay ocasiones en las que hay señales muy claras que, una vez identificadas, suponen la cimentación de una idea que tiene todo el éxito asegurado. Y es que, si algo ha demostrado Toyota con el relanzamiento del Land Cruiser, es que sigue habiendo un público muy amplio para los todoterrenos…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/09/Mitsubishi-Montero-2027-16-6a97f747643bb.jpg?class=OG"
+  },
+  {
+    "titulo": "China reasfaltó 158 km de autopista con 10 robots autónomos en un mes. En España necesitamos cinco años para arreglar 5.000 km de carreteras",
+    "link": "https://www.motorpasion.com/industria/china-usa-robots-para-asfaltar-1-6-km-carretera-al-dia-espana-tiene-agujero-14-000-millones-mantenimiento",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T07:00:00Z",
+    "resumen": "China , que ya prueba robots como agentes de policía para regular el tráfico o androides soldado , lleva cerca de un lustro recurriendo a maquinaria pesada sin conductor para asfaltar o reasfaltar carreteras . Sus cifras son llamativas por su eficacia: los primeros trabajos lograron pavimentar 1,6 km en un solo día. Y no hablamos de tramos pequeños: en algunos casos han rondado los 160 km . En…",
+    "imagen": "https://i.blogs.es/80160c/robots-asfaltar-carreteras-china-espana/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Mercedes-Benz Camiones y Buses prepara su parador para clientes en Pinamar",
+    "link": "https://www.iprofesional.com/autos/472984-mercedes-benz-camiones-y-buses-prepara-su-parador-en-pinamar",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T10:55:00Z",
+    "resumen": "El espacio ofrecerá estacionamiento, gastronomía y actividades, además de exhibir el camión Atego 2432/48 y realizar jornadas de limpieza de playa (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633034.jpg"
+  },
+  {
+    "titulo": "Inauguran el nuevo edificio de Ford Academy y reconocen a los mejores equipos",
+    "link": "https://www.iprofesional.com/management/472983-inauguran-el-nuevo-edificio-de-ford-academy-y-reconocen-a-los-mejores-equipos",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T10:54:00Z",
+    "resumen": "La inversión de Ford Argentina en este centro de capacitación técnica y prácticas profesionales en su Planta Pacheco fue de 3 millones de dólares (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633033.jpg"
+  },
+  {
+    "titulo": "Ya sean eléctricos o híbridos, el incendio de Gijón certifica que los coches de nueva energía necesitan nuevos protocolos",
+    "link": "https://www.diariomotor.com/noticia/incendio-gijon-coches-byd-demuestra-coches-nueva-energia-nuevos-protocolos/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T07:30:46Z",
+    "resumen": "Lo siguiente es algo que no sólo debería aplicarse a coches eléctricos, sino a cualquier tipo de turismo que lleve una batería de alta tensión bajo su carrocería. Y es que, como hemos visto este fin de semana, basta con que una serie de circunstancias se den de manera simultánea para que varios cientos de coches acaben siendo pasto de las llamas sin siquiera haber recorrido sus primeros kilómetros…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/12/Los-coches-en-cuestion-junto-al-dique-que-no-aguanto-el-temporal-6b291e3acad48.jpg?class=OG"
+  },
+  {
+    "titulo": "Chevrolet anticipa el lanzamiento de dos SUV premium en Argentina",
+    "link": "https://www.iprofesional.com/autos/472976-chevrolet-anticipa-el-lanzamiento-de-dos-suv-premium-en-argentina",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-22T10:23:00Z",
+    "resumen": "Se exhibirán en el stand de Cariló, donde presentarán las novedades del año. Habrá música, aventura y actividades que se extenderán a todo el país (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633026.jpg"
+  },
+  {
+    "titulo": "El 4x4 barato que necesitas cuesta lo mismo que un Toyota Yaris pero es diésel, cuenta con reductora y una gran capacidad de carga",
+    "link": "https://www.diariomotor.com/noticia/evo-cross4-diciembre/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T07:00:32Z",
+    "resumen": "Comprar un vehículo con buenas aptitudes todoterreno sin tener que dejarse un auténtico dineral resulta cada vez más complicado. Los pocos modelos que quedan en el mercado con reductora suelen tener precios bastante elevados aunque, por suerte para los que necesitan algo más que un simple SUV con tracción total, todavía quedan alternativas relativamente asequibles entre los pick-up. Sencillez…",
+    "imagen": "https://www.diariomotor.com/imagenes/2025/03/evo17-67d02ac3487f6.jpeg?class=OG"
+  },
+  {
+    "titulo": "Europa se carga el diésel y llega General Motors para montar un diésel V8 de 8.3 litros, propio de un tractor, que alcanza 1.668 Nm a solo 1.400 rpm y 563 CV",
+    "link": "https://www.diariomotor.com/noticia/general-motors-diesel-v8-8-3-litros/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-22T06:30:53Z",
+    "resumen": "¿Para qué quieres un diésel de 563 CV? En Europa, donde hace tiempo que el diésel dejó de ser el motor por excelencia del coche nuevo, cada vez cuesta más encontrar un utilitario, o un compacto, con motor diésel. Y en Estados Unidos, a General Motors se le ha quedado pequeño el diésel de ocho cilindros y 6,6 litros que venía montando en sus pick-ups de mayor tonelaje. Un diésel de más de un litro……",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/09/motor-v8-general-motors-3-6aacf3510c6d3.jpg?class=OG"
+  },
+  {
+    "titulo": "Un espejo grande y otro pequeño. El truco alemán de Volkswagen, BMW y Mercedes que no era para ahorrar costes",
+    "link": "https://www.motorpasion.com/industria/espejo-grande-otro-pequeno-truco-aleman-volkswagen-bmw-mercedes-que-no-era-para-ahorrar-costes",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-22T05:01:16Z",
+    "resumen": "A lo largo de la historia, los fabricantes de automóviles han innovado de múltiples maneras en cuestión de diseño . Algunas soluciones llegaron para quedarse y otras cayeron en el olvido. Entre estas últimos figuran los retrovisores asimétricos que utilizaron algunas marcas alemanas hace relativamente poco tiempo. La moda de incorporar un retrovisor lateral más grande que el otro nunca llegó a…",
+    "imagen": "https://i.blogs.es/04ebbf/volkswagen-golf-4/1024_2000.jpeg"
   },
   {
     "titulo": "Se acumulan miles de autos chinos en los puertos y crece la preocupación por el stock parado",
@@ -22,6 +478,14 @@
     "fecha": "2026-12-21T23:25:00Z",
     "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/02/592202.jpg"
+  },
+  {
+    "titulo": "Audi recibe luz verde para construir su primera fábrica en Estados Unidos",
+    "link": "https://www.megautos.com/audi-primera-fabrica-estados-unidos/",
+    "fuente": "Megautos",
+    "fecha": "2026-12-21T22:12:40Z",
+    "resumen": "El Consejo de Supervisión del Grupo Volkswagen aprobó por unanimidad el proyecto industrial de la marca alemana en Georgia. La inversión será de 4.000 millones de dólares y permitirá fabricar unos 200.000 vehículos al año. La entrada Audi recibe luz verde para construir su primera fábrica en Estados Unidos aparece primero en Mega Autos .",
+    "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Audi-Q9-Estados-Unidos.jpg"
   },
   {
     "titulo": "Esta madre utilizaba a diario su Corvette, hasta que tuvo que dejarlo guardado en el garaje. Varias décadas después, lo han dejado impecable para que lo herede su hijo",
@@ -390,6 +854,14 @@
     "fecha": "2026-12-21T12:00:00Z",
     "resumen": "Algunos talleres oficiales mantienen ciertas máximas, como que para arreglar una pieza hay que cambiar todo el sistema. Es justo lo que le pasó al dueño de un BMW 320 xDrive Touring . El centro oficial de BMW le dio un presupuesto de casi 6.000 euros : había que sustituir por completo la caja de transferencia del sistema de tracción total. Una factura desorbitada para un coche de 200.000 km y 10…",
     "imagen": "https://i.blogs.es/ebf6a6/mecanico-arreglo-bmw-6000-euros-600-euros/1024_2000.jpeg"
+  },
+  {
+    "titulo": "DS Nº4",
+    "link": "https://www.diariomotor.com/coche/ds-no4/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-21T11:35:56Z",
+    "resumen": "El DS Nº4 es un vehículo compacto, del segmento C, fabricado por DS Automobiles desde 2011. Actualmente se comercializa la segunda generación , presentada en 2021 y actualizada y rebautizada a DS Nº4 en 2025. El DS Nº4 se caracteriza por tratarse de un compacto premium con una carrocería que mezcla trazos de crossover y compacto de cinco puertas tradicional, además de por su diseño sumamente…",
+    "imagen": "https://www.diariomotor.com/imagenes/2025/05/ds-n4-2025-34-6824da3ec9a36.jpg?class=OG"
   },
   {
     "titulo": "Peugeot 208 full o 2008 base: qué ofrece cada uno por menos de 4 millones de diferencia",
