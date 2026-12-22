@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T21:32:34Z",
+  "actualizado": "2026-12-22T23:59:02Z",
   "desde": "2026-12-15",
   "hasta": "2026-12-22",
   "destacadas": [
@@ -228,6 +228,18 @@
       ]
     },
     {
+      "titulo": "ADEFA y AFAC celebraron la sanción del Presupuesto 2027",
+      "link": "https://eleconomista.com.ar/autos/adefa-afac-celebraron-sancion-presupuesto-2027-n100769",
+      "fuente": "El Economista",
+      "fecha": "2026-12-22T22:16:00Z",
+      "resumen": "Las entidades que representan a las automotrices y autopartistas señalaron que es \"un paso clave para brindar previsibilidad a las inversiones\".",
+      "imagen": "https://statics.eleconomista.com.ar/2026/09/crop/6aa806b5e6b67__950x512.webp",
+      "menciones": 1,
+      "fuentes": [
+        "El Economista"
+      ]
+    },
+    {
       "titulo": "Triumph renovó su moto para viajar, con 95 CV, más tecnología y un valor de 26 millones de pesos",
       "link": "https://www.iprofesional.com/autos/473091-triumph-renovo-la-moto-tiger-sport-660-en-que-cambio-y-cuanto-sale",
       "fuente": "iProfesional",
@@ -294,18 +306,6 @@
       "fecha": "2026-12-22T17:53:33Z",
       "resumen": "En Canadá, los vehículos enchufables ayudan a los fabricantes a cumplir con los estándares de emisiones y pueden generar incentivos para los compradores, según la provincia.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/por-qu-el-q5-phev-de-367-cv-no-se-vende-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "43.941 SUVs de Volkswagen y Audi a revisión: un perno M14 mal apretado puede hacer perder el control",
-      "link": "https://autotest.com.ar/noticias/43-941-suvs-de-volkswagen-y-audi-a-revision-un-perno-m14-mal-apretado-puede-hacer-perder-el-control/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-22T17:49:33Z",
-      "resumen": "Esa arquitectura compartida es la que permite que un recall masivo de dos marcas se resuelva con la misma solución técnica: el reapriete o el reemplazo del perno en el taller oficial.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/43-941-suvs-de-volkswagen-y-audi-a-revis-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
