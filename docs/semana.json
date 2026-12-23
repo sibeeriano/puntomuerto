@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-22T23:59:02Z",
-  "desde": "2026-12-15",
-  "hasta": "2026-12-22",
+  "actualizado": "2026-12-23T19:35:37Z",
+  "desde": "2026-12-16",
+  "hasta": "2026-12-23",
   "destacadas": [
     {
       "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
@@ -10,11 +10,25 @@
       "fecha": "2026-12-21T23:25:00Z",
       "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
       "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/02/592202.jpg",
-      "menciones": 8,
+      "menciones": 7,
       "fuentes": [
         "Autotest",
         "El Economista",
         "iProfesional",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Mitsubishi Montero 2027: 13.000 reservas antes de confirmar motor y rival del Land Cruiser",
+      "link": "https://autotest.com.ar/noticias/mitsubishi-montero-2027-13-000-reservas-antes-de-confirmar-motor-y-rival-del-land-cruiser/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-23T11:22:09Z",
+      "resumen": "Además, un todoterreno de bastidor ofrece mayor resistencia estructural, mejores ángulos de ataque y una base más apta para trabajo pesado que un SUV monocasco.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/mitsubishi-montero-2027-13-000-reservas-1200x740-1.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)",
         "Megautos"
       ]
     },
@@ -33,29 +47,68 @@
       ]
     },
     {
-      "titulo": "Cuesta 7 millones menos que una Toyota Hilux base: la pick up de Nissan con 160 CV y caja manual",
-      "link": "https://autotest.com.ar/noticias/cuesta-7-millones-menos-que-una-toyota-hilux-base-la-pick-up-de-nissan-con-160-cv-y-caja-manual/",
+      "titulo": "Así sería la nueva generación del Toyota Corolla: diseño renovado, motor 1.5 y versión híbrida",
+      "link": "https://autotest.com.ar/noticias/asi-seria-la-nueva-generacion-del-toyota-corolla-diseno-renovado-motor-1-5-y-version-hibrida/",
       "fuente": "Autotest",
-      "fecha": "2026-12-22T18:30:21Z",
-      "resumen": "La Nissan Frontier S 4x2 MT es la versión de entrada de la gama, con un motor 2.3 turbodiésel de 160 CV y un precio competitivo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Nissan-Frontier-S-4x2-MT-trasera.jpg",
-      "menciones": 39,
+      "fecha": "2026-12-23T17:30:33Z",
+      "resumen": "Toyota prepara el cambio más fuerte del Corolla en años con un diseño más agresivo y una plataforma versátil para motores nafteros e híbridos.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-Corolla-2028-teaser.jpg",
+      "menciones": 4,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "4×4 diésel con reductora y 1.000 kg de carga: cuesta lo mismo que un Toyota Yaris",
-      "link": "https://autotest.com.ar/offroad/4x4-diesel-con-reductora-y-1-000-kg-de-carga-cuesta-lo-mismo-que-un-toyota-yaris/",
+      "titulo": "Un SUV hecho en Brasil y que se vende en Argentina logró un hito en seguridad",
+      "link": "https://eleconomista.com.ar/autos/un-suv-hecho-brasil-vende-argentina-logro-hito-seguridad-n100786",
+      "fuente": "El Economista",
+      "fecha": "2026-12-23T15:25:00Z",
+      "resumen": "El Renault Boreal se convirtió en el primer vehículo en alcanzar las cinco estrellas bajo los nuevos protocolos de Latin NCAP. ¿Qué dicen las conclusiones del crash test?",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2be19cea4d3__950x512.webp",
+      "menciones": 2,
+      "fuentes": [
+        "El Economista",
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Aston Martin al Dakar 2027 con el V6 de 360 CV que Dacia ya probó en el desierto",
+      "link": "https://autotest.com.ar/carreras/aston-martin-al-dakar-2027-con-el-v6-de-360-cv-que-dacia-ya-probo-en-el-desierto/",
       "fuente": "Autotest",
-      "fecha": "2026-12-22T17:51:33Z",
-      "resumen": "El Cross4 es un utilitario off-road de origen chino que se comercializa en Chile bajo la marca Evo, una denominación que agrupa modelos de bajo costo orientados al trabajo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/4x4-di-sel-con-reductora-y-1-000-kg-de-c-1200x740-1.jpg",
+      "fecha": "2026-12-23T14:36:20Z",
+      "resumen": "Dacia irrumpió en el Dakar 2025 con el Sandrider, un prototipo T1+ desarrollado por Prodrive, la empresa británica con décadas de experiencia en automovilismo de competición.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/aston-martin-al-dakar-2027-con-el-v6-de-1200x740-1.jpg",
       "menciones": 2,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "El nuevo SUV que llegó a la región para enfrentar a Toyota Yaris Cross: hasta 152 HP y amplio equipamiento",
+      "link": "https://autotest.com.ar/noticias/el-nuevo-suv-que-llego-a-la-region-para-enfrentar-a-toyota-yaris-cross-hasta-152-hp-y-amplio-equipamiento/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-23T13:00:50Z",
+      "resumen": "Kia presentó la segunda generación del Seltos en Chile, ofreciendo seis versiones con motorizaciones a gasolina, diésel e híbridas, con precios que comienzan en $22.990.000 chilenos.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Kia-Seltos-perfil.jpg",
+      "menciones": 7,
+      "fuentes": [
+        "Autotest",
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Dejó su Mercedes eléctrico cuatro semanas en el concesionario y le pidieron 48.000 euros por cambiar la batería: un taller la reparó por diez veces menos",
+      "link": "https://www.motorpasion.com/videos-de-coches/dejo-su-mercedes-electrico-cuatro-semanas-concesionario-le-pidieron-48-000-euros-cambiar-bateria-taller-reparo-diez-veces",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-23T10:00:32Z",
+      "resumen": "Imagina que un día tu coche eléctrico, con apenas dos años y 25.000 kilómetros en el odómetro, de repente no arranca. Lo llevas al concesionario, lo tienen cuatro semanas y te dicen que hay que cambiar la batería entera por unos 48.000 euros. Y además, que la pagues antes de pedirla. Parece una broma de mal gusto, pero es justo lo que le pasó a Martin , un conductor irlandés, con su Mercedes EQS.…",
+      "imagen": "https://i.blogs.es/238683/portada-mop-1798017558510/1024_2000.jpeg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Motorpasión (ES)"
       ]
     },
     {
@@ -98,19 +151,6 @@
       ]
     },
     {
-      "titulo": "El Mitsubishi Montero de 2027, con más de 13.000 reservas, es la perfecta alternativa al Toyota Land Cruiser en Europa, si llega",
-      "link": "https://www.diariomotor.com/noticia/mitsubishi-montero-reservas-2027/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-22T08:30:54Z",
-      "resumen": "La industria del automóvil y el mercado que lo sustenta no comportan un sector fácil, en ningún sentido, pero hay ocasiones en las que hay señales muy claras que, una vez identificadas, suponen la cimentación de una idea que tiene todo el éxito asegurado. Y es que, si algo ha demostrado Toyota con el relanzamiento del Land Cruiser, es que sigue habiendo un público muy amplio para los todoterrenos…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/09/Mitsubishi-Montero-2027-16-6a97f747643bb.jpg?class=OG",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)",
-        "Megautos"
-      ]
-    },
-    {
       "titulo": "Audi recibe luz verde para construir su primera fábrica en Estados Unidos",
       "link": "https://www.megautos.com/audi-primera-fabrica-estados-unidos/",
       "fuente": "Megautos",
@@ -124,19 +164,6 @@
       ]
     },
     {
-      "titulo": "Corolla 2027: el híbrido más barato de Toyota llega con 4,3 L/100 km y 170 CV intactos",
-      "link": "https://autotest.com.ar/noticias/corolla-2027-el-hibrido-mas-barato-de-toyota-llega-con-4-3-l-100-km-y-170-cv-intactos/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-21T16:54:29Z",
-      "resumen": "En seguridad, la generación actual ofrece Toyota Safety Sense en versiones altas: frenado autónomo de emergencia, alerta de cambio de carril y control crucero adaptativo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/corolla-2027-el-h-brido-m-s-barato-de-to-1200x740-1.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
       "titulo": "Audi ya tiene su Clase G: 517 CV, ejes portales y un 4×4 que nació hace 70 años con 40 CV",
       "link": "https://autotest.com.ar/offroad/audi-ya-tiene-su-clase-g-517-cv-ejes-portales-y-un-4x4-que-nacio-hace-70-anos-con-40-cv/",
       "fuente": "Autotest",
@@ -147,32 +174,6 @@
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Qué Honda podés comprar por menos de 46 millones en diciembre",
-      "link": "https://autotest.com.ar/noticias/que-honda-podes-comprar-por-menos-de-46-millones-en-diciembre/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-21T13:33:17Z",
-      "resumen": "City Hatchback, WR-V y HR-V integran la lista de Honda con caja CVT en diciembre. Precios, baúl y asistencias cambian según versión.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Honda-City-hatchback-frente.jpg",
-      "menciones": 3,
-      "fuentes": [
-        "Autotest",
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Peugeot 208 full o 2008 base: qué ofrece cada uno por menos de 4 millones de diferencia",
-      "link": "https://autotest.com.ar/comparativos/peugeot-208-full-o-2008-base-que-ofrece-cada-uno-por-menos-de-4-millones-de-diferencia/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-21T11:35:14Z",
-      "resumen": "El Peugeot 208 GT ofrece más tecnología y ayudas a la conducción, mientras que el 2008 Like cuenta con más espacio y capacidad de carga, ambos con el mismo motor T200.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Peugeot-208-vs-2008.jpg",
-      "menciones": 4,
-      "fuentes": [
-        "Autotest",
-        "El Economista"
       ]
     },
     {
@@ -202,113 +203,111 @@
       ]
     },
     {
-      "titulo": "El 4×4 nuevo más barato se agranda: BAW 212 X03 con 250 CV contra el Jimny Pro",
-      "link": "https://autotest.com.ar/noticias/el-4x4-nuevo-mas-barato-se-agranda-baw-212-x03-con-250-cv-contra-el-jimny-pro/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-19T11:25:37Z",
-      "resumen": "La versión estándar del BAW 212 ya había llamado la atención en España por su precio bajo y su estética retro, muy emparentada con el Mercedes Clase G o el Jeep Wrangler.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-4x4-nuevo-m-s-barato-se-agranda-baw-2-1200x740-1.jpg",
-      "menciones": 2,
+      "titulo": "Presentaron un proyecto de ley para prohibir por 10 años la importación de autos chinos",
+      "link": "https://www.iprofesional.com/autos/473213-presentaron-un-proyecto-de-ley-para-prohibir-por-10-anos-la-importacion-de-autos-chinos",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-23T19:10:00Z",
+      "resumen": "La iniciativa fue propuesta por Miguel Ángel Pichetto y apunta a limitar la entrada de unidades electrificadas procedentes de Asia (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/01/610015.jpg",
+      "menciones": 1,
       "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
+        "iProfesional"
       ]
     },
     {
-      "titulo": "86 años y 35 inviernos: el Suzuki Vitara con orugas y pala quitanieves que se vendió",
-      "link": "https://autotest.com.ar/offroad/86-anos-y-35-inviernos-el-suzuki-vitara-con-orugas-y-pala-quitanieves-que-se-vendio/",
+      "titulo": "Nuevo Nissan Sentra: diseño deportivo, 149 CV, doble pantalla y hasta 17 asistencias",
+      "link": "https://autotest.com.ar/noticias/nuevo-nissan-sentra-diseno-deportivo-149-cv-doble-pantalla-y-hasta-17-asistencias/",
       "fuente": "Autotest",
-      "fecha": "2026-12-18T19:09:18Z",
-      "resumen": "Esa combinación de liviandad, mecánica simple y reductora convirtió al modelo en una base buscada para proyectos off-road.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/86-a-os-y-35-inviernos-el-suzuki-vitara-1200x740-1.jpg",
+      "fecha": "2026-12-23T18:30:41Z",
+      "resumen": "El sedán mediano de Nissan cambia su imagen, suma más tecnología y puede ofrecer hasta 17 asistencias a la conducción. Mantiene el motor naftero 2.0 de 149 CV con caja Xtronic CVT, pero mejora la calibración para entregar una respuesta más precisa.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Nissan-Sentra-trasera-5.jpg",
       "menciones": 2,
       "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
+        "Autotest"
       ]
     },
     {
-      "titulo": "ADEFA y AFAC celebraron la sanción del Presupuesto 2027",
-      "link": "https://eleconomista.com.ar/autos/adefa-afac-celebraron-sancion-presupuesto-2027-n100769",
+      "titulo": "Cabárceno cerrará a las autocaravanas su aparcamiento más famoso: pondrá barreras para que no puedan ni aparcar ni pasar la noche",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/cabarceno-cerrara-a-camper-su-aparcamiento-famoso-pondra-barreras-no-puedan-aparcar-pasar-noche",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-23T18:00:27Z",
+      "resumen": "Si has ido alguna vez a Cabárceno en camper, lo más probable es que hayas dormido en el aparcamiento del lago del Acebo. Gratis, a un paso de una de las entradas del parque, con los elefantes casi al lado. Pues eso se acaba. Como adelanta El Diario Montañés, el parque va a cerrar ese aparcamiento a las autocaravanas, y no con una señal precisamente: con barreras físicas. La medida está incluida en…",
+      "imagen": "https://i.blogs.es/614eb4/julian-ackroyd-giyxy6pboq0-unsplash/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "A lo Trump, Pichetto quiere prohibir los autos chinos",
+      "link": "https://eleconomista.com.ar/autos/a-lo-trump-pichetto-quiere-prohibir-autos-chinos-n100791",
       "fuente": "El Economista",
-      "fecha": "2026-12-22T22:16:00Z",
-      "resumen": "Las entidades que representan a las automotrices y autopartistas señalaron que es \"un paso clave para brindar previsibilidad a las inversiones\".",
-      "imagen": "https://statics.eleconomista.com.ar/2026/09/crop/6aa806b5e6b67__950x512.webp",
+      "fecha": "2026-12-23T17:33:00Z",
+      "resumen": "El Diputado Nacional anunció en sus redes sociales que presentó un proyecto de ley para \"frenar por 10 años la importación de autos eléctricos e híbridos fabricados en China\". Lo argumenta en la caída de la industria automotriz y en defensa del \"trabajo argentino\".",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2c05cb4080d__950x512.webp",
       "menciones": 1,
       "fuentes": [
         "El Economista"
       ]
     },
     {
-      "titulo": "Triumph renovó su moto para viajar, con 95 CV, más tecnología y un valor de 26 millones de pesos",
-      "link": "https://www.iprofesional.com/autos/473091-triumph-renovo-la-moto-tiger-sport-660-en-que-cambio-y-cuanto-sale",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-22T20:30:00Z",
-      "resumen": "Tiene 14 CV más que la versión anterior, control de velocidad crucero, conectividad y ayudas para curvas. Se ubica en el segmento de media cilindrada (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633130.jpg",
+      "titulo": "Los Nissan Kicks y Kait tendrían versiones híbridas en la región",
+      "link": "https://www.megautos.com/nissan-kicks-y-kait-hibridos/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-23T17:18:41Z",
+      "resumen": "La automotriz japonesa analiza importar las variantes electrificadas de sus dos SUV más populares en la región. Son impulsadas por una tecnología en la que el motor a combustión funciona exclusivamente como generador de energía. La entrada Los Nissan Kicks y Kait tendrían versiones híbridas en la región aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/03/nissan-kicks-e-power-2026-adelante.jpg",
       "menciones": 1,
       "fuentes": [
-        "iProfesional"
+        "Megautos"
       ]
     },
     {
-      "titulo": "Se elige el mejor auto del mundo: cuándo es la votación y qué modelos participan",
-      "link": "https://www.iprofesional.com/autos/473085-se-elige-el-mejor-auto-del-mundo-cuando-es-la-votacion-y-que-modelos-participan",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-22T20:03:00Z",
-      "resumen": "La carrera para conocer el mejor vehículo de todo el mundo está en marcha. Son diferentes etapas, categorías y modelos. Quiénes tomarán la decisión (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/03/613038.jpg",
-      "menciones": 1,
+      "titulo": "Mientras China presume de comerle la tostada a Europa y esta sigue sin espabilar, Estados Unidos planta, por 34.000 €, un rival del RAV4 con 243 CV y 66 km sin gastar gasolina",
+      "link": "https://www.diariomotor.com/noticia/oferta-ford-kuga-phev-diciembre-2026/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-23T17:09:37Z",
+      "resumen": "China está jugando muy bien sus cartas al ofrecer producto competente a precio muy atractivo. Europa, mientras tanto, está teniendo estragos para devolver el golpe. Así que, ¿quién podría beneficiarse de esta situación? Estados Unidos con un SUV con tamaño de Toyota RAV4, 243 CV y 66 km sin gastar gasolina que puede ser nuestro por 34.500 euros . Ford puede aprovechar la batalla de \"coche chino o…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/02/Ford-Kuga-142-698e1914c1ee3.jpg?class=OG",
+      "menciones": 2,
       "fuentes": [
-        "iProfesional"
+        "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "Conducir sin puntos es delito: hasta seis meses de cárcel por circular con el permiso sin vigencia",
-      "link": "https://www.motorpasion.com/revision/conducir-puntos-delito-seis-meses-carcel-circular-permiso-vigencia",
+      "titulo": "Juan Rodríguez Garat, almirante español retirado: \"Hoy podemos crear burbujas de 200 km para defender Ceuta y Melilla desde la Península\"",
+      "link": "https://www.motorpasion.com/industria/juan-rodriguez-garat-almirante-espanol-retirado-hoy-podemos-crear-burbujas-200-km-para-defender-ceuta-melilla-peninsula",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-22T19:01:12Z",
-      "resumen": "Tengo un conocido que insiste en conducir al mismo tiempo que se está sacando el carnet. No es una buena idea y las consecuencias pueden ser nefastas. Mientras, conductores con el carnet de conducir retirado siguen conduciendo, como esta viguesa a la que tuvieron que confiscar el coche. En ambos casos es un delito, pero las consecuencias legales en el segundo son aún más severas. Conducir con el…",
-      "imagen": "https://i.blogs.es/b8f950/conduciendo/1024_2000.jpeg",
+      "fecha": "2026-12-23T17:00:29Z",
+      "resumen": "El almirante Juan Rodríguez Garat pasó en 2018 a la situación de Reserva tras más de cuarenta años de servicio activo. Ingresó en la Armada en 1974 y ha permanecido embarcado durante 24 años, así que tiene una visión bastante clara del panorama geopolítico en España, y en concreto de la delicada situación de Ceuta y Melilla . En una entrevista en el canal especializado en defensa y geopolítica…",
+      "imagen": "https://i.blogs.es/d88a12/portada-mop-1797951157264/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "El SUV híbrido enchufable más vendido de Argentina logró la máxima nota en seguridad",
-      "link": "https://www.iprofesional.com/autos/473076-el-suv-hibrido-enchufable-mas-vendido-de-argentina-es-el-mas-seguro",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-22T19:00:00Z",
-      "resumen": "El vehículo fue calificado con cinco estrellas por Euro NCAP. En Argentina, en menos de un año se posicionó como líder dentro del segmento B (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/617876.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Javi Calseca, ganadero, sobre los coches de turistas mal aparcados: “Sí queremos al turismo, pero hostias, con cuatro dedos de frente”",
-      "link": "https://www.motorpasion.com/seguridad/javi-calseca-ganadero-coches-turistas-mal-aparcados-queremos-al-turismo-hostias-cuatro-dedos-frente",
+      "titulo": "Compró un taller mecánico y todos sus empleados dimitieron el primer día. Ahora tiene 37 talleres y más de 260 trabajadores",
+      "link": "https://www.motorpasion.com/industria/compro-taller-mecanico-todos-sus-empleados-dimitieron-primer-dia-ahora-tiene-37-talleres-260-trabajadores",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-22T18:01:14Z",
-      "resumen": "Javi Calseca , además de ser un ganadero que trabaja en la Ganadería La Colladia , es un creador digital que comparte a través de las redes sociales su vida en el pueblo y su trabajo, y eso incluye una queja recurrente entre muchas personas que viven en el entorno rural: la actitud de los turistas. A través de un vídeo que se ha hecho viral, Javi pone un ejemplo de una de las situaciones a las que…",
-      "imagen": "https://i.blogs.es/8672b5/paso-canadiense-1/1024_2000.jpeg",
+      "fecha": "2026-12-23T16:00:28Z",
+      "resumen": "Brian Beers es un joven empresario estadounidense que utiliza YouTube y LinkedIn para compartir algunos detalles de su trabajo y de sus operaciones financieras. Su familia lleva décadas ligada a la red de talleres Midas en EEUU; cuando Brian tomó las riendas del negocio familiar se dedicó a expandir el modelo de negocio. Ahora, tiene 37 talleres, pero no ha sido fácil conseguirlo. De comprarlo por…",
+      "imagen": "https://i.blogs.es/b747af/brian-beers-8/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "¿Por qué el Q5 PHEV de 367 CV no se vende en Canadá hasta 2027 si Europa ya lo tiene?",
-      "link": "https://autotest.com.ar/noticias/por-que-el-q5-phev-de-367-cv-no-se-vende-en-canada-hasta-2027-si-europa-ya-lo-tiene/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-22T17:53:33Z",
-      "resumen": "En Canadá, los vehículos enchufables ayudan a los fabricantes a cumplir con los estándares de emisiones y pueden generar incentivos para los compradores, según la provincia.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/por-qu-el-q5-phev-de-367-cv-no-se-vende-1200x740-1.jpg",
+      "titulo": "Quedarte atrapado en la nieve con un coche eléctrico y un 20 % de batería, ¿cuántas horas puedes mantener encendida la calefacción?",
+      "link": "https://www.diariomotor.com/noticia/coche-electrico-atrapado-nieve-consumo-calefaccion/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-23T15:30:08Z",
+      "resumen": "Imagina que estás volviendo a casa después de pasar unos días fuera, empieza a nevar y acabas atrapado en una carretera. Imposible seguir circulando. Tu coche es eléctrico, tienes un 20 % de batería y en el exterior hay varios grados bajo cero. ¿Cuánto tiempo puedes mantener encendida la calefacción? Con una batería de 60 kWh y un consumo eléctrico de 2 kW, podrías mantenerla funcionando durante…",
+      "imagen": "https://www.diariomotor.com/imagenes/2022/03/bmw-ix5-hydrogen-test-artico-nieve-07-622c6a87092b6.jpg?class=OG",
       "menciones": 1,
       "fuentes": [
-        "Autotest"
+        "Diariomotor (ES)"
       ]
     }
   ]
