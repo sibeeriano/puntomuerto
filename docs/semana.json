@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T21:22:48Z",
+  "actualizado": "2026-12-23T23:51:40Z",
   "desde": "2026-12-16",
   "hasta": "2026-12-23",
   "destacadas": [
@@ -43,6 +43,19 @@
       "fuentes": [
         "Autotest",
         "iProfesional",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Latin NCAP: cinco estrellas para el Renault Boreal y cuatro para el Hyundai i20",
+      "link": "https://www.megautos.com/renault-boreal-hyundai-i20-seguridad-latin-ncap/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-23T22:00:01Z",
+      "resumen": "El SUV del rombo es el primer modelo en alcanzar la nota máxima bajo las exigentes normas actuales del programa. Por su parte, el renovado hatchback logró un sólido desempeño en el segmento B. La entrada Latin NCAP: cinco estrellas para el Renault Boreal y cuatro para el Hyundai i20 aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/gd_86b29465aa8e8e.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
         "Megautos"
       ]
     },
@@ -296,18 +309,6 @@
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Quedarte atrapado en la nieve con un coche eléctrico y un 20 % de batería, ¿cuántas horas puedes mantener encendida la calefacción?",
-      "link": "https://www.diariomotor.com/noticia/coche-electrico-atrapado-nieve-consumo-calefaccion/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-23T15:30:08Z",
-      "resumen": "Imagina que estás volviendo a casa después de pasar unos días fuera, empieza a nevar y acabas atrapado en una carretera. Imposible seguir circulando. Tu coche es eléctrico, tienes un 20 % de batería y en el exterior hay varios grados bajo cero. ¿Cuánto tiempo puedes mantener encendida la calefacción? Con una batería de 60 kWh y un consumo eléctrico de 2 kW, podrías mantenerla funcionando durante…",
-      "imagen": "https://www.diariomotor.com/imagenes/2022/03/bmw-ix5-hydrogen-test-artico-nieve-07-622c6a87092b6.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
       ]
     }
   ]
