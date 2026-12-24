@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T19:31:11Z",
+  "actualizado": "2026-12-24T21:20:50Z",
   "desde": "2026-12-17",
   "hasta": "2026-12-24",
   "destacadas": [
@@ -27,6 +27,19 @@
       "menciones": 3,
       "fuentes": [
         "Autotest",
+        "iProfesional",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Proponen prohibir por diez años la importación de autos híbridos y eléctricos de China",
+      "link": "https://www.megautos.com/prohibicion-importacion-autos-chinos-argentina/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-24T19:47:51Z",
+      "resumen": "El proyecto de ley presentado por el diputado Miguel Ángel Pichetto busca proteger la industria automotriz nacional. La medida también alcanzaría a modelos de marcas tradicionales. Cuáles podrían verse afectados. La entrada Proponen prohibir por diez años la importación de autos híbridos y eléctricos de China aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2025/11/Territory-Hybrid-92.jpg",
+      "menciones": 2,
+      "fuentes": [
         "iProfesional",
         "Megautos"
       ]
@@ -291,18 +304,6 @@
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Más barata que Amarok: la nueva pick up de Volkswagen con motor turbo que llegará en 2027 para enfrentar a Fiat Toro",
-      "link": "https://autotest.com.ar/noticias/mas-barata-que-amarok-la-nueva-pick-up-de-volkswagen-con-motor-turbo-que-llegara-en-2027-para-enfrentar-a-fiat-toro/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-24T12:30:30Z",
-      "resumen": "Volkswagen la producirá en Paraná desde 2027, con plataforma MQB, cabinas simple y doble, motores turbo y electrificación leve en las versiones más caras.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Volkswagen-Tukan-perfil.jpg",
-      "menciones": 7,
-      "fuentes": [
-        "Autotest"
       ]
     }
   ]
