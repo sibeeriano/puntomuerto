@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-24T23:48:21Z",
-  "desde": "2026-12-17",
-  "hasta": "2026-12-24",
+  "actualizado": "2026-12-25T19:18:57Z",
+  "desde": "2026-12-18",
+  "hasta": "2026-12-25",
   "destacadas": [
     {
       "titulo": "Mitsubishi Montero 2027: 13.000 reservas antes de confirmar motor y rival del Land Cruiser",
@@ -32,6 +32,19 @@
       ]
     },
     {
+      "titulo": "Mi coche iba perfecto pero ha suspendido la ITV: uno de cada cinco coches no pasa la inspección por una avería que puede costar 3.000 euros",
+      "link": "https://www.motorpasion.com/seguridad/mi-coche-iba-perfecto-ha-suspendido-itv-uno-cada-cinco-coches-no-pasa-inspeccion-averia-que-puede-costar-3-000-euros",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-25T18:30:32Z",
+      "resumen": "Antes de pasar la ITV es habitual llevar el coche al taller para que le hagan un chequeo previo y así evitar sustos. O ese creemos. Tras esta pre ITV, acudes a la inspección y ¡zas!, no la pasas: nuestro coche que funciona perfectamente ha cateado la prueba de emisiones. Se trata de un fallo muy habitual: en los últimos años, solo en Madrid, más de 16.000 vehículos suspendieron por este motivo en…",
+      "imagen": "https://i.blogs.es/d0e22a/1366_2000/1024_2000.jpeg",
+      "menciones": 2,
+      "fuentes": [
+        "Diariomotor (ES)",
+        "Motorpasión (ES)"
+      ]
+    },
+    {
       "titulo": "Proponen prohibir por diez años la importación de autos híbridos y eléctricos de China",
       "link": "https://www.megautos.com/prohibicion-importacion-autos-chinos-argentina/",
       "fuente": "Megautos",
@@ -51,7 +64,7 @@
       "fecha": "2026-12-24T12:00:22Z",
       "resumen": "Renault Boreal consiguió cinco estrellas en las pruebas de choque de Latin NCAP 2026 y quedó como la primera referencia evaluada con el protocolo actualizado.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Boreal.jpg",
-      "menciones": 14,
+      "menciones": 11,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
@@ -123,29 +136,64 @@
       ]
     },
     {
-      "titulo": "Marcas no saben qué hacer con autos que sobran: quieren patentar modelos viejos como 2027",
-      "link": "https://www.iprofesional.com/autos/472682-sobran-autos-y-marcas-quieren-patentar-como-2027-modelos-viejos",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-21T23:25:00Z",
-      "resumen": "El mercado automotor está llegando al cierre de 2026 con un problema que amenaza con profundizar las dificultades económicas de las concesionarias (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/02/592202.jpg",
-      "menciones": 4,
-      "fuentes": [
-        "Autotest",
-        "iProfesional"
-      ]
-    },
-    {
       "titulo": "Audi ya tiene su Clase G: 517 CV, ejes portales y un 4×4 que nació hace 70 años con 40 CV",
       "link": "https://autotest.com.ar/offroad/audi-ya-tiene-su-clase-g-517-cv-ejes-portales-y-un-4x4-que-nacio-hace-70-anos-con-40-cv/",
       "fuente": "Autotest",
       "fecha": "2026-12-21T15:04:24Z",
       "resumen": "El concept presentado ahora tiene dos motores eléctricos, una potencia combinada de 380 kW (517 CV) y una batería de 100 kWh.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/audi-ya-tiene-su-clase-g-517-cv-ejes-por-1200x740-1.jpg",
-      "menciones": 3,
+      "menciones": 2,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Juan José Ebenezer, mecánico: “Esto todos los inviernos es lo que más me encuentro y es simplemente por flojera o desconocimiento”",
+      "link": "https://www.motorpasion.com/revision/juan-jose-ebenezer-mecanico-esto-todos-inviernos-que-me-encuentro-simplemente-flojera-desconocimiento",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-25T19:00:27Z",
+      "resumen": "Aparcar el coche en la calle tiene sus riesgos. Todo el mundo tiene claro que uno de esos riesgos es encontrarse con un roce o un golpe, a menudo, sin que el otro conductor deje una nota para hacer un parte y que los seguros lo solucionen. Pero hay otro riesgo que poca gente tiene en cuenta y que también puede ser muy dañino para el bolsillo: las hojas que caen de los árboles . Sin enterarte,…",
+      "imagen": "https://i.blogs.es/e3aaed/hojas-2/1024_2000.jpeg",
+      "menciones": 2,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Nueva Toyota Hilux: las sorprendentes diferencias de precios entre Argentina y Brasil",
+      "link": "https://www.megautos.com/toyota-hilux-2027-precios-argentina-brasil/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-25T16:16:10Z",
+      "resumen": "La nueva generación de la pick up producida en Zárate ya se comercializa en ambos mercados. Comparamos los precios de las versiones equivalentes y encontramos diferencias millonarias. La entrada Nueva Toyota Hilux: las sorprendentes diferencias de precios entre Argentina y Brasil aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Toyota-Hilux-2027-DX.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Verano 2027: las novedades de Stellantis en la Costa",
+      "link": "https://www.megautos.com/stellantis-novedades-verano-2027/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-25T15:37:30Z",
+      "resumen": "La automotriz abrirá sus espacios en Villa Gesell y Mar del Plata desde el 29 de diciembre hasta el 21 de febrero. Los anticipos para el mercado local de Fiat, Jeep, Leapmotor, Peugeot y Ram. La entrada Verano 2027: las novedades de Stellantis en la Costa aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/fiat-argo-x-impetus-t200-0009.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "Así es el curso avanzado de manejo de motos de Honda para evitar accidentes",
+      "link": "https://www.iprofesional.com/autos/473150-honda-safety-como-manejar-una-moto-de-alta-cilindrada-y-evitar-accidentes",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-25T15:12:00Z",
+      "resumen": "Está pensado para conductores con experiencia y en motos de altas cilindradas, para dominar cualquier maniobra y salir de situaciones de riesgo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633171.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
       ]
     },
     {
@@ -162,148 +210,99 @@
       ]
     },
     {
-      "titulo": "El Audi A3 sale menos de 36.000 dólares y más barato que autos de marcas masivas",
-      "link": "https://www.iprofesional.com/autos/472791-por-menos-de-36000-dolares-se-puede-comprar-un-audi-0km-en-argentina",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-21T09:55:00Z",
-      "resumen": "Se vende en dos versiones, y al estar dentro del cupo sin arancel de importación, tiene un valor más accesible. Cómo es y sus rivales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632899.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest",
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Belcastro cruzó a Pichetto por los autos chinos:: \"Es una opinión de hace 50 años y un comentario político para llamar la atención\"",
-      "link": "https://eleconomista.com.ar/autos/belcastro-cruzo-pichetto-autos-chinos-es-una-opinion-hace-50-anos-comentario-politico-llamar-atencion-n100834",
-      "fuente": "El Economista",
-      "fecha": "2026-12-24T22:20:00Z",
-      "resumen": "El empresario que importa las marcas BAIC y Arcfox, dijo que no cree que el proyecto del Diputado tenga eco. Advirtió que una eventual prohibición haría que los autos suban al doble que en Chile, como en 2023, y sostuvo que hoy Argentina no produce autos.",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2d99f5165b8__950x512.webp?v=1798151446",
+      "titulo": "Es el 4x4 más inesperado, un mini-monovolumen con aptitudes todoterreno reales y un sorprendente parecido con el incombustible Suzuki Jimny",
+      "link": "https://www.diariomotor.com/noticia/suzuki-every-kit-spiegel/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-25T15:00:08Z",
+      "resumen": "No te culpo si nunca has oído hablar del Suzuki Every . Se trata de un kei car japonés fabricado por Suzuki, un híbrido entre una furgoneta, un utilitario y un monovolumen. Como buen kei car, es simpático y desenfadado, no se toma en serio a sí mismo y mide menos de 3,4 metros de largo. Este tipo de coches son muy populares en Japón por su baja carga impositiva, su eficiencia y su enorme espacio ,…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/suzuki-every-fusion-kit-4-6b24fc1027290.jpg?class=OG",
       "menciones": 1,
       "fuentes": [
-        "El Economista"
+        "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "Benelli sale a competir con cuatro nuevos modelos de motos para la ruta y la aventura",
-      "link": "https://www.iprofesional.com/autos/472747-benelli-sale-a-competir-con-4-nuevas-motos-desde-9-millones-de-pesos",
+      "titulo": "Por qué los argentinos compran cada vez más motos pero menos autos 0Km",
+      "link": "https://www.iprofesional.com/autos/473334-por-que-argentinos-compran-cada-vez-mas-motos-pero-menos-autos-0km",
       "fuente": "iProfesional",
-      "fecha": "2026-12-24T19:05:00Z",
-      "resumen": "Ya comercializa a la Adventure más grande y potente. A su vez, sumó las TRK 552 y 552X y la BKX 300, una polivalente liviana y accesible (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632845.jpg",
+      "fecha": "2026-12-25T14:38:00Z",
+      "resumen": "Mientras las dos ruedas se encaminan a concluir un año récord en ventas, el de los autos cerrará en caída y lejos de lo que se había proyectado (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633321.jpg",
       "menciones": 1,
       "fuentes": [
         "iProfesional"
       ]
     },
     {
-      "titulo": "Iñaki Sánchez, experto en neumáticos sobre los cambios de la DGT: \"El cuatro estaciones es bueno para nieve, frío y lluvia y cuesta casi igual que el de verano\"",
-      "link": "https://www.motorpasion.com/revision/inaki-sanchez-experto-neumaticos-cambios-dgt-cuatro-estaciones-bueno-para-nieve-frio-lluvia-cuesta-casi-igual-que-verano",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-24T19:00:27Z",
-      "resumen": "Con el invierno recién estrenado, llevar el neumático adecuado y en buen estado es clave para circular con seguridad sobre lluvia, hielo o nieve. Y en este caso, \"El cuatro estaciones es bueno para nieve, frío y lluvia y cuesta casi igual que el de verano\", asegura Iñaki Sánchez, responsable de Neumáticos Clavijo. El secreto está en las láminas y en la goma Cuando hablamos de seguridad a bordo de…",
-      "imagen": "https://i.blogs.es/b8668a/neumatico-3pmsf/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Mario Arnaldo, presidente de AEA sobre las multas mal notificadas de la DGT: \"Aunque hayas cometido la infracción debes tener derecho a defenderte\"",
-      "link": "https://www.motorpasion.com/seguridad/mario-arnaldo-presidente-aea-multas-mal-notificadas-dgt-hayas-cometido-infraccion-debes-tener-derecho-a-defenderte",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-24T18:30:29Z",
-      "resumen": "La Justicia ha vuelto a aobligar a la DGT a devolver los puntos a un conductor por dos dos multas anuladas por Hacienda. Ya sólo esto llama la atención en sí: ¿ Tráfico no devuelve los puntos cuando se anula una sanción ? ¿Tiene que ir un conductor a los tribunales para ello? Ocurrió en Burgos este 2026, tres años después de un primer caso en la misma ciudad. Hablamos con Automovilistas Europeos…",
-      "imagen": "https://i.blogs.es/c32f5b/1366_2000/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Polémica en Hungría: BYD detiene la producción y el Gobierno dice que la planta no está habilitada",
-      "link": "https://eleconomista.com.ar/autos/polemica-hungria-byd-detiene-produccion-gobierno-dice-planta-esta-habilitada-n100832",
-      "fuente": "El Economista",
-      "fecha": "2026-12-24T17:55:00Z",
-      "resumen": "Trascendió, a través del Sindicato, que la medida en principio es hasta el 11 de enero y por \"falta de calefacción\" en las instalaciones. Sin embargo, las autoridades locales revelaron que nunca se le otorgó el permiso a pesar de lo cual ensambló 400 autos. También hubo denuncias por ratas y piojos.",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b2d5cd481487__950x512.webp",
-      "menciones": 1,
-      "fuentes": [
-        "El Economista"
-      ]
-    },
-    {
-      "titulo": "T, H, V, W: qué significan las letras del neumático y el riesgo de elegir mal",
-      "link": "https://www.iprofesional.com/autos/473173-t-h-v-w-que-significan-las-letras-del-neumatico-y-el-riesgo-de-elegir-mal",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-24T17:10:00Z",
-      "resumen": "Qué es el índice de velocidad y cómo afecta a la resistencia térmica y estructural del neumático. El compromiso para la seguridad. (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/05/573908.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "China creó una carretera que iba a ser devorada por el desierto. 31 años después sigue abierta gracias a millones de plantas, pozos y el sol",
-      "link": "https://www.motorpasion.com/videos-de-coches/china-creo-carretera-que-iba-a-ser-devorada-desierto-31-anos-despues-sigue-abierta-gracias-a-millones-plantas-pozos-sol",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-24T16:30:27Z",
-      "resumen": "Con sus más de 500 km, la autopista de Tarim , o carretera de Tarim, está considerada la carretera más larga construida en un desierto . Concretamente cruza el desierto de Taklamakán , al noroeste de China. Pese a ser una de las zonas más áridas del planeta esta infraestructura está flanqueada por un enorme cinturón verde. Esta \"muralla\" china vegetal tiene un propósito: que esta autopista no…",
-      "imagen": "https://i.blogs.es/da387a/carretera-desierto-tarim-china-01/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Instala un protector en la columna de su plaza de garaje y los vecinos protestan: la Ley de Propiedad Horizontal deja claro si la comunidad le puede obligar a quitarlo",
-      "link": "https://www.motorpasion.com/seguridad/instala-protector-columna-su-plaza-garaje-vecinos-protestan-ley-propiedad-horizontal-deja-claro-comunidad-le-puede-obligar-a-quitarlo",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-24T15:00:31Z",
-      "resumen": "Un protector de plástico o de espuma para columnas suele ser la opción más popular para que muchos propietarios de plazas de garaje reduzcan el riesgo de arañar su coche cuando hacen maniobras para aparcar. Es una solución barata, fácil de instalar y bastante efectiva, pero, ¿es legal? La Ley de Propiedad Horizontal lo aclara. Ya sabemos cómo se las gastan algunos vecinos... En muchos garajes…",
-      "imagen": "https://i.blogs.es/468d21/protector-garaje-5_1/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Rafael, dueño de la autoescuela de los famosos de Cuenca: “Georgina ha sido una alumna aplicada, puntual y motivada”",
-      "link": "https://www.motorpasion.com/cine-tv-juegos/rafael-dueno-autoescuela-famosos-cuenca-georgina-ha-sido-alumna-aplicada-puntual-motivada",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-24T14:00:26Z",
-      "resumen": "En Cuenca hay una autoescuela que se ha ganado a pulso el apodo de “la autoescuela de los famosos”. Es la Autoescuela San Cristóbal, y su última alumna conocida ha sido nada menos que Georgina Rodríguez. Su director, Rafael Lozano Sahuquillo, ha hablado de ella con El Español , y no tiene más que buenas palabras: “Georgina ha sido una alumna aplicada, puntual y motivada”. De los bailarines de…",
-      "imagen": "https://i.blogs.es/aedd75/portada-mop-1798116185801/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "El hatch de Renault que tendrá dos nuevas versiones con 500 km de autonomía",
-      "link": "https://autotest.com.ar/noticias/el-hatch-de-renault-que-tendra-dos-nuevas-versiones-con-500-km-de-autonomia/",
+      "titulo": "El hatch con 154 CV y dos motores que ya tiene su nueva versión para enfrentar a Corolla",
+      "link": "https://autotest.com.ar/noticias/el-hatch-con-154-cv-y-dos-motores-que-ya-tiene-su-nueva-version-para-enfrentar-a-corolla/",
       "fuente": "Autotest",
-      "fecha": "2026-12-24T13:15:57Z",
-      "resumen": "Renault prepara dos variantes nuevas para el 4 E-Tech eléctrico que apuntarán a públicos distintos. Una recuperaría la tracción integral vinculada a la historia del modelo, mientras que la otra buscaría llevar el alcance por carga hasta los 500 kilómetros. La compañía francesa presentó el R4 E-Tech como un crossover eléctrico inspirado en el clásico […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-4-E-Tech.jpg",
-      "menciones": 2,
+      "fecha": "2026-12-25T12:07:38Z",
+      "resumen": "Kia ya lanzó en España el nuevo K4 Hybrid que ya tiene precios y va contra el Toyota Corolla. La novedad del fabricante surcoreano combina 154 CV y dos carrocerías: hatchback de cinco puertas y Sportswagon, la opción familiar. La firma con sede en Seúl suma así la Variante hibrida autorrecargable del K4, un modelo […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Kia-K4-Hybrid.jpg",
+      "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "iCAUR V25: ya se prueba en Brasil y anticipa su llegada a Argentina",
-      "link": "https://www.megautos.com/icaur-v25-brasil-argentina/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-24T13:06:47Z",
-      "resumen": "El SUV electrificado del Grupo Chery, con hasta 455 CV y más de 1.200 kilómetros de autonomía, prepara su desembarco regional. En Argentina ya es promocionado mediante publicidad en redes sociales. La entrada iCAUR V25: ya se prueba en Brasil y anticipa su llegada a Argentina aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/iCaur-V25-18.avif",
+      "titulo": "Ford Ranger híbrida, una nueva camioneta argentina con más de más de 350 CV",
+      "link": "https://www.iprofesional.com/autos/472781-ford-ranger-hibrida-detalles-de-la-camioneta-de-mas-de-350-cv",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-25T11:35:00Z",
+      "resumen": "Ford producirá la Ranger híbrida enchufable en Argentina desde 2027. La camioneta combinará tracción 4x4 y una potencia superior a los 350 CV. (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632884.jpg",
       "menciones": 1,
       "fuentes": [
-        "Megautos"
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Honda presentará el renovado Civic de 329 CV con diseño mejorado y estos cambios",
+      "link": "https://autotest.com.ar/noticias/honda-presentara-el-renovado-civic-de-329-cv-con-diseno-mejorado-y-estos-cambios/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-25T11:04:52Z",
+      "resumen": "Honda confirmó la llegada a producción del HRC Civic Type R, una variante más radical del hatch deportivo con 329 CV que se presentará el 15 de enero en el Tokyo Auto Salon. El fabricante japonés dará a conocer allí la versión definitiva de un proyecto que ya había mostrado como prototipo camuflado en enero […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Honda-Civic-Type-R.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Laia Sanz: \"Nadie me ha regalado nada\". La receta del éxito de una piloto con 20 mundiales que ha ganado hasta con un dedo colgando",
+      "link": "https://www.motorpasion.com/otras-competiciones/laia-sanz-nadie-me-ha-regalado-nada-receta-exito-piloto-20-mundiales-que-ha-ganado-dedo-colgando",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-25T11:00:27Z",
+      "resumen": "Trabajo y resiliencia son dos palabras que bien pueden definir a Laia Sanz , una de las mujeres que son referentes del deporte de motor. La piloto catalana suma 20 títulos mundiales en moto (14 de trial y seis de enduro) y ha disputado 11 ediciones consecutivas del Dakar, siendo siempre la mejor clasificada en la categoría femenina en motos. En los últimos cuatro años ha dado el salto a los…",
+      "imagen": "https://i.blogs.es/f6d599/laia-sanz-dakar-entrevista/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Prueba GWM ORA 5 HEV 223 CV Advance, un excelente híbrido, rápido y eficiente al que le faltan mandos físicos y le sobran pitidos",
+      "link": "https://www.diariomotor.com/noticia/prueba-gwm-ora-5-hev-223cv/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-25T10:00:01Z",
+      "resumen": "El pasado verano arrancaba la actividad comercial de GWM en España , siglas de Great Wall Motor y uno de los grandes fabricantes de automóviles de China, con una dilatada trayectoria en el desarrollo de todoterrenos, SUV y pick-ups. Para su desembarco en nuestro país han apostado por el ORA 5 , un todocamino de tamaño compacto y diseño neoretro. Con una estética bastante personal, una completa…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Prueba-GWM-ORA-5-HEV-ext5-6b1add445f960.jpg?class=OG",
+      "menciones": 1,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Ricky Oliete, conductor de autobús: “Por esto nunca verás a un conductor de autobús bajar por la puerta delantera”",
+      "link": "https://www.motorpasion.com/videos-de-coches/ricky-oliete-conductor-autobus-esto-nunca-veras-a-conductor-autobus-bajar-puerta-delantera",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-25T09:00:27Z",
+      "resumen": "Lo habitual es que los autobuses no atraigan absolutamente nada a los amantes de los coches, pero hay muchos amantes del motor, en general, a los que les apasiona cualquier cosa que tenga ruedas o incluso cualquier cosa que tenga motor. Solo hay que ver el éxito que tienen los vídeos que sube Ricky Oliete , un veterano conductor de autobús, a su cuenta de Instagram (@rickyspovbus) . A través de…",
+      "imagen": "https://i.blogs.es/325815/autobus-3/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
       ]
     }
   ]
