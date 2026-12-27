@@ -1,8 +1,21 @@
 {
-  "actualizado": "2026-12-26T23:01:03Z",
-  "desde": "2026-12-19",
-  "hasta": "2026-12-26",
+  "actualizado": "2026-12-27T18:28:50Z",
+  "desde": "2026-12-20",
+  "hasta": "2026-12-27",
   "destacadas": [
+    {
+      "titulo": "Otro Kicks y más: Nissan presentará 7 nuevos modelos para romper el mercado 2027",
+      "link": "https://autotest.com.ar/noticias/otro-kicks-y-mas-nissan-presentara-7-nuevos-modelos-para-romper-el-mercado-2027/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T11:13:08Z",
+      "resumen": "Nissan confirmó una presencia fuerte para el Tokyo Auto Salon 2027. Junto con su división de personalización y competición, NMC, exhibirán un total de 9 vehículos entre el 15 y el 17 de enero en el centro de exposiciones Makuhari Messe, ubicado en Chiba, Japón, entre ellos una versión exclusiva del Kicks. La lista combina […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nuevo-Nissan-Kicks-Rock-Creek.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Megautos"
+      ]
+    },
     {
       "titulo": "Mercedes-Benz Camiones y Buses prepara su parador para clientes en Pinamar",
       "link": "https://www.iprofesional.com/autos/472984-mercedes-benz-camiones-y-buses-prepara-su-parador-en-pinamar",
@@ -15,32 +28,6 @@
         "Autotest",
         "iProfesional",
         "Megautos"
-      ]
-    },
-    {
-      "titulo": "Más de 300 CV: Toyota presentará una nueva versión del Yaris y del Corolla",
-      "link": "https://autotest.com.ar/noticias/mas-de-300-cv-toyota-presentara-una-nueva-version-del-yaris-y-del-corolla/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-26T11:12:36Z",
-      "resumen": "Toyota presentará en el Salón de Tokio 2027 una nueva edición especial del GR Yaris dedicada a Elfyn Evans y otra del GR Corolla. La cita se realizará en Makuhari Messe entre el 15 y el 17 de enero, con Gazoo Racing, la división deportiva, como uno de los espacios más atractivos para los seguidores […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Toyota-GR-Yaris-y-Corolla-nueva-version.jpg",
-      "menciones": 4,
-      "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Mi coche iba perfecto pero ha suspendido la ITV: uno de cada cinco coches no pasa la inspección por una avería que puede costar 3.000 euros",
-      "link": "https://www.motorpasion.com/seguridad/mi-coche-iba-perfecto-ha-suspendido-itv-uno-cada-cinco-coches-no-pasa-inspeccion-averia-que-puede-costar-3-000-euros",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-25T18:30:32Z",
-      "resumen": "Antes de pasar la ITV es habitual llevar el coche al taller para que le hagan un chequeo previo y así evitar sustos. O ese creemos. Tras esta pre ITV, acudes a la inspección y ¡zas!, no la pasas: nuestro coche que funciona perfectamente ha cateado la prueba de emisiones. Se trata de un fallo muy habitual: en los últimos años, solo en Madrid, más de 16.000 vehículos suspendieron por este motivo en…",
-      "imagen": "https://i.blogs.es/d0e22a/1366_2000/1024_2000.jpeg",
-      "menciones": 2,
-      "fuentes": [
-        "Diariomotor (ES)",
-        "Motorpasión (ES)"
       ]
     },
     {
@@ -96,6 +83,90 @@
       ]
     },
     {
+      "titulo": "¿Cuánto pagarías por el único Bugatti que manejó Schumacher? 611 CV y 351 km/h a remate",
+      "link": "https://autotest.com.ar/noticias/cuanto-pagarias-por-el-unico-bugatti-que-manejo-schumacher-611-cv-y-351-km-h-a-remate/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T17:02:27Z",
+      "resumen": "Schumacher es una de las figuras más buscadas en memorabilia de la categoría, y los autos que manejó fuera de las pistas generan un interés que no sigue la lógica de los precios convencionales.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/cu-nto-pagar-as-por-el-nico-bugatti-que-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Lamborghini Murciélago: 580 CV, 330 km/h y solo 4.099 unidades fabricadas",
+      "link": "https://autotest.com.ar/noticias/lamborghini-murcielago-580-cv-330-km-h-y-solo-4-099-unidades-fabricadas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T17:00:27Z",
+      "resumen": "El Murciélago ofrecía dos transmisiones: caja manual de seis marchas o E-gear, una manual robotizada de embrague simple.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/lamborghini-murci-lago-580-cv-330-km-h-y-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "2027: Great Wall será el primer chino en GT3 y ya apunta a las 24 Horas de Le Mans",
+      "link": "https://autotest.com.ar/carreras/2027-great-wall-sera-el-primer-chino-en-gt3-y-ya-apunta-a-las-24-horas-de-le-mans/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T16:58:27Z",
+      "resumen": "A diferencia de un prototipo Hypercar, el GT3 está regulado por el Balance of Performance (BoP), un sistema de ajuste de peso, potencia y aerodinámica que empareja el rendimiento entre autos de distintas marcas.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/2027-great-wall-ser-el-primer-chino-en-g-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "La pick-up que Volkswagen no vende como VW: 4.500 kg de remolque y menos de USD 50.000",
+      "link": "https://autotest.com.ar/offroad/la-pick-up-que-volkswagen-no-vende-como-vw-4-500-kg-de-remolque-y-menos-de-usd-50-000/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T16:08:27Z",
+      "resumen": "La arquitectura de 800 V permite cargar a mayor potencia y recortar los tiempos de recarga, algo clave para un vehículo pensado para el uso exigente lejos del cargador.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/la-pick-up-que-volkswagen-no-vende-como-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Honda N-Box: 658 cc, 4×4 y 200.000 unidades al año, el auto más vendido de Japón",
+      "link": "https://autotest.com.ar/noticias/honda-n-box-658-cc-4x4-y-200-000-unidades-al-ano-el-auto-mas-vendido-de-japon/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T16:07:27Z",
+      "resumen": "Los kei cars son una categoría japonesa con límites estrictos de dimensiones, cilindrada y potencia. A cambio, pagan menos impuestos y acceden a ventajas de registro y estacionamiento.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/honda-n-box-658-cc-4x4-y-200-000-unidade-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "¿Un Jimny de 660 cc? El Suzuki Every con kit Spiegel que no se vende en Argentina",
+      "link": "https://autotest.com.ar/offroad/un-jimny-de-660-cc-el-suzuki-every-con-kit-spiegel-que-no-se-vende-en-argentina/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T16:07:27Z",
+      "resumen": "El resultado no se vende oficialmente en la Argentina, pero muestra otra manera de pensar un 4x4 chico: práctico, liviano y con una estética que en la calle no pasa desapercibida.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/un-jimny-de-660-cc-el-suzuki-every-con-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Las Chevrolet Traverse y Suburban ya están en Argentina",
+      "link": "https://www.megautos.com/chevrolet-traverse-suburban-2027-argentina/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-27T15:50:01Z",
+      "resumen": "Los dos SUV de gran porte que la marca estadounidense lanzará en 2027 ya se exhiben en Cariló. Chevrolet brindó nuevos detalles sobre sus características y motorizaciones. La entrada Las Chevrolet Traverse y Suburban ya están en Argentina aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/DSC04547.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
       "titulo": "Mitsubishi Montero 2027: 13.000 reservas antes de confirmar motor y rival del Land Cruiser",
       "link": "https://autotest.com.ar/noticias/mitsubishi-montero-2027-13-000-reservas-antes-de-confirmar-motor-y-rival-del-land-cruiser/",
       "fuente": "Autotest",
@@ -106,6 +177,54 @@
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Subaru no solo fabrica autos: también hace helicópteros y viene del negocio aeronáutico desde 1953",
+      "link": "https://autotest.com.ar/noticias/subaru-no-solo-fabrica-autos-tambien-hace-helicopteros-y-viene-del-negocio-aeronautico-desde-1953/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T15:15:27Z",
+      "resumen": "La próxima vez que veas una Outback en la ruta, conviene recordar que ese mismo grupo industrial fabrica helicópteros de rescate y piezas para los aviones que cruzan el océano.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/subaru-no-solo-fabrica-autos-tambi-n-hac-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Chery reveló las primeras imágenes del nuevo QQ5",
+      "link": "https://www.megautos.com/chery-qq5-electrico/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-27T15:05:58Z",
+      "resumen": "La automotriz china amplía su renovada familia de vehículos eléctricos con un modelo de estética retrofuturista y tecnología LiDAR, que conserva gran parte del diseño del concept presentado en 2025. La entrada Chery reveló las primeras imágenes del nuevo QQ5 aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Chery-QQ5-02.webp",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "1.914 CV y 0-100 en 1,97 s: el Rimac Nevera de 2 millones de euros se despide antes de tiempo",
+      "link": "https://autotest.com.ar/noticias/1-914-cv-y-0-100-en-1-97-s-el-rimac-nevera-de-2-millones-de-euros-se-despide-antes-de-tiempo/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T14:29:23Z",
+      "resumen": "La comparación con rivales directos como el Pininfarina Battista, el Lotus Evija o el Aspark Owl muestra que el Nevera no estuvo solo en la carrera de los eléctricos extremos.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/1-914-cv-y-0-100-en-1-97-s-el-rimac-neve-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Casi 15%: Chevrolet bajó el precio de su sedán más compacto para enfrentar a Nissan Versa",
+      "link": "https://autotest.com.ar/noticias/casi-15-chevrolet-bajo-el-precio-de-su-sedan-mas-compacto-para-enfrentar-a-nissan-versa/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-27T14:08:28Z",
+      "resumen": "El Onix Plus 2026 con motor 1.0 turbo y caja manual bajó fuerte y quedó por debajo de los 18000 dólares en tienda oficial de Chevrolet dentro de Mercado Libre. Es decir, 14.8% menos de lo habitual para competir contra Nissan Versa, su principal rival del segmento. El precio fue relevado en diciembre de 2026 […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/chevrolet-onix-plus2.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest"
       ]
     },
     {
@@ -122,185 +241,63 @@
       ]
     },
     {
-      "titulo": "218 CV y tamaño de SEAT León: el eléctrico que se fabrica en Zaragoza y esquiva aranceles del 35%",
-      "link": "https://autotest.com.ar/noticias/218-cv-y-tamano-de-seat-leon-el-electrico-que-se-fabrica-en-zaragoza-y-esquiva-aranceles-del-35/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-22T16:59:29Z",
-      "resumen": "El B05 aterriza en un terreno dominado por el MG4, el Volkswagen ID.3, el Cupra Born y el Renault Mégane E-Tech, modelos que suelen arrancar por encima de los 35.000 euros antes de ayudas.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/218-cv-y-tama-o-de-seat-le-n-el-el-ctric-1200x740-1.jpg",
-      "menciones": 2,
+      "titulo": "Lo más barato de Yamaha llega para eclipsar a las chinas, una scooter urbana, ligera y de gran calidad a buen precio",
+      "link": "https://www.diariomotor.com/noticia/yamaha-rayzr-diciembre/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-27T14:00:05Z",
+      "resumen": "Las marcas chinas han conseguido hacerse con una importante cuota de mercado en España gracias a sus scooters de precio ajustado y generoso equipamiento. Sin embargo, también entre los fabricantes japoneses encontramos propuestas muy interesantes para aquellos usuarios que buscan una moto para el día a día sin gastar demasiado dinero. Y encima con la tranquilidad que aporta comprar una Yamaha .…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/07/Yamaha-RayZR-125-Detalles_9-6a6895bd16774.jpg?class=OG",
+      "menciones": 1,
       "fuentes": [
-        "Autotest",
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "Cuenta atrás para comprar un coche eléctrico con ayudas: aún puedes deducirte en la renta de 2026 hasta 3.000 euros",
-      "link": "https://www.motorpasion.com/observatorio-motorpasion/cuenta-atras-para-comprar-coche-electrico-ayudas-puedes-deducirte-renta-2026-3-000-euros",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-22T15:01:10Z",
-      "resumen": "Empieza la cuenta atrás para que termine un incentivo muy interesante a la hora de comprar un coche eléctrico , un híbrido enchufable o incluso uno de hidrógeno: la deducción en el Impuesto sobre la Renta del 15% de cara a 2026. Una ventaja fiscal que puede llegar a los 3.000 euros y que finaliza el 31 de diciembre de 2026. Te contamos cómo funciona. Índice de Contenidos (5) ¿Qué requisitos tienen…",
-      "imagen": "https://i.blogs.es/e31974/portada-mop-1797947300818/1024_2000.jpeg",
-      "menciones": 3,
-      "fuentes": [
-        "Diariomotor (ES)",
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Scotty Kilmer, mecánico: \"Puedes acabar deformando el disco de freno y desgastando el rodamiento\"",
-      "link": "https://www.motorpasion.com/revision/scotty-kilmer-mecanico-puedes-acabar-deformando-disco-freno-desgastando-rodamiento",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-26T19:00:29Z",
-      "resumen": "Apretar demasiado las tuercas de unas ruedas puede ser tan problemático como dejarlas flojas. No vamos a perder una rueda porque esté demasiado apretada, pero vamos a estropear más elementos del coche de los que nos gustaría y de seguridad. Apretar demasiado las tuercas es algo muy común desde que se usan pistolas de impacto para apretarlas; un par de ráfagas y la sensación de que, cuanto más…",
-      "imagen": "https://i.blogs.es/7c6828/scotty-kilmer-pistola-impacto/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Porsche diseñó uno de los rascacielos más altos y lujosos de Miami. 10 años después se está hundiendo literal y figuradamente",
-      "link": "https://www.motorpasion.com/porsche/porsche-diseno-uno-rascacielos-altos-lujosos-miami-10-anos-despues-se-esta-hundiendo-literal-figuradamente",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-26T18:30:28Z",
-      "resumen": "En el año 2017 se inauguró el Porsche Design Tower , un rascacielos situado en primera línea de playa en Miami, Estados Unidos, que enseguida se convirtió en uno de los edificios más elitistas de la ciudad norteamericana. Y también en uno de los más caros donde vivir. Casi 10 años después, la torre es una de las 35 de la costa de Miami que se está hundiendo más de lo esperado según un estudio de…",
-      "imagen": "https://i.blogs.es/a13356/porsche-design-miami-3/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Toyota y Nissan negocian un acuerdo para compartir tecnología híbrida",
-      "link": "https://www.megautos.com/toyota-nissan-acuerdo-tecnologia-hibrida/",
+      "titulo": "Lepas, otra marca china del Grupo Chery que llega a la región",
+      "link": "https://www.megautos.com/lepas-chery-brasil-2027/",
       "fuente": "Megautos",
-      "fecha": "2026-12-26T16:26:20Z",
-      "resumen": "Los dos gigantes japoneses mantienen conversaciones para establecer una alianza en materia de motorizaciones híbridas, en medio del creciente avance de los fabricantes chinos. La entrada Toyota y Nissan negocian un acuerdo para compartir tecnología híbrida aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2027-Nissan-Rogue-Hybrid-03.jpg",
+      "fecha": "2026-12-27T14:00:01Z",
+      "resumen": "La nueva marca de SUV electrificados del gigante automotor chino confirmó su desembarco en Brasil para el segundo semestre de 2027. Así son sus tres modelos y su estrategia de expansión regional. La entrada Lepas, otra marca china del Grupo Chery que llega a la región aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Lepas-L6-PHEV-01-exterior-urbano.jpg",
       "menciones": 1,
       "fuentes": [
         "Megautos"
       ]
     },
     {
-      "titulo": "El nuevo Hyundai Bayon comenzará a fabricarse en Brasil en febrero",
-      "link": "https://www.megautos.com/hyundai-bayon-2027-produccion-brasil/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-26T15:39:03Z",
-      "resumen": "El SUV compacto presentado en el último Salón de París se producirá en la planta de Piracicaba con un motor 1.0 turbo de 115 CV. Se posicionará por debajo del Creta y es candidato a llegar a la Argentina. La entrada El nuevo Hyundai Bayon comenzará a fabricarse en Brasil en febrero aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Hyundai-Bayon-03.jpg",
+      "titulo": "Este lunes arrancan los controles con drones en rutas a la Costa: cuánto saldrán las multas",
+      "link": "https://www.iprofesional.com/autos/473396-multas-drones-rutas-bonaerenses-pueden-costarte-2-millones-pesos-diciembre-2026",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-27T13:48:00Z",
+      "resumen": "Con nueva tecnología , se busca reducir accidentes y fiscalizar distracciones al volante y faltas de seguridad vial. Qué infracciones detectarán (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632258.jpg",
       "menciones": 1,
       "fuentes": [
-        "Megautos"
+        "iProfesional"
       ]
     },
     {
-      "titulo": "El nuevo SUV con 470 CV y 141 km de autonomía: tiene 4 motores y llantas de 20 pulgadas",
-      "link": "https://autotest.com.ar/noticias/el-nuevo-suv-con-470-cv-y-141-km-de-autonomia-tiene-4-motores-y-llantas-de-20-pulgadas/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-26T15:35:11Z",
-      "resumen": "La nueva KGM Rexton PHEV ya está a la venta en Corea del Sur y llega con un cambio fuerte para el modelo. La SUV deja atrás la clásica construcción con chasis de largueros y adopta una arquitectura monocasco, una decisión que la acerca más al confort familiar que al planteo todoterreno tradicional. Además, cuenta […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/kgm-rexton4.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Mide menos que un Fiat 500, tiene tracción 4x4 y hasta su propia «terraza», pero Honda no quiere venderlo en Europa",
-      "link": "https://www.diariomotor.com/noticia/honda-nbox-joy/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-26T15:00:03Z",
-      "resumen": "Resulta curioso que mientras en Europa los coches son cada vez más grandes, pesados y caros, en Japón sigan triunfando vehículos de dimensiones ridículas que consiguen sacar muchísimo partido de su interior. El que hoy te traemos es posiblemente uno de los mejores ejemplos de lo que se puede hacer con apenas 3,4 metros de longitud . Y lo cierto es que ganas no faltan de verlo por nuestras calles.…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Honda-N-BOX-JOY4-6b2d10e580508.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "BYD obtuvo un fallo favorable en su disputa con Land Rover por el Ti7",
-      "link": "https://www.megautos.com/byd-ti7-land-rover-defender-fallo-judicial/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-26T14:14:34Z",
-      "resumen": "Un tribunal neerlandés rechazó una demanda del fabricante británico por las similitudes entre el SUV híbrido enchufable chino y el Defender. Sin embargo, la batalla judicial está lejos de terminar. La entrada BYD obtuvo un fallo favorable en su disputa con Land Rover por el Ti7 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Land-Rover-Defender.webp",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Debajo de Kardian: el nuevo Renault que cuesta menos de 11000 dólares y consume 4 litros cada 100 km",
-      "link": "https://autotest.com.ar/noticias/debajo-de-kardian-el-nuevo-renault-que-cuesta-menos-de-11000-dolares-y-consume-4-litros-cada-100-km/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-26T13:30:24Z",
-      "resumen": "El Renault Kwid Evolution 2027 queda entre los autos nuevos más accesibles de Brasil con un precio inferior a 11000 dólares en la tienda oficial de la compañía en Mercado Libre. Este valor lo deja empatado con el Fiat Mobi Like y lo proclama como uno de los más baratos de todo el mercado, además […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Kwid-Evolution.jpg",
-      "menciones": 6,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "“¿Para qué coño pagamos un seguro si a la hora de la verdad no nos cubre nada?” Van de pesca y acaban atascados en el barro con su monovolumen",
-      "link": "https://www.motorpasion.com/videos-de-coches/cono-pagamos-seguro-a-hora-verdad-no-nos-cubre-nada-van-pesca-acaban-atascados-barro-su-monovolumen",
+      "titulo": "Así se instala el espejo para ver a tu hijo cuando viaja a contramarcha en su sillita. Es la única forma de que no sea un peligro en caso de accidente",
+      "link": "https://www.motorpasion.com/revision/asi-se-instala-espejo-para-ver-a-tu-hijo-cuando-viaja-a-contramarcha-su-sillita-unica-forma-que-no-sea-peligro-caso-accidente",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-26T13:00:37Z",
-      "resumen": "A muchos nos gusta ir al campo con nuestro coche , ya sea para hacer todoterreno, para pasar un día de excursión rural con la familia, o para practicar algún deporte o alguna afición en el campo, como la bici o la pesca. Esto último es lo que hizo Mili García con su familia hace unas semanas. El problema es que no conocían el terreno y había demasiado barro para circular con su coche, un Dodge…",
-      "imagen": "https://i.blogs.es/30d3da/barro-6/1024_2000.jpeg",
+      "fecha": "2026-12-27T12:00:28Z",
+      "resumen": "El espejo que se coloca en el reposacabezas es uno de los accesorios más útiles que hay a la hora de llevar a un bebé o a un niño pequeño en el coche. Permite que el conductor vea al niño mientras viaja a contramarcha, pero hay que saber instalarlo para que no sea peligroso. Es muy fácil y te aseguras de que no se convierta en un riesgo Hay algo básico para llevar a un bebé o a un niño pequeño en…",
+      "imagen": "https://i.blogs.es/1aac2d/silla_1/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Una Ténéré para ir a trabajar, lo último de Yamaha es una RW350 2027, gasta 3,5 l y también quiere ser tu todoterreno y todoasfalto para viajar",
-      "link": "https://www.diariomotor.com/noticia/yamaha-rw350-tenere-viajera/",
+      "titulo": "El BMW X5 de Zeekr es un brutal todocamino que, con un motor turbo de gasolina, ya tiene una versión perfecta para España",
+      "link": "https://www.diariomotor.com/noticia/zeekr-8x-phev/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-26T11:00:29Z",
-      "resumen": "¿Para qué quieres una trail si la mayor parte del tiempo que pasas en moto lo haces en ciudad, para ir y volver del trabajo? ¿Y para qué vas a comprarte un scooter si, en cuanto llega el fin de semana, lo que te apetece es salir de ruta y, a ser posible, complicarte un poco la vida por algún camino? Hace ya diez años que Honda dio con la tecla, con una de esas motos que, de haberle hecho caso a la…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/11/yamaha-tenere-rw350-2027-detalles-13-6ae96fcc4b4dc.jpg?class=OG",
+      "fecha": "2026-12-27T09:00:48Z",
+      "resumen": "Hay una circunstancia que se está dando entre los fabricantes chinos de coches que están desembarcando en España que, cuanto menos, resulta curiosa. Y es que, después de haber hecho del coche eléctrico su principal argumento de venta, son precisamente sus coches híbridos enchufables los que en muchos casos están acabando de darles el empujón comercial que necesitaban en nuestro país. Por esto…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Zeekr-8X-12-6b2a8a67eb9eb.jpg?class=OG",
       "menciones": 1,
       "fuentes": [
         "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Rocío Agredano, técnica de emergencias con lesión medular: “Aquí está el vídeo de cómo meto y saco mi silla de ruedas al coche”",
-      "link": "https://www.motorpasion.com/seguridad/rocio-agredano-tecnica-emergencias-lesion-medular-aqui-esta-video-como-meto-saco-mi-silla-ruedas-al-coche",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-26T11:00:28Z",
-      "resumen": "Rocío Agrenado , una técnica de emergencias sanitarias que sufrió una lesión medular completa tras un accidente de moto , utiliza las redes sociales para mostrar detalles de su vida y dar visibilidad a situaciones cotidianas a las que tienen que enfrentarse personas que utilizan silla de ruedas, como ella. A través de algunos vídeos, Rocío denuncia, entre otras cosas, las personas que aparcan mal…",
-      "imagen": "https://i.blogs.es/123e2a/rocio-agredano/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "La policía de Japón tuvo este Ford Mustang V8 de 7.0 litros para perseguir a los deportivos autóctonos, pero terminó cogiendo polvo en una sala de exposiciones",
-      "link": "https://www.diariomotor.com/noticia/mustang-policia-japonesa/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-26T10:00:33Z",
-      "resumen": "Estamos a mediados de los años 70 en Japón . Eres un corredor callejero que acaba de afinar el motor modificado de su Nissan Skyline 2000 GT-R. Sales a probarlo por alguna autopista. Vas a tope, disfrutando de la adrenalina pero, de pronto, unas luces rojas te envuelven por detrás. Tienes el morro de un imponente Ford Mustang Mach 1 ocupando la totalidad de tu retrovisor . No es una carrera, es la…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Ford-Mustang-Mach-1-policia-japon_6-6b2a5004eec08.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
-      ]
-    },
-    {
-      "titulo": "Porsche tardó cinco años en hacer un coche capaz de ganar en la Fórmula 1. Cuando ya lo tenían, decidieron retirarse",
-      "link": "https://www.motorpasion.com/formula1/porsche-tardo-cinco-anos-hacer-coche-capaz-ganar-formula-1-cuando-tenian-decidieron-retirarse",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-26T09:00:27Z",
-      "resumen": "Son muchos los ejemplos de marcas gigantes que han corrido en Fórmula 1 y se han ido con un montón de millones gastados y sin una sola victoria en el bolsillo. No es el caso de Porsche . Los alemanes tienen una era gloriosa como suministrador de motores de McLaren en la que llegaron a ser campeones, pero antes de eso ya habían hecho historia en la Fórmula 1. Porsche corrió su primera carrera de…",
-      "imagen": "https://i.blogs.es/dd62b4/dan-gurney-rouen-f1-1962/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
       ]
     }
   ]
