@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T18:28:50Z",
+  "actualizado": "2026-12-27T20:44:47Z",
   "desde": "2026-12-20",
   "hasta": "2026-12-27",
   "destacadas": [
@@ -80,6 +80,18 @@
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Compró un McLaren con 10 años y 160.000 km con el que podía buscarse la ruina. Dos años después lo ha vendido un 25% más caro y se ha comprado otro",
+      "link": "https://www.motorpasion.com/superdeportivos/compro-mclaren-10-anos-160-000-km-que-podia-buscarse-ruina-dos-anos-despues-ha-vendido-25-caro-se-ha-comprado-otro",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-27T18:30:30Z",
+      "resumen": "Un McLaren de segunda mano parece la receta perfecta para arruinarse. El periodista británico Harry Metcalfe compró uno con 10 años y 160.000 km y contó sin tapujos cuánto le costaba mantenerlo. Dos años después lo ha vendido un 25% más caro de lo que pagó por él. Cuando hablamos de superdeportivos, los mantenimientos y reparaciones , si se hacen en el servicio oficial , tienen precios…",
+      "imagen": "https://i.blogs.es/17924e/mclaren-mantenimientos-01/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
       ]
     },
     {
@@ -286,18 +298,6 @@
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "El BMW X5 de Zeekr es un brutal todocamino que, con un motor turbo de gasolina, ya tiene una versión perfecta para España",
-      "link": "https://www.diariomotor.com/noticia/zeekr-8x-phev/",
-      "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-27T09:00:48Z",
-      "resumen": "Hay una circunstancia que se está dando entre los fabricantes chinos de coches que están desembarcando en España que, cuanto menos, resulta curiosa. Y es que, después de haber hecho del coche eléctrico su principal argumento de venta, son precisamente sus coches híbridos enchufables los que en muchos casos están acabando de darles el empujón comercial que necesitaban en nuestro país. Por esto…",
-      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Zeekr-8X-12-6b2a8a67eb9eb.jpg?class=OG",
-      "menciones": 1,
-      "fuentes": [
-        "Diariomotor (ES)"
       ]
     }
   ]
