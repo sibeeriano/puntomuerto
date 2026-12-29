@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-28T23:22:04Z",
-  "desde": "2026-12-21",
-  "hasta": "2026-12-28",
+  "actualizado": "2026-12-29T00:39:10Z",
+  "desde": "2026-12-22",
+  "hasta": "2026-12-29",
   "destacadas": [
     {
       "titulo": "Chevrolet prepara la nueva S10 para competir con Toyota Hilux: diseño renovado, motor turbodiésel y más tecnología",
@@ -40,6 +40,18 @@
       "fuentes": [
         "Diariomotor (ES)",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "Argentina y México extienden el arancel cero para autos importados: qué modelos incluye",
+      "link": "https://www.iprofesional.com/autos/473568-argentina-y-mexico-extienden-arancel-cero-para-autos-importados-que-modelos-incluye",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-28T23:16:00Z",
+      "resumen": "La prórroga alcanza a unidades que quedaron pendientes de entrega tras el acuerdo de 2025. Qué vehículos serán incluidos en la lista oficial (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632900.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
       ]
     },
     {
@@ -278,18 +290,6 @@
       "resumen": "Con precios similares, un 0 km tope de gama puede quedar frente a un modelo superior. Tres ejemplos del mercado argentino.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Volkswagen-T-Cross-o-Taos.jpg",
       "menciones": 2,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Más de 125 CV y con tecnología avanzada: el nuevo chino que irá por BYD Dolphin",
-      "link": "https://autotest.com.ar/noticias/mas-de-125-cv-y-con-tecnologia-avanzada-el-nuevo-chino-que-ira-por-byd-dolphin/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-28T13:15:16Z",
-      "resumen": "Chery mostró en China las primeras imágenes oficiales del nuevo QQ5 EV, un hatch 100% eléctrica que quedará un escalón por encima del QQ3 EV, conocido en varios mercados de Latinoamérica como Q, y apunta a competir con vehículos urbanos de mayor tamaño, entre ellos el BYD Dolphin. El QQ5 EV retoma una denominación histórica […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/chery-qq5-ev4.jpg",
-      "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
