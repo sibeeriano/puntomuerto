@@ -1,19 +1,32 @@
 {
-  "actualizado": "2026-12-29T02:36:40Z",
+  "actualizado": "2026-12-29T20:46:50Z",
   "desde": "2026-12-22",
   "hasta": "2026-12-29",
   "destacadas": [
     {
-      "titulo": "Chevrolet prepara la nueva S10 para competir con Toyota Hilux: diseño renovado, motor turbodiésel y más tecnología",
-      "link": "https://autotest.com.ar/noticias/chevrolet-prepara-la-nueva-s10-para-competir-con-toyota-hilux-diseno-renovado-motor-turbodiesel-y-mas-tecnologia/",
+      "titulo": "100 CV y seis ruedas: el ATV que deja cortos al Jimny y al Defender en barro y nieve",
+      "link": "https://autotest.com.ar/offroad/100-cv-y-seis-ruedas-el-atv-que-deja-cortos-al-jimny-y-al-defender-en-barro-y-nieve/",
       "fuente": "Autotest",
-      "fecha": "2026-12-28T16:30:33Z",
-      "resumen": "General Motors prepara una S10 basada en la Colorado estadounidense, con producción en São José dos Campos desde enero de 2029. Mantendría el motor 2.8 turbodiésel y sumaría diseño, cabina y seguridad actualizados.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/chevrolet-colorado1.jpg",
-      "menciones": 13,
+      "fecha": "2026-12-29T15:22:29Z",
+      "resumen": "Un 4x4 tradicional apoya el peso en cuatro puntos y, cuando cruza un zanjón o pisa barro blando, puede perder contacto de una rueda y enterrarse.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/100-cv-y-seis-ruedas-el-atv-que-deja-cor-1200x740-1.jpg",
+      "menciones": 2,
       "fuentes": [
         "Autotest",
         "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Volkswagen Camiones y Santander se unen para dar financiación al sector",
+      "link": "https://eleconomista.com.ar/autos/volkswagen-camiones-santander-unen-dar-financiacion-sector-n100908",
+      "fuente": "El Economista",
+      "fecha": "2026-12-29T11:48:00Z",
+      "resumen": "Ambas compañías anunciaron una alianza estratégica que amplía las alternativas de financiación para el transporte en la Argentina. Se ofrecerán planes a tasa 0% para algunos modelos.",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b339fad89d6c__950x512.webp",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "El Economista"
       ]
     },
     {
@@ -43,255 +56,243 @@
       ]
     },
     {
-      "titulo": "Argentina y México extienden el arancel cero para autos importados: qué modelos incluye",
-      "link": "https://www.iprofesional.com/autos/473568-argentina-y-mexico-extienden-arancel-cero-para-autos-importados-que-modelos-incluye",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-28T23:16:00Z",
-      "resumen": "La prórroga alcanza a unidades que quedaron pendientes de entrega tras el acuerdo de 2025. Qué vehículos serán incluidos en la lista oficial (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632900.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Volkswagen ya prueba el futuro ID. Up eléctrico",
-      "link": "https://www.megautos.com/volkswagen-ya-prueba-el-futuro-id-up-electrico/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-28T21:22:53Z",
-      "resumen": "El próximo modelo de entrada a la gama cero emisiones de la marca alemana salió a rodar camuflado y debutará en 2027 con un precio cercano a los 20.000 euros. La entrada Volkswagen ya prueba el futuro ID. Up eléctrico aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/vw-id-up-foto-02.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Volkswagen desembarca en la Costa con novedades en autos y camiones",
-      "link": "https://www.iprofesional.com/autos/473542-volkswagen-desembarca-en-la-costa-con-novedades-en-autos-y-camiones",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-28T20:45:00Z",
-      "resumen": "Tendrá 2 puntos de contacto con los turistas, en Cariló y Mar del Plata, con todos sus vehículos. Exhibirá sus últimos lanzamientos y habrá novedades (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633471.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Más potente que Toyota Hilux: la pick up con 221 CV, tracción 4×4 y hasta 1.130 kg de carga",
-      "link": "https://autotest.com.ar/noticias/mas-potente-que-toyota-hilux-la-pick-up-con-221-cv-traccion-4x4-y-hasta-1-130-kg-de-carga/",
+      "titulo": "Superior a Toyota Corolla: el sedán de Ford con hasta 284 CV y pantalla de 27 pulgadas",
+      "link": "https://autotest.com.ar/noticias/superior-a-toyota-corolla-el-sedan-de-ford-con-hasta-284-cv-y-pantalla-de-27-pulgadas/",
       "fuente": "Autotest",
-      "fecha": "2026-12-28T18:30:55Z",
-      "resumen": "La nueva Maxus T70 irrumpe en el mercado chileno con potencia y capacidades similares a las de la Toyota Hilux, destacándose por su equipamiento y versatilidad.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/10/Pick-up-Maxus-T70-perfil.jpg",
-      "menciones": 1,
+      "fecha": "2026-12-29T19:30:00Z",
+      "resumen": "Ford mantiene vivo al Mondeo/Taurus en China y Medio Oriente con carrocería sedán, casi cinco metros de largo, hasta 284 CV y una pantalla central de 27 pulgadas.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Sedan-Ford-Taurus-perfil.jpg",
+      "menciones": 13,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "China encontró un castigo peor que una multa a quien aparca mal: la 'ventosa de la vergüenza' pegada a la puerta del coche",
-      "link": "https://www.motorpasion.com/otros/china-encontro-castigo-peor-que-multa-a-quien-aparca-mal-ventosa-verguenza-pegada-a-puerta-coche",
+      "titulo": "El Renault 5 de Volkswagen ya está aquí, el nuevo Up de 2027 parecerá un Golf Mk1, pero es el coche barato y alemán que Europa necesita",
+      "link": "https://www.diariomotor.com/noticia/volkswagen-id-up-adelanto-2027/",
+      "fuente": "Diariomotor (ES)",
+      "fecha": "2026-12-29T19:03:55Z",
+      "resumen": "¿Qué hubiera sucedido si Volkswagen, siguiendo los pasos de Renault con el Renault 5, hubiera recuperado la estética del primer Golf para lanzar su coche eléctrico más pequeño y barato? Puede que el resultado no hubiera sido muy diferente del coche que ilustra estas líneas. Y puede que lo más sorprendente sea que, puestos a recuperar el nombre de un coche que ya no se vende, Volkswagen ha decidido…",
+      "imagen": "https://www.diariomotor.com/imagenes/2025/03/volkswagen-id-every1-16-67c85ef0cd718.jpg?class=OG",
+      "menciones": 3,
+      "fuentes": [
+        "Diariomotor (ES)"
+      ]
+    },
+    {
+      "titulo": "Kike Ferrer, mecánico: \"Dentro de 20 años el taller será como ir a una tienda de Apple\"",
+      "link": "https://www.motorpasion.com/revision/kike-ferrer-mecanico-dentro-20-anos-taller-sera-como-ir-a-tienda-apple",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-28T18:30:47Z",
-      "resumen": "Con 371 millones de vehículos en circulación y cada vez menos espacio en las ciudades, China ha dado con una solución de lo más efectiva para los conductores que no respetan los límites de las plazas de aparcamiento: un dispositivo que se adhiere al coche mal aparcado y no se podrá retirar hasta que no se pague la multa correspondiente. Esta especie de “ventosa de la vergüenza”, que se coloca en…",
-      "imagen": "https://i.blogs.es/a1c687/ventosa/1024_2000.jpeg",
+      "fecha": "2026-12-29T19:00:51Z",
+      "resumen": "El coche eléctrico va ganando terreno , aunque no al mismo ritmo en todas partes. Mientras España avanza con más calma, Noruega juega ya en otra liga de media. Allí, el 97,6% de los turismos nuevos matriculados allí son eléctricos, y los modelos de combustión son casi una rareza en los concesionarios. Con ese panorama, cabe preguntarse cuánto le queda a la clásica imagen del mecánico con las manos…",
+      "imagen": "https://i.blogs.es/b90fc0/kike-taller-bmw/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "BYD desafía a Tesla: conducción asistida gratis de por vida para tres millones de autos",
-      "link": "https://www.megautos.com/byd-conduccion-asistida-gratis-rival-tesla-fsd/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-28T17:35:39Z",
-      "resumen": "La automotriz china incorpora nuevas funciones de conducción asistida en ciudad sin costo adicional ni suscripción. La novedad llega pocas semanas después del anuncio del desembarco del FSD de Tesla en Argentina. La entrada BYD desafía a Tesla: conducción asistida gratis de por vida para tres millones de autos aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2025/10/BYD-Dolphin-Mini-05.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Desde 11.000 dólares: el nuevo SUV de Nissan con hasta 161 CV, seis airbags y 518 litros de baúl",
-      "link": "https://autotest.com.ar/noticias/desde-11-000-dolares-el-nuevo-suv-de-nissan-con-hasta-161-cv-seis-airbags-y-518-litros-de-baul/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-28T17:30:45Z",
-      "resumen": "Nissan prepara el Tekton, un SUV chico para mercados emergentes con plataforma CMF-B, motores turbo, hasta 518 litros de baúl y seis airbags de serie. Se fabricará en India, tendrá versiones de hasta 161 CV y buscará competir por precio contra modelos compactos familiares.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/07/Nuevo-Nissan-Tekton-perfil.jpg",
-      "menciones": 11,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Compró un camión de bomberos por menos de 6.000 euros, lo camperizó y ahora lo alquila para pagarlo: tiene terraza con césped en el techo, barra de bar y suelo radiante",
-      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/compro-camion-bomberos-6-000-euros-camperizo-ahora-alquila-para-pagarlo-tiene-terraza-cesped-techo-barra-bar-suelo-radiante",
+      "titulo": "No tenía enchufe en casa y siembre hizo cargas rápidas. Con 320.000 km la batería sólo se degradó un 12%",
+      "link": "https://www.motorpasion.com/tesla/no-tenia-enchufe-casa-siembre-hizo-cargas-rapidas-320-000-km-bateria-solo-se-degrado-12",
       "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-28T17:00:47Z",
-      "resumen": "Que el mundo camper está de moda es una obviedad; los hay que camperizan una furgoneta de reparto, una ambulancia, una furgoneta al uso… Pero, ¿ un camión de bomberos ? Es probablemente una de las ideas más raras que se puedan imaginar. Pues fue la idea de Daniel North cuando, en diciembre de 2020, se compró un camión de bomberos alemán de 1988 por unas 5.000 libras, algo menos de 6.000 euros al…",
-      "imagen": "https://i.blogs.es/3e1cc7/helga/1024_2000.jpeg",
+      "fecha": "2026-12-29T18:30:52Z",
+      "resumen": "No hay nada que hacer. Se pueden cuidar todo lo que uno quiera, pero al final las baterías se acaban degradando. Con las sucesivas cargas y descargas van perdiendo capacidad de almacenar energía. Ya sea en un smartphone o en el coche eléctrico , ocurrirá de todos modos. Se dice que para preservar la batería de un coche eléctrico hay que evitar las recargas rápidas en corriente continua CC (o DC,…",
+      "imagen": "https://i.blogs.es/d6a3f6/tesla-model-3-performance-2022/1024_2000.jpeg",
       "menciones": 1,
       "fuentes": [
         "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "A partir de 2028, España cambia las normas: la nueva tarjeta europea permitirá aparcar en plazas reservadas en toda la UE y estacionar gratis en las ZBE",
-      "link": "https://www.motorpasion.com/seguridad/a-partir-2028-espana-cambia-normas-nueva-tarjeta-europea-permitira-aparcar-plazas-reservadas-toda-ue-estacionar-gratis-zbe",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-28T16:17:00Z",
-      "resumen": "Aparcar el coche en cualquier plaza reservada para personas con discapacidad en cualquier país de la UE. Y también poder circular libremente en cualquier ZBE española, así como estacionar gratis en su interior. Son los dos beneficios de la nueva Tarjeta Europea de Estacionamiento para personas con discapacidad que acaba de aprobarse en España. España es el primer país de la UE en transponer la…",
-      "imagen": "https://i.blogs.es/6805e0/tarjeta-europea-de-estacionamiento-para-personas-con-discapacidad/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "\"Las automotrices estadounidenses no son competitivas a nivel global\"",
-      "link": "https://eleconomista.com.ar/autos/las-automotrices-estadounidenses-son-competitivas-nivel-global-n100890",
-      "fuente": "El Economista",
-      "fecha": "2026-12-28T16:14:00Z",
-      "resumen": "Stella Li, Vice-presidenta ejecutiva de BYD, quien vivió en California varios años, opinó que \"EE.UU. debería dar la bienvenida a BYD y luego invitarnos a invertir\".",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b32882f35162__950x512.webp",
-      "menciones": 1,
-      "fuentes": [
-        "El Economista"
-      ]
-    },
-    {
-      "titulo": "350 CV, V8 4.2 y cuatro puertas: el prototipo Porsche que iba a superar al Mercedes 500E y BMW M5",
-      "link": "https://autotest.com.ar/noticias/350-cv-v8-4-2-y-cuatro-puertas-el-prototipo-porsche-que-iba-a-superar-al-mercedes-500e-y-bmw-m5/",
+      "titulo": "La versión más barata del SUV de Renault: diseño coupé, motor turbo de 140 CV y seis airbags",
+      "link": "https://autotest.com.ar/noticias/la-version-mas-barata-del-suv-de-renault-diseno-coupe-motor-turbo-de-140-cv-y-seis-airbags/",
       "fuente": "Autotest",
-      "fecha": "2026-12-28T15:49:22Z",
-      "resumen": "Imaginá el contexto: fines de los 80, con las ventas de los modelos clásicos en caída y una recesión global que en 1991-1992 contrajo la demanda de autos de lujo.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/350-cv-v8-4-2-y-cuatro-puertas-el-protot-1200x740-1.jpg",
+      "fecha": "2026-12-29T18:30:41Z",
+      "resumen": "Renault lanzó el Arkana Evolution en Colombia, combinado un motor híbrido 1.3 turbo de 140 CV con tecnología avanzada a un precio accesible.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Arkana-Evolution-teaser.jpg",
+      "menciones": 4,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "El Diablo GT más extremo: 575 CV de V12 aspirado y 20 años juntando polvo en un garaje",
+      "link": "https://autotest.com.ar/noticias/el-diablo-gt-mas-extremo-575-cv-de-v12-aspirado-y-20-anos-juntando-polvo-en-un-garaje/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T18:19:22Z",
+      "resumen": "Tocar mal un hallazgo así puede arruinarlo: cada decisión mecánica, desde una limpieza agresiva hasta una puesta en marcha sin controlar el circuito de combustible, puede restar miles de dólares.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-diablo-gt-m-s-extremo-575-cv-de-v12-a-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Del Hilux V8 de 400 CV al prototipo Ultimate: por qué el auto de Alonso ya no corre el Dakar",
-      "link": "https://autotest.com.ar/carreras/del-hilux-v8-de-400-cv-al-prototipo-ultimate-por-que-el-auto-de-alonso-ya-no-corre-el-dakar/",
+      "titulo": "Volkswagen Bora: el sedán que sigue vivo, creció al tamaño de un Passat y ahora tiene 160 CV",
+      "link": "https://autotest.com.ar/noticias/volkswagen-bora-el-sedan-que-sigue-vivo-crecio-al-tamano-de-un-passat-y-ahora-tiene-160-cv/",
       "fuente": "Autotest",
-      "fecha": "2026-12-28T15:48:22Z",
-      "resumen": "El asturiano no ganó etapas, pero logró al menos un podio de etapa y completó la competencia a 4 horas 42 minutos del ganador Carlos Sainz, con un vuelco en la segunda semana que lo alejó de los puestos de adelante.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/del-hilux-v8-de-400-cv-al-prototipo-ulti-1200x740-1.jpg",
+      "fecha": "2026-12-29T17:57:33Z",
+      "resumen": "El nombre Bora sigue vigente en Kazajistán con base china, motor 1.5 TSI, caja DSG y un equipamiento muy distinto al que conocimos.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/volkswagen-bora-nuevo3.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "765 HP en un SUV BYD: así quiere que cargar deje de ser una espera",
-      "link": "https://autotest.com.ar/noticias/765-hp-en-un-suv-byd-asi-quiere-que-cargar-deje-de-ser-una-espera/",
+      "titulo": "Volkswagen renovó su SUV más accesible: motor turbo y caja automática de 8 marchas",
+      "link": "https://autotest.com.ar/noticias/volkswagen-renovo-su-suv-mas-accesible-motor-turbo-y-caja-automatica-de-8-marchas/",
       "fuente": "Autotest",
-      "fecha": "2026-12-28T15:39:22Z",
-      "resumen": "En un mercado donde la oferta de eléctricos chinos crece rápido pero la infraestructura todavía despierta dudas, un SUV que acorta la espera al mínimo cambia los términos de la discusión.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/765-hp-en-un-suv-byd-as-quiere-que-carga-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Chery presentó el nuevo Arrizo 7: ¿llegará a la Argentina?",
-      "link": "https://www.megautos.com/chery-arrizo-7/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-28T15:24:29Z",
-      "resumen": "El nuevo sedán mediano de la marca china cuenta con un motor turbo de 156 CV y caja automática. Se posiciona por debajo del Arrizo 8 que conocemos en Argentina y en China cuesta desde US$ 10.460. La entrada Chery presentó el nuevo Arrizo 7: ¿llegará a la Argentina? aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/chery-arrizo-1.webp",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
-      ]
-    },
-    {
-      "titulo": "Motor 1.8, 132 CV y caja automática: el sedán con distancia entre ejes extendida que bajó de precio",
-      "link": "https://autotest.com.ar/noticias/motor-1-8-132-cv-y-caja-automatica-el-sedan-con-distancia-entre-ejes-extendida-que-bajo-de-precio/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-28T15:00:09Z",
-      "resumen": "AvtoVAZ actualizó el Lada Aura con motor 1.8 de 132 CV, más equipamiento y una rebaja fuerte en sus dos versiones.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Lada-Aura-Sedan-3.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Cuba tiene tanques, cazas y misiles para responder a Estados Unidos: el problema es que son reliquias de la Guerra Fría",
-      "link": "https://www.motorpasion.com/seguridad/ejercito-cuba-frente-a-estados-unidos-10-cazas-blindados-misiles-antiaereos-sovieticos-recambios-gasolina",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-28T15:00:00Z",
-      "resumen": "Donald Trump ha anunciado que Estados Unidos ha lanzado un “ataque de precisión contra Cuba para neutralizar su programa ofensivo de drones y misiles”. El mandatario ha afirmado que estas armas formaban parte de un rearme cubano y que podrían haber supuesto una amenaza para Estados Unidos, sus buques, sus rutas marítimas y sus aeronaves. Trump también ha advertido de que Washington respondería con…",
-      "imagen": "https://i.blogs.es/292940/mig-21-cubano/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "100.000 y más: la pick up rival de Fiat Toro con más de 200 CV que batió un récord",
-      "link": "https://autotest.com.ar/noticias/100-000-y-mas-la-pick-up-rival-de-fiat-toro-con-mas-de-200-cv-que-batio-un-record/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-28T14:00:50Z",
-      "resumen": "RAM alcanzó las 100.000 unidades de la Rampage producidas en el Polo Automotivo Stellantis de Goiana, en Pernambuco, y sumó otra cifra fuerte para la primera pick up desarrollada y fabricada fuera de América del Norte. El modelo, rival de Fiat Toro y Chevrolet Montana, entre otros, nació para competir entre las intermedias premium en […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/RAM-Rampage.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "EEUU ha atacado Cuba y tiene algo que interesa a Washington: millones de toneladas de níquel y cobalto para baterías coches eléctricos",
-      "link": "https://www.motorpasion.com/coches-electricos/eeuu-ha-atacado-cuba-tiene-algo-que-interesa-a-washington-millones-toneladas-niquel-cobalto-para-baterias-coches-electricos",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-28T13:51:00Z",
-      "resumen": "EEUU ha atacado Cuba : hoy hacia las 8:00 (hora peninsular española), varios cazas F-35 bombardearon las instalaciones militares del puerto de La Habana. El ataque desde Washington se ha justificado oficialmente por motivos de seguridad nacional: un programa cubano de drones y misiles . Pero cabe preguntarse si detrás de este ataque puede haber también un interés económico: bajo el suelo de Cuba…",
-      "imagen": "https://i.blogs.es/3b9fe3/cuba-cobalto-niquel/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "El BMW M3 totalmente eléctrico le sacó el récord de vuelta al M4 GT4 de carreras en Paul Ricard",
-      "link": "https://autotest.com.ar/noticias/el-bmw-m3-totalmente-electrico-le-saco-el-record-de-vuelta-al-m4-gt4-de-carreras-en-paul-ricard/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-28T13:39:17Z",
-      "resumen": "El M4 GT4 equipa un motor 3.0 biturbo de cerca de 430 caballos y tiene un peso de competición aproximado de 1.400 kilos.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-bmw-m3-totalmente-el-ctrico-le-sac-el-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Brasil endurece la importación de autopartes: exigirá inversión y \"calificar\" con un puntaje mínimo",
-      "link": "https://eleconomista.com.ar/autos/brasil-endurece-importacion-autopartes-exigira-inversion-calificar-puntaje-minimo-n100875",
-      "fuente": "El Economista",
-      "fecha": "2026-12-28T13:20:00Z",
-      "resumen": "Mediante una Ordenanza publicada en vísperas de Navidad, el Gobierno de Lula da Silva estableció que ya no bastará con demostrar la falta de producción local para acceder a beneficios impositivos. A partir del 1 enero, cada solicitud será calificada según su aporte tecnológico e industrial. ¿Cómo podría afectar a la industria argentina?",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b326226242a4__950x512.webp",
-      "menciones": 1,
-      "fuentes": [
-        "El Economista"
-      ]
-    },
-    {
-      "titulo": "¿Un 0 km chico full o uno mediano base? Qué conviene comprar por casi el mismo precio",
-      "link": "https://autotest.com.ar/comparativos/un-0-km-chico-full-o-uno-mediano-base-que-conviene-comprar-por-casi-el-mismo-precio/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-28T13:17:24Z",
-      "resumen": "Con precios similares, un 0 km tope de gama puede quedar frente a un modelo superior. Tres ejemplos del mercado argentino.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/09/Volkswagen-T-Cross-o-Taos.jpg",
+      "fecha": "2026-12-29T17:30:10Z",
+      "resumen": "Volkswagen actualizó el Taigun 2027 con motor 1.0 TSI de 114 HP, pantalla de 10 pulgadas, seis airbags y una nueva caja automática Tiptronic de ocho velocidades.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Volkswagen-Taigun-2027-teaser.jpg",
       "menciones": 2,
       "fuentes": [
         "Autotest"
+      ]
+    },
+    {
+      "titulo": "Toyota Corolla Cross, Volkswagen Taos y Ford Territory: cuál SUV gasta menos en ruta y ciudad",
+      "link": "https://autotest.com.ar/comparativos/toyota-corolla-cross-volkswagen-taos-y-ford-territory-cual-suv-gasta-menos-en-ruta-y-ciudad/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T17:23:31Z",
+      "resumen": "Medimos los consumos de los tres SUV medianos más vendidos. Corolla Cross rinde mejor a 100 km/h y Taos se impone a 130 km/h.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Toyota-Corolla-Cross-vs-Ford-Territory-vs-Volkswagen-Taos.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Alpina B6 3.5: el E30 de 254 CV y seis cilindros que hoy vale más de 200.000 euros",
+      "link": "https://autotest.com.ar/noticias/alpina-b6-3-5-el-e30-de-254-cv-y-seis-cilindros-que-hoy-vale-mas-de-200-000-euros/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T17:19:18Z",
+      "resumen": "Ese valor depende de tres factores: autenticidad, estado y documentación.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/alpina-b6-3-5-el-e30-de-254-cv-y-seis-ci-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Nissan evalúa un Fairlady Z retro con 400 hp, V6 biturbo y caja manual de 6 marchas",
+      "link": "https://autotest.com.ar/noticias/nissan-evalua-un-fairlady-z-retro-con-400-hp-v6-biturbo-y-caja-manual-de-6-marchas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:22:29Z",
+      "resumen": "En el mercado japonés, el Z se posiciona como una alternativa a deportivos europeos de mayor precio, con una potencia similar y una puesta a punto más elástica para el uso diario.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-eval-a-un-fairlady-z-retro-con-40-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Hasta 55 millones: cuáles son las pick ups medianas doble cabina más baratas",
+      "link": "https://autotest.com.ar/noticias/hasta-55-millones-cuales-son-las-pick-ups-medianas-doble-cabina-mas-baratas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:22:05Z",
+      "resumen": "El segmento de las pick ups medianas atraviesa una etapa de cambios en el mercado argentino. A las tradicionales Toyota Hilux, Ford Ranger y Volkswagen Amarok se sumaron diferentes alternativas de origen chino que buscan ganar terreno mediante una estrategia de precios competitivos. En este relevamiento seleccionamos la versión doble cabina más económica de cada […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Pick-Ups-Mas-Baratas.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Fiat Koala 2027: 113 CV, 320 km y el eléctrico barato que comparte plataforma con la ë-C3",
+      "link": "https://autotest.com.ar/noticias/fiat-koala-2027-113-cv-320-km-y-el-electrico-barato-que-comparte-plataforma-con-la-e-c3/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:19:29Z",
+      "resumen": "Como referencia, la ë-C3 y la Grande Panda hoy se venden en varios mercados europeos con precios de arranque entre 23.000 y 25.000 euros.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/fiat-koala-2027-113-cv-320-km-y-el-el-ct-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "El 911 «hacedor de viudas» vuelve con 580 CV: Porsche evalúa un 930 tributo sobre base 992",
+      "link": "https://autotest.com.ar/noticias/el-911-hacedor-de-viudas-vuelve-con-580-cv-porsche-evalua-un-930-tributo-sobre-base-992/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:19:06Z",
+      "resumen": "La producción se extendió por 14 años con decenas de miles de unidades, e incluyó variantes como el Turbo SE y el Slantnose de morro inclinado.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-911-hacedor-de-viudas-vuelve-con-580-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Ford F-Series: 34 millones de unidades y 50 años seguidos como la pickup más vendida",
+      "link": "https://autotest.com.ar/noticias/ford-f-series-34-millones-de-unidades-y-50-anos-seguidos-como-la-pickup-mas-vendida/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:17:29Z",
+      "resumen": "Los motores originales eran nafteros de válvulas laterales, conocidos como flathead: seis cilindros en línea y V8, con potencias de 95 a 155 caballos y torques de 145 a 284 lb-ft, equivalentes a 197 y 385 Nm.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ford-f-series-34-millones-de-unidades-y-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Ferrari patenta su hypercar más radical: el sucesor del LaFerrari de 963 CV que viene a pelearle el trono al AMG One",
+      "link": "https://autotest.com.ar/noticias/ferrari-patenta-su-hypercar-mas-radical-el-sucesor-del-laferrari-de-963-cv-que-viene-a-pelearle-el-trono-al-amg-one/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:14:29Z",
+      "resumen": "En este caso, la documentación fue presentada ante organismos europeos, el camino habitual para Ferrari con sus esquemas aerodinámicos, monocascos y componentes de carrocería.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ferrari-patenta-su-hypercar-m-s-radical-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Chevrolet mata al Blazer EV: el Equinox EV lo superó por solo 478 unidades",
+      "link": "https://autotest.com.ar/noticias/chevrolet-mata-al-blazer-ev-el-equinox-ev-lo-supero-por-solo-478-unidades/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:11:29Z",
+      "resumen": "La plataforma Ultium sigue viva en otros modelos: el Honda Prologue y el Acura ZDX, que comparten la base técnica y lograron buena tracción comercial en Estados Unidos.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/chevrolet-mata-al-blazer-ev-el-equinox-e-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Mercedes quiere un solo cliente en F1: McLaren, Williams y Alpine pelean por los motores alemanes",
+      "link": "https://autotest.com.ar/carreras/mercedes-quiere-un-solo-cliente-en-f1-mclaren-williams-y-alpine-pelean-por-los-motores-alemanes/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:09:29Z",
+      "resumen": "Todo eso obliga a los fabricantes a rediseñar la unidad de potencia completa: motor, turbo, MGU-K, batería y electrónica.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/mercedes-quiere-un-solo-cliente-en-f1-mc-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Ford ya exhibe su nueva pick up en Cariló: diseño off-road, motor turbo con más de 270 CV y tracción 4×4",
+      "link": "https://autotest.com.ar/noticias/ford-ya-exhibe-su-nueva-pick-up-en-carilo-diseno-off-road-motor-turbo-con-mas-de-270-cv-y-traccion-4x4/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-29T15:00:04Z",
+      "resumen": "La nueva Ford Ranger Tremor llegará a Brasil desde General Pacheco a comienzos de 2027, con motor 2.3 turbo EcoBoost flex, caja automática de diez marchas, tracción 4x4 y una configuración pensada para uso off-road.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Ranger-Tremor-trompa.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Interceptado y multado con 4.000 euros un autobús pirata que transportaba ilegalmente 20 pasajeros de Almería a Málaga",
+      "link": "https://www.motorpasion.com/seguridad/policia-local-intercepta-aeropuerto-malaga-autobus-pirata-itv-que-transportaba-20-pasajeros-roquetas-mar",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-29T15:00:00Z",
+      "resumen": "Un autobús pirata, sin ITV y trasladando más de 20 pasajeros , ha sido interceptado en el aeropuerto de Málaga-Costa del Sol por agentes de la Policía Local. Es el último capítulo en una operación que lleva activa activa todo este año para combatir el intrusismo en el sector del taxi, VTC y del transporte público en general. No son los primeros denunciados por este motivo: en noviembre…",
+      "imagen": "https://i.blogs.es/e2b777/autobus-pirata-malaga-roquetas-mar/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
       ]
     }
   ]
