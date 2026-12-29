@@ -1,21 +1,5 @@
 [
   {
-    "titulo": "Kike Ferrer, mecánico: \"Dentro de 20 años el taller será como ir a una tienda de Apple\"",
-    "link": "https://www.motorpasion.com/revision/kike-ferrer-mecanico-dentro-20-anos-taller-sera-como-ir-a-tienda-apple",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T19:00:51Z",
-    "resumen": "El coche eléctrico va ganando terreno , aunque no al mismo ritmo en todas partes. Mientras España avanza con más calma, Noruega juega ya en otra liga de media. Allí, el 97,6% de los turismos nuevos matriculados allí son eléctricos, y los modelos de combustión son casi una rareza en los concesionarios. Con ese panorama, cabe preguntarse cuánto le queda a la clásica imagen del mecánico con las manos…",
-    "imagen": "https://i.blogs.es/b90fc0/kike-taller-bmw/1024_2000.jpeg"
-  },
-  {
-    "titulo": "No tenía enchufe en casa y siembre hizo cargas rápidas. Con 320.000 km la batería sólo se degradó un 12%",
-    "link": "https://www.motorpasion.com/tesla/no-tenia-enchufe-casa-siembre-hizo-cargas-rapidas-320-000-km-bateria-solo-se-degrado-12",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T18:30:52Z",
-    "resumen": "No hay nada que hacer. Se pueden cuidar todo lo que uno quiera, pero al final las baterías se acaban degradando. Con las sucesivas cargas y descargas van perdiendo capacidad de almacenar energía. Ya sea en un smartphone o en el coche eléctrico , ocurrirá de todos modos. Se dice que para preservar la batería de un coche eléctrico hay que evitar las recargas rápidas en corriente continua CC (o DC,…",
-    "imagen": "https://i.blogs.es/d6a3f6/tesla-model-3-performance-2022/1024_2000.jpeg"
-  },
-  {
     "titulo": "Superior a Toyota Corolla: el sedán de Ford con hasta 284 CV y pantalla de 27 pulgadas",
     "link": "https://autotest.com.ar/noticias/superior-a-toyota-corolla-el-sedan-de-ford-con-hasta-284-cv-y-pantalla-de-27-pulgadas/",
     "fuente": "Autotest",
@@ -30,6 +14,30 @@
     "fecha": "2026-12-29T19:03:55Z",
     "resumen": "¿Qué hubiera sucedido si Volkswagen, siguiendo los pasos de Renault con el Renault 5, hubiera recuperado la estética del primer Golf para lanzar su coche eléctrico más pequeño y barato? Puede que el resultado no hubiera sido muy diferente del coche que ilustra estas líneas. Y puede que lo más sorprendente sea que, puestos a recuperar el nombre de un coche que ya no se vende, Volkswagen ha decidido…",
     "imagen": "https://www.diariomotor.com/imagenes/2025/03/volkswagen-id-every1-16-67c85ef0cd718.jpg?class=OG"
+  },
+  {
+    "titulo": "Kike Ferrer, mecánico: \"Dentro de 20 años el taller será como ir a una tienda de Apple\"",
+    "link": "https://www.motorpasion.com/revision/kike-ferrer-mecanico-dentro-20-anos-taller-sera-como-ir-a-tienda-apple",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-29T19:00:51Z",
+    "resumen": "El coche eléctrico va ganando terreno , aunque no al mismo ritmo en todas partes. Mientras España avanza con más calma, Noruega juega ya en otra liga de media. Allí, el 97,6% de los turismos nuevos matriculados allí son eléctricos, y los modelos de combustión son casi una rareza en los concesionarios. Con ese panorama, cabe preguntarse cuánto le queda a la clásica imagen del mecánico con las manos…",
+    "imagen": "https://i.blogs.es/b90fc0/kike-taller-bmw/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Plan Canje en China: pagarán hasta US$ 3.100 por pasar de un auto viejo a un eléctrico",
+    "link": "https://eleconomista.com.ar/autos/plan-canje-china-pagaran-us-3100-pasar-auto-viejo-electrico-n100948",
+    "fuente": "El Economista",
+    "fecha": "2026-12-29T21:50:00Z",
+    "resumen": "El Gobierno anunció este martes que destinará fondos de bonos soberanos a ultra largo plazo para sostener la demanda interna y acelerar el recambio hacia vehículos de nuevas energías. El impacto en los precios, el reciclaje de baterías y la presión exportadora que preocupa a las terminales occidentales.",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b342b52a6a5f__950x512.webp"
+  },
+  {
+    "titulo": "No tenía enchufe en casa y siembre hizo cargas rápidas. Con 320.000 km la batería sólo se degradó un 12%",
+    "link": "https://www.motorpasion.com/tesla/no-tenia-enchufe-casa-siembre-hizo-cargas-rapidas-320-000-km-bateria-solo-se-degrado-12",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-29T18:30:52Z",
+    "resumen": "No hay nada que hacer. Se pueden cuidar todo lo que uno quiera, pero al final las baterías se acaban degradando. Con las sucesivas cargas y descargas van perdiendo capacidad de almacenar energía. Ya sea en un smartphone o en el coche eléctrico , ocurrirá de todos modos. Se dice que para preservar la batería de un coche eléctrico hay que evitar las recargas rápidas en corriente continua CC (o DC,…",
+    "imagen": "https://i.blogs.es/d6a3f6/tesla-model-3-performance-2022/1024_2000.jpeg"
   },
   {
     "titulo": "La versión más barata del SUV de Renault: diseño coupé, motor turbo de 140 CV y seis airbags",
@@ -78,14 +86,6 @@
     "fecha": "2026-12-29T17:19:18Z",
     "resumen": "Ese valor depende de tres factores: autenticidad, estado y documentación.",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/alpina-b6-3-5-el-e30-de-254-cv-y-seis-ci-1200x740-1.jpg"
-  },
-  {
-    "titulo": "Interceptado y multado con 4.000 euros un autobús pirata que transportaba ilegalmente 20 pasajeros de Almería a Málaga",
-    "link": "https://www.motorpasion.com/seguridad/policia-local-intercepta-aeropuerto-malaga-autobus-pirata-itv-que-transportaba-20-pasajeros-roquetas-mar",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T15:00:00Z",
-    "resumen": "Un autobús pirata, sin ITV y trasladando más de 20 pasajeros , ha sido interceptado en el aeropuerto de Málaga-Costa del Sol por agentes de la Policía Local. Es el último capítulo en una operación que lleva activa activa todo este año para combatir el intrusismo en el sector del taxi, VTC y del transporte público en general. No son los primeros denunciados por este motivo: en noviembre…",
-    "imagen": "https://i.blogs.es/e2b777/autobus-pirata-malaga-roquetas-mar/1024_2000.jpeg"
   },
   {
     "titulo": "Más chico que Duster: el nuevo SUV de Renault que llegaría en 2027 con motor turbo y base de Kardian",
@@ -176,6 +176,14 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Ranger-Tremor-trompa.jpg"
   },
   {
+    "titulo": "Interceptado y multado con 4.000 euros un autobús pirata que transportaba ilegalmente 20 pasajeros de Almería a Málaga",
+    "link": "https://www.motorpasion.com/seguridad/policia-local-intercepta-aeropuerto-malaga-autobus-pirata-itv-que-transportaba-20-pasajeros-roquetas-mar",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-29T15:00:00Z",
+    "resumen": "Un autobús pirata, sin ITV y trasladando más de 20 pasajeros , ha sido interceptado en el aeropuerto de Málaga-Costa del Sol por agentes de la Policía Local. Es el último capítulo en una operación que lleva activa activa todo este año para combatir el intrusismo en el sector del taxi, VTC y del transporte público en general. No son los primeros denunciados por este motivo: en noviembre…",
+    "imagen": "https://i.blogs.es/e2b777/autobus-pirata-malaga-roquetas-mar/1024_2000.jpeg"
+  },
+  {
     "titulo": "Nissan anticipó la llegada del nuevo Versa: diseño renovado y más tecnología",
     "link": "https://autotest.com.ar/noticias/nissan-anticipo-la-llegada-del-nuevo-versa-diseno-renovado-y-mas-tecnologia/",
     "fuente": "Autotest",
@@ -192,12 +200,28 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Frontier-PRO-PHEV-3.jpg"
   },
   {
+    "titulo": "De vender autos a gestionar flotas: el giro de Car One",
+    "link": "https://eleconomista.com.ar/autos/de-vender-autos-gestionar-flotas-giro-car-one-n100921",
+    "fuente": "El Economista",
+    "fecha": "2026-12-29T14:29:00Z",
+    "resumen": "La compañía presenta su nueva unidad de negocios corporativa que apunta a la movilidad empresarial. Reúne 15 marcas, servicios especializados y cobertura nacional.",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b33c50d6b75a__950x512.webp"
+  },
+  {
     "titulo": "Toyota acelera con baterías sólidas: 1.000 km de autonomía y carga en 10 minutos para 2027-2028",
     "link": "https://autotest.com.ar/noticias/toyota-acelera-con-baterias-solidas-1-000-km-de-autonomia-y-carga-en-10-minutos-para-2027-2028/",
     "fuente": "Autotest",
     "fecha": "2026-12-29T14:24:25Z",
     "resumen": "Los datos fríos muestran que la tecnología está más cerca que nunca, pero la historia reciente enseña que el entusiasmo no alcanza: en electrificación, los plazos anunciados suelen correrse.",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/toyota-acelera-con-bater-as-s-lidas-1-00-1200x740-1.jpg"
+  },
+  {
+    "titulo": "Nissan exhibe en Cariló la nueva Frontier híbrida enchufable",
+    "link": "https://www.iprofesional.com/autos/473629-nissan-exhibe-en-carilo-la-nueva-frontier-hibrida-enchufable",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-29T14:21:00Z",
+    "resumen": "Junto a grupo Simpa, representante de la marca, se desplegó un stand con todas las novedades para remarcar la continuidad en Argentina (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/615122.jpg"
   },
   {
     "titulo": "Volkswagen confirma el regreso del Up!: ahora será 100% eléctrico",
@@ -216,14 +240,6 @@
     "imagen": "https://www.diariomotor.com/imagenes/2026/05/MITT-ADV-125_4-6a0fffe1605d7.jpg?class=OG"
   },
   {
-    "titulo": "Juan Antonio, camionero autónomo de 61 años: \"Hoy en día es una esclavitud. No nos estamos respetando\"",
-    "link": "https://www.motorpasion.com/furgonetas-y-caravanas/juan-camionero-61-anos-me-levanto-a-5-00-manana-termino-a-6-00-tarde-12-horitas-trabajo",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T13:00:00Z",
-    "resumen": "Juan Antonio Trujillo lleva más de tres décadas trabajando como camionero : ha sido chófer asalariado y ahora es autónomo. Como otros profesionales del transporte , cuenta en una entrevista la dura realidad hoy de este trabajo: horas y horas al volante, madrugones según dicte el cliente... de cómo la profesión se ha vuelto más exigente y precaria en los últimos años. Miembro de la Plataforma…",
-    "imagen": "https://i.blogs.es/aeec9a/juan-antonio-camionero-entrevista/1024_2000.jpeg"
-  },
-  {
     "titulo": "Así sería la nueva Fiat Toro 2029 con más de 200 CV, base de Argo y diseño mejorado",
     "link": "https://autotest.com.ar/noticias/asi-seria-la-nueva-fiat-toro-2029-con-mas-de-200-cv-base-de-argo-y-diseno-mejorado/",
     "fuente": "Autotest",
@@ -238,6 +254,14 @@
     "fecha": "2026-12-29T13:30:47Z",
     "resumen": "Chery lanzó en China el nuevo Arrizo 7, un sedán mediano con motor 1.5 turbo de 156 CV, caja automática de doble embrague y precios promocionales desde US$ 10.460.",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Sedan-Chery-Arrizo-7-teaser-1.jpg"
+  },
+  {
+    "titulo": "VTV 2027: cuánto cuesta en CABA y Provincia y qué cambios hay en los requisitos",
+    "link": "https://www.iprofesional.com/autos/473511-vtv-2027-cuanto-cuesta-en-caba-y-gba-y-cuando-vence-segun-la-patente",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-29T13:28:00Z",
+    "resumen": "En 2027, los conductores deberán tener en cuenta los precios, el calendario de vencimientos y los requisitos de la VTV, que varían entre CABA y PBA (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/03/613150.jpg"
   },
   {
     "titulo": "La Fiat más vendida: 2599 matriculaciones y 34.9% de cuota del segmento",
@@ -264,12 +288,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Audi-Q3-08.jpg"
   },
   {
-    "titulo": "\"Espero que tengan un poco de corazón\": la petición de ayuda de Brigitte tras el robo de su 2CV",
-    "link": "https://www.motorpasion.com/clasicos/espero-que-tengan-poco-corazon-peticion-ayuda-brigitte-robo-su-2cv",
+    "titulo": "Juan Antonio, camionero autónomo de 61 años: \"Hoy en día es una esclavitud. No nos estamos respetando\"",
+    "link": "https://www.motorpasion.com/furgonetas-y-caravanas/juan-camionero-61-anos-me-levanto-a-5-00-manana-termino-a-6-00-tarde-12-horitas-trabajo",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T12:00:49Z",
-    "resumen": "En Guémené-Penfao, un pueblo al sur de Bretaña, una vecina ha perdido mucho más que un coche . En la noche del 16 al 17 de diciembre le robaron el Citroën 2 CV a Brigitte. Desde entonces, no deja de pedir ayuda, sobre todo en las redes sociales, con la esperanza de volver a verlo . Para Brigitte, ese 2 CV era más que un coche o un medio de transporte, era un recuerdo familiar con un elevado valor…",
-    "imagen": "https://i.blogs.es/dfa5e9/citroen-2-cv/1024_2000.jpeg"
+    "fecha": "2026-12-29T13:00:00Z",
+    "resumen": "Juan Antonio Trujillo lleva más de tres décadas trabajando como camionero : ha sido chófer asalariado y ahora es autónomo. Como otros profesionales del transporte , cuenta en una entrevista la dura realidad hoy de este trabajo: horas y horas al volante, madrugones según dicte el cliente... de cómo la profesión se ha vuelto más exigente y precaria en los últimos años. Miembro de la Plataforma…",
+    "imagen": "https://i.blogs.es/aeec9a/juan-antonio-camionero-entrevista/1024_2000.jpeg"
   },
   {
     "titulo": "Menos de 15.000 dólares: el SUV de Toyota que se renovó con diseño robusto y más equipamiento",
@@ -288,12 +312,12 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Audi-Q3-01.jpg"
   },
   {
-    "titulo": "Tres pueblos de Badajoz pidieron a Italia que arreglara una carretera porque la hicieron los romanos. Un millonario les ha mandado 1.000 euros",
-    "link": "https://www.motorpasion.com/industria/tres-pueblos-badajoz-pidieron-a-meloni-que-arreglara-su-carretera-respuesta-ha-llegado-1-000-euros-italia",
+    "titulo": "\"Espero que tengan un poco de corazón\": la petición de ayuda de Brigitte tras el robo de su 2CV",
+    "link": "https://www.motorpasion.com/clasicos/espero-que-tengan-poco-corazon-peticion-ayuda-brigitte-robo-su-2cv",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T11:00:50Z",
-    "resumen": "Los habitantes de Valdelacalzada, Puebla de la Calzada y Torremayor querían que alguien escuchara sus quejas sobre una carretera plagada de socavones y peligrosa para quienes circulan por ella. Pidieron ayuda a las autoridades locales y autonómicas, sin éxito. Pidieron incluso ayuda a Italia . Y ha funcionado. La respuesta ha llegado desde el otro lado del Mediterráneo, un empresario italiano ha…",
-    "imagen": "https://i.blogs.es/e97ee7/calzada-extremadura-meloni/1024_2000.jpeg"
+    "fecha": "2026-12-29T12:00:49Z",
+    "resumen": "En Guémené-Penfao, un pueblo al sur de Bretaña, una vecina ha perdido mucho más que un coche . En la noche del 16 al 17 de diciembre le robaron el Citroën 2 CV a Brigitte. Desde entonces, no deja de pedir ayuda, sobre todo en las redes sociales, con la esperanza de volver a verlo . Para Brigitte, ese 2 CV era más que un coche o un medio de transporte, era un recuerdo familiar con un elevado valor…",
+    "imagen": "https://i.blogs.es/dfa5e9/citroen-2-cv/1024_2000.jpeg"
   },
   {
     "titulo": "El \"Berlingo\" estadounidense es, por apenas 22.000 €, una excelente opción turbo de gasolina con 125 CV y un gran maletero",
@@ -304,20 +328,20 @@
     "imagen": "https://www.diariomotor.com/imagenes/2024/02/tourneo_courier_desert_island_blue_012-low.jpg?class=OG"
   },
   {
+    "titulo": "Volkswagen Camiones y Santander se unen para dar financiación al sector",
+    "link": "https://eleconomista.com.ar/autos/volkswagen-camiones-santander-unen-dar-financiacion-sector-n100908",
+    "fuente": "El Economista",
+    "fecha": "2026-12-29T11:48:00Z",
+    "resumen": "Ambas compañías anunciaron una alianza estratégica que amplía las alternativas de financiación para el transporte en la Argentina. Se ofrecerán planes a tasa 0% para algunos modelos.",
+    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b339fad89d6c__950x512.webp"
+  },
+  {
     "titulo": "Más barato que Yaris y Polo: el hatchback que cuesta menos de 19.000 dólares y se destaca por su consumo",
     "link": "https://autotest.com.ar/noticias/mas-barato-que-yaris-y-polo-el-hatchback-que-cuesta-menos-de-19-000-dolares-y-se-destaca-por-su-consumo/",
     "fuente": "Autotest",
     "fecha": "2026-12-29T11:30:08Z",
     "resumen": "Suzuki presentó en Argentina el Swift Hybrid GL, una versión de entrada que mantiene el motor 1.2 Mild Hybrid y ofrece opciones de transmisión manual y automática.",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Hatchback-Suzuki-Swift-GL-teaser.jpg"
-  },
-  {
-    "titulo": "De vender autos a gestionar flotas: el giro de Car One",
-    "link": "https://eleconomista.com.ar/autos/de-vender-autos-gestionar-flotas-giro-car-one-n100921",
-    "fuente": "El Economista",
-    "fecha": "2026-12-29T14:29:00Z",
-    "resumen": "La compañía presenta su nueva unidad de negocios corporativa que apunta a la movilidad empresarial. Reúne 15 marcas, servicios especializados y cobertura nacional.",
-    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b33c50d6b75a__950x512.webp"
   },
   {
     "titulo": "No llega a 13000 dólares: el nuevo y más barato BYD con 320 km de autonomía",
@@ -328,28 +352,28 @@
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/BYD-Racco-nuevo.jpg"
   },
   {
-    "titulo": "Pau Cubarsí al volante de un Porsche 911 GT3 en Dubái: \"No quiero un coche con muchos caballos, no vendría a cuento\"",
-    "link": "https://www.motorpasion.com/superdeportivos/pau-cubarsi-al-volante-porsche-911-gt3-dubai-no-quiero-coche-muchos-caballos-no-vendria-a-cuento",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T10:22:00Z",
-    "resumen": "Pau Cubarsí acaba de llevarse el premio a \"Jugador Emergente\" en los Globe Soccer Awards , galardón celebrado ayer en Dubai. El jovencísimo central del FC Barcelona y de la Selección española, sigue atesorando títulos a sus 19 años: también se llevó el MVP joven del Mundial 2026. Cubarsí ha señalado en varias ocasiones que es muy joven para tener coches caros : \"A mis padres no les gusta que con…",
-    "imagen": "https://i.blogs.es/abd3c0/cubarsi-porsche-911-gt3-rs-dubai/1024_2000.jpeg"
-  },
-  {
-    "titulo": "Nissan exhibe en Cariló la nueva Frontier híbrida enchufable",
-    "link": "https://www.iprofesional.com/autos/473629-nissan-exhibe-en-carilo-la-nueva-frontier-hibrida-enchufable",
-    "fuente": "iProfesional",
-    "fecha": "2026-12-29T14:21:00Z",
-    "resumen": "Junto a grupo Simpa, representante de la marca, se desplegó un stand con todas las novedades para remarcar la continuidad en Argentina (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/615122.jpg"
-  },
-  {
     "titulo": "Así es el nuevo SUV con 979 CV, motor biturbo y pantalla de 17.3 pulgadas",
     "link": "https://autotest.com.ar/noticias/asi-es-el-nuevo-suv-con-979-cv-motor-biturbo-y-pantalla-de-17-3-pulgadas/",
     "fuente": "Autotest",
     "fecha": "2026-12-29T11:09:48Z",
     "resumen": "GWM presentó oficialmente el Tank 700 GF el 24 de diciembre y abrió los pedidos anticipados para una edición limitada de alcance global. El SUV inaugura la línea GF, sigla de Great Faith, y es el primer vehículo de producción de alto rendimiento dentro de esta nueva familia, con más de 900 CV y otras […]",
     "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/GMW-Tank-700-GF-SUV.jpg"
+  },
+  {
+    "titulo": "Rebajas en autos 0km hasta el 31 de diciembre en varias marcas y modelos, en pesos y dólares",
+    "link": "https://www.iprofesional.com/autos/473600-autos-con-descuentos-de-fin-de-ano-que-marcas-ofrecen-rebajas-hasta-el-31-de-diciembre",
+    "fuente": "iProfesional",
+    "fecha": "2026-12-29T11:01:00Z",
+    "resumen": "Las automotrices lanzaron una ofensiva comercial para cerrar el mes con bonificaciones, descuentos en dólares y créditos a tasa 0% (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2023/07/556812.jpg"
+  },
+  {
+    "titulo": "Tres pueblos de Badajoz pidieron a Italia que arreglara una carretera porque la hicieron los romanos. Un millonario les ha mandado 1.000 euros",
+    "link": "https://www.motorpasion.com/industria/tres-pueblos-badajoz-pidieron-a-meloni-que-arreglara-su-carretera-respuesta-ha-llegado-1-000-euros-italia",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-29T11:00:50Z",
+    "resumen": "Los habitantes de Valdelacalzada, Puebla de la Calzada y Torremayor querían que alguien escuchara sus quejas sobre una carretera plagada de socavones y peligrosa para quienes circulan por ella. Pidieron ayuda a las autoridades locales y autonómicas, sin éxito. Pidieron incluso ayuda a Italia . Y ha funcionado. La respuesta ha llegado desde el otro lado del Mediterráneo, un empresario italiano ha…",
+    "imagen": "https://i.blogs.es/e97ee7/calzada-extremadura-meloni/1024_2000.jpeg"
   },
   {
     "titulo": "Ya está aquí el Fiat “Koala” 2027, así será el hermano italiano del nuevo Citroën 2CV",
@@ -368,68 +392,12 @@
     "imagen": "https://transportemundial.com.ar/wp-content/uploads/2026/12/KV_VWCB_Santander.jpg"
   },
   {
-    "titulo": "VTV 2027: cuánto cuesta en CABA y Provincia y qué cambios hay en los requisitos",
-    "link": "https://www.iprofesional.com/autos/473511-vtv-2027-cuanto-cuesta-en-caba-y-gba-y-cuando-vence-segun-la-patente",
-    "fuente": "iProfesional",
-    "fecha": "2026-12-29T13:28:00Z",
-    "resumen": "En 2027, los conductores deberán tener en cuenta los precios, el calendario de vencimientos y los requisitos de la VTV, que varían entre CABA y PBA (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/03/613150.jpg"
-  },
-  {
-    "titulo": "Un estudiante pintó de rosa un tanque soviético en plena noche y acabó detenido. Quince diputados cogieron las brochas para repetirlo",
-    "link": "https://www.motorpasion.com/industria/estudiante-pinto-rosa-tanque-sovietico-plena-noche-acabo-detenido-quince-diputados-cogieron-brochas-para-repetirlo",
+    "titulo": "Pau Cubarsí al volante de un Porsche 911 GT3 en Dubái: \"No quiero un coche con muchos caballos, no vendría a cuento\"",
+    "link": "https://www.motorpasion.com/superdeportivos/pau-cubarsi-al-volante-porsche-911-gt3-dubai-no-quiero-coche-muchos-caballos-no-vendria-a-cuento",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T08:00:49Z",
-    "resumen": "Si hay un color que no pondrías en un carro de combate es el rosa. Pues el tanque más famoso de la República Checa es rosa chicle , y no por un error de la fábrica. En la madrugada del 28 de abril de 1991, un estudiante de arte de 23 años llamado David Černý se subió con unos amigos al Monumento a los Tanquistas Soviéticos de Praga. Llevaban pintura y muy poco respeto por el protocolo. Cuando la…",
-    "imagen": "https://i.blogs.es/2bf3f6/tanque-rosa-apertura-buena/1024_2000.jpeg"
-  },
-  {
-    "titulo": "25 años después de convertir un scooter para ir a trabajar en una deportiva, Yamaha despide la TMAX más interesante en 2026",
-    "link": "https://www.diariomotor.com/noticia/yamaha-despide-tmax-25-aniversario/",
-    "fuente": "Diariomotor (ES)",
-    "fecha": "2026-12-29T09:00:07Z",
-    "resumen": "¿Cuánto dinero estarías dispuesto a pagar por un scooter para ir a trabajar? ¿Y por una moto deportiva para salir de curvas el fin de semana? Hace ya 25 años que Yamaha decidió que el que necesitase el primero, y quisiese tener la segunda, podía resolver la papeleta con una sola moto en el garaje. Y cuando la Yamaha TMAX cumplió sus primeros 20 años de vida ya se habían vendido cerca de 300.000…",
-    "imagen": "https://www.diariomotor.com/imagenes/2025/11/yamaha-tmax-25-aniversario-2026-20-6916f326e1cfb.jpg?class=OG"
-  },
-  {
-    "titulo": "Precios de la gasolina hoy, 29 de diciembre",
-    "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-29-diciembre",
-    "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T07:52:39Z",
-    "resumen": "El precio de los combustibles se mantiene estable tras varias semanas de bajadas continuadas. Esta relativa estabilidad, se aprecia un ligero repunte, significa que las bajadas de los precios han tocado fondo y podría anunciar una subida de los precios. Bien es verdad que el repunte no es muy grande y que los precios siguen contenidos, por lo que repostar sigue siendo más asequible que hace unos…",
-    "imagen": "https://i.blogs.es/aa9884/surtidor-diesel/1024_2000.jpeg"
-  },
-  {
-    "titulo": "Volkswagen Camiones y Santander se unen para dar financiación al sector",
-    "link": "https://eleconomista.com.ar/autos/volkswagen-camiones-santander-unen-dar-financiacion-sector-n100908",
-    "fuente": "El Economista",
-    "fecha": "2026-12-29T11:48:00Z",
-    "resumen": "Ambas compañías anunciaron una alianza estratégica que amplía las alternativas de financiación para el transporte en la Argentina. Se ofrecerán planes a tasa 0% para algunos modelos.",
-    "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b339fad89d6c__950x512.webp"
-  },
-  {
-    "titulo": "Rebajas en autos 0km hasta el 31 de diciembre en varias marcas y modelos, en pesos y dólares",
-    "link": "https://www.iprofesional.com/autos/473600-autos-con-descuentos-de-fin-de-ano-que-marcas-ofrecen-rebajas-hasta-el-31-de-diciembre",
-    "fuente": "iProfesional",
-    "fecha": "2026-12-29T11:01:00Z",
-    "resumen": "Las automotrices lanzaron una ofensiva comercial para cerrar el mes con bonificaciones, descuentos en dólares y créditos a tasa 0% (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-    "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2023/07/556812.jpg"
-  },
-  {
-    "titulo": "Fabricado en España (esperemos), el MG2 llega en 2027 para ser el Renault 5 de MG, un urbano \"deportivo\" de diseño retro",
-    "link": "https://www.diariomotor.com/noticia/mg2-2027-renault-5-mg/",
-    "fuente": "Diariomotor (ES)",
-    "fecha": "2026-12-29T08:00:56Z",
-    "resumen": "Empezamos a tener más comprobado que en España, aunque el precio sigue siendo determinante a la hora de convencer a los compradores, si estamos ante un coche 100 % eléctrico, el modelo en sí ha de aportar algo más que prestaciones convincentes y un precio atractivo. La prueba está en el MG4 Urban, un coche que mejora lo que propone el Renault 5 , pero no consigue mejores registros de ventas, algo…",
-    "imagen": "https://www.diariomotor.com/imagenes/2026/11/MG-Go-es-MG2-3-6b06b7c8c84b4.jpg?class=OG"
-  },
-  {
-    "titulo": "Con solo 78kg y 40 céntimos cada 100km, tiene la filosofía de un Vespino y la estética de una Honda Super Cub, pero a mitad de precio",
-    "link": "https://www.diariomotor.com/noticia/motron-cubertino/",
-    "fuente": "Diariomotor (ES)",
-    "fecha": "2026-12-29T07:00:45Z",
-    "resumen": "Siempre me ha gustado la filosofía de aquellas «motillos» que tan populares se hicieron en nuestro país. Hablo de los Vespino, las Mobylette y compañía. Vehículos sencillos, económicos y con los que podías moverte por cuatro duros. Pues bien, alguien ha tenido la maravillosa idea de recuperar esa filosofía, darle la estética de una Honda Super Cub y ponerle un motor eléctrico. Se llama Motron…",
-    "imagen": "https://www.diariomotor.com/imagenes/2026/08/Motron-Cubertino_15-6a75c01f74d10.jpg?class=OG"
+    "fecha": "2026-12-29T10:22:00Z",
+    "resumen": "Pau Cubarsí acaba de llevarse el premio a \"Jugador Emergente\" en los Globe Soccer Awards , galardón celebrado ayer en Dubai. El jovencísimo central del FC Barcelona y de la Selección española, sigue atesorando títulos a sus 19 años: también se llevó el MVP joven del Mundial 2026. Cubarsí ha señalado en varias ocasiones que es muy joven para tener coches caros : \"A mis padres no les gusta que con…",
+    "imagen": "https://i.blogs.es/abd3c0/cubarsi-porsche-911-gt3-rs-dubai/1024_2000.jpeg"
   },
   {
     "titulo": "El Torino cumplió 60 años, con casi 100.000 unidades producidas y un legado imborrable",
@@ -440,12 +408,44 @@
     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633521.jpg"
   },
   {
-    "titulo": "En uno de cada tres accidentes mortales hay distracción. Con los conductores jóvenes la ciencia apunta a una ayuda inesperada: los padres",
-    "link": "https://www.motorpasion.com/futuro-movimiento/uno-cada-tres-accidentes-mortales-hay-distraccion-conductores-jovenes-ciencia-apunta-a-ayuda-inesperada-padres",
+    "titulo": "25 años después de convertir un scooter para ir a trabajar en una deportiva, Yamaha despide la TMAX más interesante en 2026",
+    "link": "https://www.diariomotor.com/noticia/yamaha-despide-tmax-25-aniversario/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-29T09:00:07Z",
+    "resumen": "¿Cuánto dinero estarías dispuesto a pagar por un scooter para ir a trabajar? ¿Y por una moto deportiva para salir de curvas el fin de semana? Hace ya 25 años que Yamaha decidió que el que necesitase el primero, y quisiese tener la segunda, podía resolver la papeleta con una sola moto en el garaje. Y cuando la Yamaha TMAX cumplió sus primeros 20 años de vida ya se habían vendido cerca de 300.000…",
+    "imagen": "https://www.diariomotor.com/imagenes/2025/11/yamaha-tmax-25-aniversario-2026-20-6916f326e1cfb.jpg?class=OG"
+  },
+  {
+    "titulo": "Fabricado en España (esperemos), el MG2 llega en 2027 para ser el Renault 5 de MG, un urbano \"deportivo\" de diseño retro",
+    "link": "https://www.diariomotor.com/noticia/mg2-2027-renault-5-mg/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-29T08:00:56Z",
+    "resumen": "Empezamos a tener más comprobado que en España, aunque el precio sigue siendo determinante a la hora de convencer a los compradores, si estamos ante un coche 100 % eléctrico, el modelo en sí ha de aportar algo más que prestaciones convincentes y un precio atractivo. La prueba está en el MG4 Urban, un coche que mejora lo que propone el Renault 5 , pero no consigue mejores registros de ventas, algo…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/11/MG-Go-es-MG2-3-6b06b7c8c84b4.jpg?class=OG"
+  },
+  {
+    "titulo": "Un estudiante pintó de rosa un tanque soviético en plena noche y acabó detenido. Quince diputados cogieron las brochas para repetirlo",
+    "link": "https://www.motorpasion.com/industria/estudiante-pinto-rosa-tanque-sovietico-plena-noche-acabo-detenido-quince-diputados-cogieron-brochas-para-repetirlo",
     "fuente": "Motorpasión (ES)",
-    "fecha": "2026-12-29T05:00:48Z",
-    "resumen": "Las distracciones al volante siguen siendo una de las principales causas de accidente, y no solo en España. Según la NHTSA , en EEUU 3.208 personas fallecieron en 2024 en accidentes con un conductor distraído, lo que supone aproximadamente una media de nueve personas al día. Además de fortalecer la normativa que disuada a los conductores, un estudio del organismo Insurance Institute for Highway…",
-    "imagen": "https://i.blogs.es/232a89/joven-conductor/1024_2000.jpeg"
+    "fecha": "2026-12-29T08:00:49Z",
+    "resumen": "Si hay un color que no pondrías en un carro de combate es el rosa. Pues el tanque más famoso de la República Checa es rosa chicle , y no por un error de la fábrica. En la madrugada del 28 de abril de 1991, un estudiante de arte de 23 años llamado David Černý se subió con unos amigos al Monumento a los Tanquistas Soviéticos de Praga. Llevaban pintura y muy poco respeto por el protocolo. Cuando la…",
+    "imagen": "https://i.blogs.es/2bf3f6/tanque-rosa-apertura-buena/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Precios de la gasolina hoy, 29 de diciembre",
+    "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-29-diciembre",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-29T07:52:39Z",
+    "resumen": "El precio de los combustibles se mantiene estable tras varias semanas de bajadas continuadas. Esta relativa estabilidad, se aprecia un ligero repunte, significa que las bajadas de los precios han tocado fondo y podría anunciar una subida de los precios. Bien es verdad que el repunte no es muy grande y que los precios siguen contenidos, por lo que repostar sigue siendo más asequible que hace unos…",
+    "imagen": "https://i.blogs.es/aa9884/surtidor-diesel/1024_2000.jpeg"
+  },
+  {
+    "titulo": "Con solo 78kg y 40 céntimos cada 100km, tiene la filosofía de un Vespino y la estética de una Honda Super Cub, pero a mitad de precio",
+    "link": "https://www.diariomotor.com/noticia/motron-cubertino/",
+    "fuente": "Diariomotor (ES)",
+    "fecha": "2026-12-29T07:00:45Z",
+    "resumen": "Siempre me ha gustado la filosofía de aquellas «motillos» que tan populares se hicieron en nuestro país. Hablo de los Vespino, las Mobylette y compañía. Vehículos sencillos, económicos y con los que podías moverte por cuatro duros. Pues bien, alguien ha tenido la maravillosa idea de recuperar esa filosofía, darle la estética de una Honda Super Cub y ponerle un motor eléctrico. Se llama Motron…",
+    "imagen": "https://www.diariomotor.com/imagenes/2026/08/Motron-Cubertino_15-6a75c01f74d10.jpg?class=OG"
   },
   {
     "titulo": "Con tracción a las seis ruedas, bloqueos y 100 CV, este todoterreno llega a lugares imposibles para los Suzuki Jimny y LR Defender",
@@ -462,6 +462,14 @@
     "fecha": "2026-12-29T05:00:49Z",
     "resumen": "En 2019, cuando se renovó este modelo, el que quisiera comprarse un Peugeot 208 podía escoger entre un diésel, un gasolina y hasta un eléctrico. Y salvo por algún que otro detalle, como el de la parrilla, había que fijarse muy bien para distinguir al eléctrico de sus hermanos de gama. En 2027 bastará con echar un vistazo al coche para saber si es de gasolina o eléctrico. Y es que, de cumplirse las…",
     "imagen": "https://www.diariomotor.com/imagenes/2026/10/peugeot-e-t16-concept-22-6acc8fadc6b59.jpg?class=OG"
+  },
+  {
+    "titulo": "En uno de cada tres accidentes mortales hay distracción. Con los conductores jóvenes la ciencia apunta a una ayuda inesperada: los padres",
+    "link": "https://www.motorpasion.com/futuro-movimiento/uno-cada-tres-accidentes-mortales-hay-distraccion-conductores-jovenes-ciencia-apunta-a-ayuda-inesperada-padres",
+    "fuente": "Motorpasión (ES)",
+    "fecha": "2026-12-29T05:00:48Z",
+    "resumen": "Las distracciones al volante siguen siendo una de las principales causas de accidente, y no solo en España. Según la NHTSA , en EEUU 3.208 personas fallecieron en 2024 en accidentes con un conductor distraído, lo que supone aproximadamente una media de nueve personas al día. Además de fortalecer la normativa que disuada a los conductores, un estudio del organismo Insurance Institute for Highway…",
+    "imagen": "https://i.blogs.es/232a89/joven-conductor/1024_2000.jpeg"
   },
   {
     "titulo": "Argentina y México extienden el arancel cero para autos importados: qué modelos incluye",

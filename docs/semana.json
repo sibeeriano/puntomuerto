@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T20:46:50Z",
+  "actualizado": "2026-12-29T22:15:53Z",
   "desde": "2026-12-22",
   "hasta": "2026-12-29",
   "destacadas": [
@@ -53,6 +53,18 @@
       "fuentes": [
         "Diariomotor (ES)",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "Plan Canje en China: pagarán hasta US$ 3.100 por pasar de un auto viejo a un eléctrico",
+      "link": "https://eleconomista.com.ar/autos/plan-canje-china-pagaran-us-3100-pasar-auto-viejo-electrico-n100948",
+      "fuente": "El Economista",
+      "fecha": "2026-12-29T21:50:00Z",
+      "resumen": "El Gobierno anunció este martes que destinará fondos de bonos soberanos a ultra largo plazo para sostener la demanda interna y acelerar el recambio hacia vehículos de nuevas energías. El impacto en los precios, el reciclaje de baterías y la presión exportadora que preocupa a las terminales occidentales.",
+      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b342b52a6a5f__950x512.webp",
+      "menciones": 1,
+      "fuentes": [
+        "El Economista"
       ]
     },
     {
@@ -281,18 +293,6 @@
       "menciones": 2,
       "fuentes": [
         "Autotest"
-      ]
-    },
-    {
-      "titulo": "Interceptado y multado con 4.000 euros un autobús pirata que transportaba ilegalmente 20 pasajeros de Almería a Málaga",
-      "link": "https://www.motorpasion.com/seguridad/policia-local-intercepta-aeropuerto-malaga-autobus-pirata-itv-que-transportaba-20-pasajeros-roquetas-mar",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-29T15:00:00Z",
-      "resumen": "Un autobús pirata, sin ITV y trasladando más de 20 pasajeros , ha sido interceptado en el aeropuerto de Málaga-Costa del Sol por agentes de la Policía Local. Es el último capítulo en una operación que lleva activa activa todo este año para combatir el intrusismo en el sector del taxi, VTC y del transporte público en general. No son los primeros denunciados por este motivo: en noviembre…",
-      "imagen": "https://i.blogs.es/e2b777/autobus-pirata-malaga-roquetas-mar/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
       ]
     }
   ]
