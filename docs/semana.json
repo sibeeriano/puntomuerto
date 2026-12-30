@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T20:14:08Z",
+  "actualizado": "2026-12-30T22:13:01Z",
   "desde": "2026-12-23",
   "hasta": "2026-12-30",
   "destacadas": [
@@ -14,6 +14,19 @@
       "fuentes": [
         "Autotest",
         "Megautos"
+      ]
+    },
+    {
+      "titulo": "Chevrolet desembarca en Cariló y anticipa dos SUV premium que llegarán en 2027",
+      "link": "https://www.iprofesional.com/autos/472921-chevrolet-desembarca-en-carilo-y-anticipa-dos-suv-premium-que-llegaran-en-2027",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-30T15:32:00Z",
+      "resumen": "La automotriz presentará en su stand de Cariló los modelos Traverse y Suburban. El espacio funcionará desde el 26 de diciembre hasta el 14 de febrero (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633663.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "iProfesional"
       ]
     },
     {
@@ -53,6 +66,18 @@
       "fuentes": [
         "Autotest",
         "El Economista"
+      ]
+    },
+    {
+      "titulo": "Jetour lleva su nuevo SUV a Pinamar y ofrecerá pruebas de manejo durante el verano",
+      "link": "https://www.iprofesional.com/autos/473811-jetour-lleva-su-nuevo-suv-a-pinamar-y-ofrecera-pruebas-de-manejo-durante-el-verano",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-30T20:30:00Z",
+      "resumen": "Abrió un espacio en Fábula Café, donde exhibe su gama, ofrece pruebas de manejo y organiza travesías 4x4. Además anticipa las novedades de producto (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/627100.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
       ]
     },
     {
@@ -140,18 +165,6 @@
       ]
     },
     {
-      "titulo": "Chevrolet desembarca en Cariló y anticipa dos SUV premium que llegarán en 2027",
-      "link": "https://www.iprofesional.com/autos/472921-chevrolet-desembarca-en-carilo-y-anticipa-dos-suv-premium-que-llegaran-en-2027",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-30T15:32:00Z",
-      "resumen": "La automotriz presentará en su stand de Cariló los modelos Traverse y Suburban. El espacio funcionará desde el 26 de diciembre hasta el 14 de febrero (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633663.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
-      ]
-    },
-    {
       "titulo": "La nueva Ford Territory con siete asientos y más de 300 CV que llegará en 2027",
       "link": "https://autotest.com.ar/noticias/la-nueva-ford-territory-con-siete-asientos-y-mas-de-300-cv-que-llegara-en-2027/",
       "fuente": "Autotest",
@@ -194,7 +207,7 @@
       "fecha": "2026-12-30T15:00:11Z",
       "resumen": "El Renault Kwid Evolution 2027 se ofrece en México con motor 1.0 de 66 HP, caja manual de cinco marchas y consumos declarados de hasta 27,6 km/l en ruta.",
       "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Renault-Kwid-2027-Evolution-teaser.jpg",
-      "menciones": 4,
+      "menciones": 3,
       "fuentes": [
         "Autotest"
       ]
@@ -281,18 +294,6 @@
       "menciones": 1,
       "fuentes": [
         "iProfesional"
-      ]
-    },
-    {
-      "titulo": "Así sería la futura Renault Kangoo (europea)",
-      "link": "https://www.megautos.com/nueva-renault-kangoo-europera-2027/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-30T14:17:35Z",
-      "resumen": "La tercera generación del utilitario recibirá un profundo rediseño frontal, mejoras tecnológicas y mecánicas electrificadas. Su debut oficial será en enero. La entrada Así sería la futura Renault Kangoo (europea) aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/renault-2026118528-1798448247_1.webp",
-      "menciones": 1,
-      "fuentes": [
-        "Megautos"
       ]
     }
   ]
