@@ -1,8 +1,34 @@
 {
-  "actualizado": "2026-12-30T00:58:10Z",
+  "actualizado": "2026-12-30T20:14:08Z",
   "desde": "2026-12-23",
   "hasta": "2026-12-30",
   "destacadas": [
+    {
+      "titulo": "Verano 2027: Nissan anticipa sus próximos lanzamientos en Argentina",
+      "link": "https://www.megautos.com/nissan-lanzamientos-2027-argentina/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-30T17:05:30Z",
+      "resumen": "La automotriz japonesa abrirá su tradicional espacio de verano del 1° de enero al 14 de febrero, donde exhibirá las renovaciones de Versa, Sentra y X-Trail e-Power, además de mostrar la Frontier Pro PHEV. La entrada Verano 2027: Nissan anticipa sus próximos lanzamientos en Argentina aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/Versa-y-Sentra.jpg",
+      "menciones": 3,
+      "fuentes": [
+        "Autotest",
+        "Megautos"
+      ]
+    },
+    {
+      "titulo": "BYD regala conducción urbana de por vida a 3 millones de autos y Tesla cobra 64.000 yuanes por el FSD",
+      "link": "https://autotest.com.ar/noticias/byd-regala-conduccion-urbana-de-por-vida-a-3-millones-de-autos-y-tesla-cobra-64-000-yuanes-por-el-fsd/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-30T11:36:52Z",
+      "resumen": "La primera fase está prevista para el 27 de diciembre de 2026 e incluye el Fang Cheng Bao Ti 7, el Han, el Song Pro, el Dolphin y el Sealion 06.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/byd-regala-conducci-n-urbana-de-por-vida-1200x740-1.jpg",
+      "menciones": 2,
+      "fuentes": [
+        "Autotest",
+        "Megautos"
+      ]
+    },
     {
       "titulo": "100 CV y seis ruedas: el ATV que deja cortos al Jimny y al Defender en barro y nieve",
       "link": "https://autotest.com.ar/offroad/100-cv-y-seis-ruedas-el-atv-que-deja-cortos-al-jimny-y-al-defender-en-barro-y-nieve/",
@@ -30,269 +56,243 @@
       ]
     },
     {
-      "titulo": "238 CV, 4×4 y más de 1.100 km sin repostar: el todoterreno con cara de Defender que tiene etiqueta ECO",
-      "link": "https://autotest.com.ar/noticias/238-cv-4x4-y-mas-de-1-100-km-sin-repostar-el-todoterreno-con-cara-de-defender-que-tiene-etiqueta-eco/",
+      "titulo": "El Gobierno distribuyó el cupo sin arancel y algunas marcas de autos podrán salvar el año",
+      "link": "https://www.iprofesional.com/autos/472736-por-que-asignacion-de-autos-para-2027-puede-salvar-el-ano-para-algunas-marcas",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-30T19:18:00Z",
+      "resumen": "La caída de ventas pegó de diferentes formas en fabricantes e importadores. El cupo sin arancel fue la clave entre resultado negativo o positivo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/617072.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Quiénes pueden usar y se benefician con el cupo para autos híbridos y eléctricos",
+      "link": "https://www.iprofesional.com/autos/472803-quienes-pueden-usar-y-se-benefician-con-cupo-para-autos-hibridos-y-electricos",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-30T19:17:00Z",
+      "resumen": "En los primeros dos años fue un aluvión de autos chinos. En 2027 llegará el cerrojo. Quedan dos años más, con una elección y vencimiento del Mercosur (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632900.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "Autos chinos, entre las batallas externas y la búsqueda de resultados",
+      "link": "https://www.iprofesional.com/autos/473692-autos-chinos-entre-batallas-externas-y-busqueda-de-resultados",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-30T19:13:00Z",
+      "resumen": "En dos años los 0km chinos se convirtieron en centro del mercado local. Llegaron con beneficio arancelario y ahora buscan sostenerse sin privilegios (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/07/599848.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "\"Soy tan anticuado como se puede ser\". La historia del chaval de 19 años que no tenía móvil, pero conducía a diario un coche de 1938",
+      "link": "https://www.motorpasion.com/clasicos/soy-anticuado-como-se-puede-ser-historia-chaval-19-anos-que-no-tenia-movil-conducia-a-diario-coche-1938",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-30T18:30:54Z",
+      "resumen": "Callum Grubb, un chaval escocés, tenía 19 años y parecía que viviera en la década de 1940 . Sin móvil, casi todo lo que posee es de esa época, incluyendo su ropa, su bicicleta Raleigh de 1952 o su primer coche: un clásico Austin Cambridge negro de 1938 , para el que llevaba ahorrando desde los 13 años. Lo que empezó como una simple curiosidad por todo lo clásico a una edad temprana gracias a los…",
+      "imagen": "https://i.blogs.es/a05a37/callum-grubb-3/1024_2000.jpeg",
+      "menciones": 1,
+      "fuentes": [
+        "Motorpasión (ES)"
+      ]
+    },
+    {
+      "titulo": "Menos de 28.000 dólares: el sedán de Nissan superior a Versa con 188 HP y tracción 4×4",
+      "link": "https://autotest.com.ar/noticias/menos-de-28-000-dolares-el-sedan-de-nissan-superior-a-versa-con-188-hp-y-traccion-4x4/",
       "fuente": "Autotest",
-      "fecha": "2026-12-28T14:49:18Z",
-      "resumen": "La jugada del ICH-X K3 es clara: tomar la silueta del Defender, sumar una etiqueta ECO sin electrificación plena y ofrecer autonomía para no visitar la estación de servicio seguido.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/238-cv-4x4-y-m-s-de-1-100-km-sin-reposta-1200x740-1.jpg",
-      "menciones": 2,
+      "fecha": "2026-12-30T17:30:30Z",
+      "resumen": "El Nissan Altima 2027 se presenta con una atractiva combinación de precio accesible, rendimiento eficiente y una variedad de versiones con tracción total disponible.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Nissan-Altima-2027-perfil.jpg",
+      "menciones": 1,
       "fuentes": [
-        "Autotest",
-        "Diariomotor (ES)"
+        "Autotest"
       ]
     },
     {
-      "titulo": "Los 10.000 autos de Estados Unidos sin arancel deberán esperar hasta 2027",
-      "link": "https://www.megautos.com/autos-estados-unidos-sin-arancel-2027/",
-      "fuente": "Megautos",
-      "fecha": "2026-12-28T14:37:49Z",
-      "resumen": "La falta de quórum en el Senado postergó el tratamiento del acuerdo comercial entre Argentina y Estados Unidos. Chevrolet y Ford están entre las marcas que preparan novedades provenientes de ese país. La entrada Los 10.000 autos de Estados Unidos sin arancel deberán esperar hasta 2027 aparece primero en Mega Autos .",
-      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/2027-traverse-gallery-exterior-04-v02-150x150.avif",
+      "titulo": "Robert, mecánico, compró la cabina de un camión y la camperizó sobre un remolque. Ahora vive en ella y sus “únicas facturas son el seguro y el móvil”",
+      "link": "https://www.motorpasion.com/furgonetas-y-caravanas/robert-mecanico-compro-cabina-camion-camperizo-remolque-ahora-vive-ella-sus-unicas-facturas-seguro-movil",
+      "fuente": "Motorpasión (ES)",
+      "fecha": "2026-12-30T17:02:46Z",
+      "resumen": "Los que andan metidos en el mundillo del camión americano, por poco que sea, saben que las cabinas dormitorio, los famosos sleepers, son casi pequeños apartamentos . Robert lo sabía de primera mano: durante bastante tiempo trabajó como mecánico de camiones desguazando vehículos viejos, y se había fijado en que en muchas de esas cabinas se podía estar de pie. Así que, cuando un amigo encontró una a…",
+      "imagen": "https://i.blogs.es/895fd1/portada-mop-1798631827431/1024_2000.jpeg",
       "menciones": 2,
       "fuentes": [
-        "Diariomotor (ES)",
-        "Megautos"
+        "Motorpasión (ES)"
       ]
     },
     {
-      "titulo": "Plan Canje en China: pagarán hasta US$ 3.100 por pasar de un auto viejo a un eléctrico",
-      "link": "https://eleconomista.com.ar/autos/plan-canje-china-pagaran-us-3100-pasar-auto-viejo-electrico-n100948",
+      "titulo": "Lo más destacado de la industria automotriz argentina en 2026",
+      "link": "https://eleconomista.com.ar/autos/lo-mas-destacado-industria-automotriz-argentina-2026-n100982",
       "fuente": "El Economista",
-      "fecha": "2026-12-29T21:50:00Z",
-      "resumen": "El Gobierno anunció este martes que destinará fondos de bonos soberanos a ultra largo plazo para sostener la demanda interna y acelerar el recambio hacia vehículos de nuevas energías. El impacto en los precios, el reciclaje de baterías y la presión exportadora que preocupa a las terminales occidentales.",
-      "imagen": "https://statics.eleconomista.com.ar/2026/12/crop/6b342b52a6a5f__950x512.webp",
+      "fecha": "2026-12-30T16:25:00Z",
+      "resumen": "Por cuarto año consecutivo seleccionamos lo más saliente de los últimos 12 meses. ¿Cuál fue el lanzamiento del año y la marca más destacada de un año con menos ventas de las pensadas y con más incertidumbres que certezas?",
+      "imagen": "https://statics.eleconomista.com.ar/2023/12/crop/6591b6c18d659__950x512.webp",
       "menciones": 1,
       "fuentes": [
         "El Economista"
       ]
     },
     {
-      "titulo": "Superior a Toyota Corolla: el sedán de Ford con hasta 284 CV y pantalla de 27 pulgadas",
-      "link": "https://autotest.com.ar/noticias/superior-a-toyota-corolla-el-sedan-de-ford-con-hasta-284-cv-y-pantalla-de-27-pulgadas/",
+      "titulo": "Chevrolet desembarca en Cariló y anticipa dos SUV premium que llegarán en 2027",
+      "link": "https://www.iprofesional.com/autos/472921-chevrolet-desembarca-en-carilo-y-anticipa-dos-suv-premium-que-llegaran-en-2027",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-30T15:32:00Z",
+      "resumen": "La automotriz presentará en su stand de Cariló los modelos Traverse y Suburban. El espacio funcionará desde el 26 de diciembre hasta el 14 de febrero (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633663.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "iProfesional"
+      ]
+    },
+    {
+      "titulo": "La nueva Ford Territory con siete asientos y más de 300 CV que llegará en 2027",
+      "link": "https://autotest.com.ar/noticias/la-nueva-ford-territory-con-siete-asientos-y-mas-de-300-cv-que-llegara-en-2027/",
       "fuente": "Autotest",
-      "fecha": "2026-12-29T19:30:00Z",
-      "resumen": "Ford mantiene vivo al Mondeo/Taurus en China y Medio Oriente con carrocería sedán, casi cinco metros de largo, hasta 284 CV y una pantalla central de 27 pulgadas.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Sedan-Ford-Taurus-perfil.jpg",
-      "menciones": 13,
+      "fecha": "2026-12-30T15:30:43Z",
+      "resumen": "Ford ampliará la familia Territory con una versión más grande, híbrida enchufable y preparada para siete ocupantes.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Territory-Max-PHEV-teaser.jpg",
+      "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "El Renault 5 de Volkswagen ya está aquí, el nuevo Up de 2027 parecerá un Golf Mk1, pero es el coche barato y alemán que Europa necesita",
-      "link": "https://www.diariomotor.com/noticia/volkswagen-id-up-adelanto-2027/",
+      "titulo": "5.000 dólares más barata que Toyota Hilux: la pick up con motor turbodiésel, 161 CV y más de una tonelada de carga",
+      "link": "https://autotest.com.ar/noticias/5-000-dolares-mas-barata-que-toyota-hilux-la-pick-up-con-motor-turbodiesel-161-cv-y-mas-de-una-tonelada-de-carga/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-30T15:05:32Z",
+      "resumen": "La GWM Poer Elite 4x2 ofrece un motor turbodiésel de 161 HP, capacidad de carga superior a una tonelada y un precio competitivo en el mercado de pick ups.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/GWM-Poer-Elite-pick-up-1.jpg",
+      "menciones": 16,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Kia responde al Dacia Bigster con un SUV híbrido Tri-Fuel de 152 CV que puede recorrer más de 1.400 km sin repostar",
+      "link": "https://www.diariomotor.com/noticia/kia-seltos-trifuel/",
       "fuente": "Diariomotor (ES)",
-      "fecha": "2026-12-29T19:03:55Z",
-      "resumen": "¿Qué hubiera sucedido si Volkswagen, siguiendo los pasos de Renault con el Renault 5, hubiera recuperado la estética del primer Golf para lanzar su coche eléctrico más pequeño y barato? Puede que el resultado no hubiera sido muy diferente del coche que ilustra estas líneas. Y puede que lo más sorprendente sea que, puestos a recuperar el nombre de un coche que ya no se vende, Volkswagen ha decidido…",
-      "imagen": "https://www.diariomotor.com/imagenes/2025/03/volkswagen-id-every1-16-67c85ef0cd718.jpg?class=OG",
-      "menciones": 3,
+      "fecha": "2026-12-30T15:00:34Z",
+      "resumen": "A Dacia le ha salido un rival que puede hacerle bastante daño en un terreno en el que hasta ahora campaba casi a sus anchas. Kia ha decidido plantar cara a la firma rumana utilizando sus mismas armas, pero añadiendo un ingrediente que puede marcar la diferencia . El resultado es un SUV híbrido de verdad , capaz de funcionar con gas y recorrer más de 1.400 km sin pisar una gasolinera. ¿Quién dijo…",
+      "imagen": "https://www.diariomotor.com/imagenes/2026/12/Kia-Seltos53-6b34f2e3a10c7.jpg?class=OG",
+      "menciones": 2,
       "fuentes": [
         "Diariomotor (ES)"
       ]
     },
     {
-      "titulo": "Kike Ferrer, mecánico: \"Dentro de 20 años el taller será como ir a una tienda de Apple\"",
-      "link": "https://www.motorpasion.com/revision/kike-ferrer-mecanico-dentro-20-anos-taller-sera-como-ir-a-tienda-apple",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-29T19:00:51Z",
-      "resumen": "El coche eléctrico va ganando terreno , aunque no al mismo ritmo en todas partes. Mientras España avanza con más calma, Noruega juega ya en otra liga de media. Allí, el 97,6% de los turismos nuevos matriculados allí son eléctricos, y los modelos de combustión son casi una rareza en los concesionarios. Con ese panorama, cabe preguntarse cuánto le queda a la clásica imagen del mecánico con las manos…",
-      "imagen": "https://i.blogs.es/b90fc0/kike-taller-bmw/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "No tenía enchufe en casa y siembre hizo cargas rápidas. Con 320.000 km la batería sólo se degradó un 12%",
-      "link": "https://www.motorpasion.com/tesla/no-tenia-enchufe-casa-siembre-hizo-cargas-rapidas-320-000-km-bateria-solo-se-degrado-12",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-29T18:30:52Z",
-      "resumen": "No hay nada que hacer. Se pueden cuidar todo lo que uno quiera, pero al final las baterías se acaban degradando. Con las sucesivas cargas y descargas van perdiendo capacidad de almacenar energía. Ya sea en un smartphone o en el coche eléctrico , ocurrirá de todos modos. Se dice que para preservar la batería de un coche eléctrico hay que evitar las recargas rápidas en corriente continua CC (o DC,…",
-      "imagen": "https://i.blogs.es/d6a3f6/tesla-model-3-performance-2022/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "La versión más barata del SUV de Renault: diseño coupé, motor turbo de 140 CV y seis airbags",
-      "link": "https://autotest.com.ar/noticias/la-version-mas-barata-del-suv-de-renault-diseno-coupe-motor-turbo-de-140-cv-y-seis-airbags/",
+      "titulo": "Así es la versión más barata del nuevo Renault Kwid: motor 1.0 y caja manual",
+      "link": "https://autotest.com.ar/noticias/asi-es-la-version-mas-barata-del-nuevo-renault-kwid-motor-1-0-y-caja-manual/",
       "fuente": "Autotest",
-      "fecha": "2026-12-29T18:30:41Z",
-      "resumen": "Renault lanzó el Arkana Evolution en Colombia, combinado un motor híbrido 1.3 turbo de 140 CV con tecnología avanzada a un precio accesible.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Renault-Arkana-Evolution-teaser.jpg",
+      "fecha": "2026-12-30T15:00:11Z",
+      "resumen": "El Renault Kwid Evolution 2027 se ofrece en México con motor 1.0 de 66 HP, caja manual de cinco marchas y consumos declarados de hasta 27,6 km/l en ruta.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Renault-Kwid-2027-Evolution-teaser.jpg",
       "menciones": 4,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "El Diablo GT más extremo: 575 CV de V12 aspirado y 20 años juntando polvo en un garaje",
-      "link": "https://autotest.com.ar/noticias/el-diablo-gt-mas-extremo-575-cv-de-v12-aspirado-y-20-anos-juntando-polvo-en-un-garaje/",
+      "titulo": "Ben Sulayem amenazó con sacarle la superlicencia a los pilotos de F1 si no corrían en Qatar",
+      "link": "https://autotest.com.ar/carreras/ben-sulayem-amenazo-con-sacarle-la-superlicencia-a-los-pilotos-de-f1-si-no-corrian-en-qatar/",
       "fuente": "Autotest",
-      "fecha": "2026-12-29T18:19:22Z",
-      "resumen": "Tocar mal un hallazgo así puede arruinarlo: cada decisión mecánica, desde una limpieza agresiva hasta una puesta en marcha sin controlar el circuito de combustible, puede restar miles de dólares.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-diablo-gt-m-s-extremo-575-cv-de-v12-a-1200x740-1.jpg",
+      "fecha": "2026-12-30T14:49:26Z",
+      "resumen": "El fin de semana del 6 al 8 de octubre de 2023 en Losail combinó dos factores que transformaron el cockpit en un horno: temperatura ambiente elevada y una humedad extrema.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ben-sulayem-amenaz-con-sacarle-la-superl-1200x740-1.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Volkswagen Bora: el sedán que sigue vivo, creció al tamaño de un Passat y ahora tiene 160 CV",
-      "link": "https://autotest.com.ar/noticias/volkswagen-bora-el-sedan-que-sigue-vivo-crecio-al-tamano-de-un-passat-y-ahora-tiene-160-cv/",
+      "titulo": "La Renault Duster que muchos esperaban: híbrida, automática y con tracción 4×4",
+      "link": "https://autotest.com.ar/noticias/la-renault-duster-que-muchos-esperaban-hibrida-automatica-y-con-traccion-4x4/",
       "fuente": "Autotest",
-      "fecha": "2026-12-29T17:57:33Z",
-      "resumen": "El nombre Bora sigue vigente en Kazajistán con base china, motor 1.5 TSI, caja DSG y un equipamiento muy distinto al que conocimos.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/volkswagen-bora-nuevo3.jpg",
+      "fecha": "2026-12-30T14:39:44Z",
+      "resumen": "Renault lanzó en Colombia la Duster Hybrid E-Tech 4x4: tiene 152 CV, caja EDC, motor eléctrico trasero y cuesta 124.990.900 pesos.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/renault-duster-4x43-1.jpg",
       "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Volkswagen renovó su SUV más accesible: motor turbo y caja automática de 8 marchas",
-      "link": "https://autotest.com.ar/noticias/volkswagen-renovo-su-suv-mas-accesible-motor-turbo-y-caja-automatica-de-8-marchas/",
+      "titulo": "Nissan y Honda vuelven a negociar tras el portazo de 2025: 7 millones de autos al año y el fantasma de los 9.000 despidos",
+      "link": "https://autotest.com.ar/noticias/nissan-y-honda-vuelven-a-negociar-tras-el-portazo-de-2025-7-millones-de-autos-al-ano-y-el-fantasma-de-los-9-000-despidos/",
       "fuente": "Autotest",
-      "fecha": "2026-12-29T17:30:10Z",
-      "resumen": "Volkswagen actualizó el Taigun 2027 con motor 1.0 TSI de 114 HP, pantalla de 10 pulgadas, seis airbags y una nueva caja automática Tiptronic de ocho velocidades.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/08/Volkswagen-Taigun-2027-teaser.jpg",
-      "menciones": 2,
+      "fecha": "2026-12-30T14:39:26Z",
+      "resumen": "La escala importa para comprar insumos y producir en mayor volumen, pero también para amortizar el costo de las plataformas de vehículos definidos por software.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-y-honda-vuelven-a-negociar-tras-e-1200x740-1.jpg",
+      "menciones": 1,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Toyota Corolla Cross, Volkswagen Taos y Ford Territory: cuál SUV gasta menos en ruta y ciudad",
-      "link": "https://autotest.com.ar/comparativos/toyota-corolla-cross-volkswagen-taos-y-ford-territory-cual-suv-gasta-menos-en-ruta-y-ciudad/",
+      "titulo": "Denza Z: 952 CV, tres motores y 600 km de autonomía por menos que un Porsche Taycan",
+      "link": "https://autotest.com.ar/noticias/denza-z-952-cv-tres-motores-y-600-km-de-autonomia-por-menos-que-un-porsche-taycan/",
       "fuente": "Autotest",
-      "fecha": "2026-12-29T17:23:31Z",
-      "resumen": "Medimos los consumos de los tres SUV medianos más vendidos. Corolla Cross rinde mejor a 100 km/h y Taos se impone a 130 km/h.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Toyota-Corolla-Cross-vs-Ford-Territory-vs-Volkswagen-Taos.jpg",
+      "fecha": "2026-12-30T14:37:26Z",
+      "resumen": "Ese registro cambia la conversación: ya no hablamos de un eléctrico chino más, sino de un contendiente que fue a desafiar a los alemanes a su propia casa.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/denza-z-952-cv-tres-motores-y-600-km-de-1200x740-1.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "Los 10 autos con las plataformas más antiguas que todavía se venden en el mundo",
+      "link": "https://autotest.com.ar/noticias/los-10-autos-con-las-plataformas-mas-antiguas-que-todavia-se-venden-en-el-mundo/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-30T14:32:30Z",
+      "resumen": "Mientras la industria automotriz avanza hacia la electrificación y el desarrollo de nuevas plataformas, existen vehículos que desafiaron el paso del tiempo y continúan en producción con estructuras concebidas hace varias décadas. Algunos incorporaron nuevos motores, cambios estéticos y mejoras en materia de seguridad y confort, pero conservaron buena parte de su arquitectura original. A […]",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Foto-10.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Autotest"
+      ]
+    },
+    {
+      "titulo": "El sedán de Volkswagen con precio accesible, motor turbo de 150 HP y caja automática de ocho marchas",
+      "link": "https://autotest.com.ar/noticias/el-sedan-de-volkswagen-con-precio-accesible-motor-turbo-de-150-hp-y-caja-automatica-de-ocho-marchas/",
+      "fuente": "Autotest",
+      "fecha": "2026-12-30T14:30:31Z",
+      "resumen": "El Volkswagen Jetta Trendline 2027 tiene una promoción especial con financiación de Volkswagen Leasing, ofreciendo un motor 1.4 TSI de 150 HP.",
+      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/11/Volkswagen-Jetta-Trendline-perfil.jpg",
       "menciones": 3,
       "fuentes": [
         "Autotest"
       ]
     },
     {
-      "titulo": "Alpina B6 3.5: el E30 de 254 CV y seis cilindros que hoy vale más de 200.000 euros",
-      "link": "https://autotest.com.ar/noticias/alpina-b6-3-5-el-e30-de-254-cv-y-seis-cilindros-que-hoy-vale-mas-de-200-000-euros/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T17:19:18Z",
-      "resumen": "Ese valor depende de tres factores: autenticidad, estado y documentación.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/alpina-b6-3-5-el-e30-de-254-cv-y-seis-ci-1200x740-1.jpg",
+      "titulo": "Uno por uno, los nuevos modelos de autos que se lanzarán en Argentina en 2027",
+      "link": "https://www.iprofesional.com/autos/473740-autos-2027-marcas-preparan-ola-de-lanzamientos-con-mas-hibridos-electricos-y-pickups",
+      "fuente": "iProfesional",
+      "fecha": "2026-12-30T14:30:00Z",
+      "resumen": "Desde las marcas generalistas hasta las premium y las chinas tienen una agenda amplia de novedades. Arrancan en la Costa con las acciones de verano (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
+      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633657.jpg",
       "menciones": 1,
       "fuentes": [
-        "Autotest"
+        "iProfesional"
       ]
     },
     {
-      "titulo": "Nissan evalúa un Fairlady Z retro con 400 hp, V6 biturbo y caja manual de 6 marchas",
-      "link": "https://autotest.com.ar/noticias/nissan-evalua-un-fairlady-z-retro-con-400-hp-v6-biturbo-y-caja-manual-de-6-marchas/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:22:29Z",
-      "resumen": "En el mercado japonés, el Z se posiciona como una alternativa a deportivos europeos de mayor precio, con una potencia similar y una puesta a punto más elástica para el uso diario.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/nissan-eval-a-un-fairlady-z-retro-con-40-1200x740-1.jpg",
+      "titulo": "Así sería la futura Renault Kangoo (europea)",
+      "link": "https://www.megautos.com/nueva-renault-kangoo-europera-2027/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-30T14:17:35Z",
+      "resumen": "La tercera generación del utilitario recibirá un profundo rediseño frontal, mejoras tecnológicas y mecánicas electrificadas. Su debut oficial será en enero. La entrada Así sería la futura Renault Kangoo (europea) aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/renault-2026118528-1798448247_1.webp",
       "menciones": 1,
       "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Hasta 55 millones: cuáles son las pick ups medianas doble cabina más baratas",
-      "link": "https://autotest.com.ar/noticias/hasta-55-millones-cuales-son-las-pick-ups-medianas-doble-cabina-mas-baratas/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:22:05Z",
-      "resumen": "El segmento de las pick ups medianas atraviesa una etapa de cambios en el mercado argentino. A las tradicionales Toyota Hilux, Ford Ranger y Volkswagen Amarok se sumaron diferentes alternativas de origen chino que buscan ganar terreno mediante una estrategia de precios competitivos. En este relevamiento seleccionamos la versión doble cabina más económica de cada […]",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Pick-Ups-Mas-Baratas.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Fiat Koala 2027: 113 CV, 320 km y el eléctrico barato que comparte plataforma con la ë-C3",
-      "link": "https://autotest.com.ar/noticias/fiat-koala-2027-113-cv-320-km-y-el-electrico-barato-que-comparte-plataforma-con-la-e-c3/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:19:29Z",
-      "resumen": "Como referencia, la ë-C3 y la Grande Panda hoy se venden en varios mercados europeos con precios de arranque entre 23.000 y 25.000 euros.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/fiat-koala-2027-113-cv-320-km-y-el-el-ct-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "El 911 «hacedor de viudas» vuelve con 580 CV: Porsche evalúa un 930 tributo sobre base 992",
-      "link": "https://autotest.com.ar/noticias/el-911-hacedor-de-viudas-vuelve-con-580-cv-porsche-evalua-un-930-tributo-sobre-base-992/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:19:06Z",
-      "resumen": "La producción se extendió por 14 años con decenas de miles de unidades, e incluyó variantes como el Turbo SE y el Slantnose de morro inclinado.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/el-911-hacedor-de-viudas-vuelve-con-580-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Ford F-Series: 34 millones de unidades y 50 años seguidos como la pickup más vendida",
-      "link": "https://autotest.com.ar/noticias/ford-f-series-34-millones-de-unidades-y-50-anos-seguidos-como-la-pickup-mas-vendida/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:17:29Z",
-      "resumen": "Los motores originales eran nafteros de válvulas laterales, conocidos como flathead: seis cilindros en línea y V8, con potencias de 95 a 155 caballos y torques de 145 a 284 lb-ft, equivalentes a 197 y 385 Nm.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ford-f-series-34-millones-de-unidades-y-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Ferrari patenta su hypercar más radical: el sucesor del LaFerrari de 963 CV que viene a pelearle el trono al AMG One",
-      "link": "https://autotest.com.ar/noticias/ferrari-patenta-su-hypercar-mas-radical-el-sucesor-del-laferrari-de-963-cv-que-viene-a-pelearle-el-trono-al-amg-one/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:14:29Z",
-      "resumen": "En este caso, la documentación fue presentada ante organismos europeos, el camino habitual para Ferrari con sus esquemas aerodinámicos, monocascos y componentes de carrocería.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/ferrari-patenta-su-hypercar-m-s-radical-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Chevrolet mata al Blazer EV: el Equinox EV lo superó por solo 478 unidades",
-      "link": "https://autotest.com.ar/noticias/chevrolet-mata-al-blazer-ev-el-equinox-ev-lo-supero-por-solo-478-unidades/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:11:29Z",
-      "resumen": "La plataforma Ultium sigue viva en otros modelos: el Honda Prologue y el Acura ZDX, que comparten la base técnica y lograron buena tracción comercial en Estados Unidos.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/chevrolet-mata-al-blazer-ev-el-equinox-e-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Mercedes quiere un solo cliente en F1: McLaren, Williams y Alpine pelean por los motores alemanes",
-      "link": "https://autotest.com.ar/carreras/mercedes-quiere-un-solo-cliente-en-f1-mclaren-williams-y-alpine-pelean-por-los-motores-alemanes/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:09:29Z",
-      "resumen": "Todo eso obliga a los fabricantes a rediseñar la unidad de potencia completa: motor, turbo, MGU-K, batería y electrónica.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/mercedes-quiere-un-solo-cliente-en-f1-mc-1200x740-1.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "Autotest"
-      ]
-    },
-    {
-      "titulo": "Ford ya exhibe su nueva pick up en Cariló: diseño off-road, motor turbo con más de 270 CV y tracción 4×4",
-      "link": "https://autotest.com.ar/noticias/ford-ya-exhibe-su-nueva-pick-up-en-carilo-diseno-off-road-motor-turbo-con-mas-de-270-cv-y-traccion-4x4/",
-      "fuente": "Autotest",
-      "fecha": "2026-12-29T15:00:04Z",
-      "resumen": "La nueva Ford Ranger Tremor llegará a Brasil desde General Pacheco a comienzos de 2027, con motor 2.3 turbo EcoBoost flex, caja automática de diez marchas, tracción 4x4 y una configuración pensada para uso off-road.",
-      "imagen": "https://autotest.com.ar/wp-content/uploads/2026/12/Ford-Ranger-Tremor-trompa.jpg",
-      "menciones": 2,
-      "fuentes": [
-        "Autotest"
+        "Megautos"
       ]
     }
   ]
