@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-31T21:55:51Z",
-  "desde": "2026-12-24",
-  "hasta": "2026-12-31",
+  "actualizado": "2027-01-01T00:56:19Z",
+  "desde": "2026-12-25",
+  "hasta": "2027-01-01",
   "destacadas": [
     {
       "titulo": "Trump firmó la ley que prohíbe los autos chinos en Estados Unidos por al menos 15 años",
@@ -80,6 +80,30 @@
       "fuentes": [
         "Autotest",
         "El Economista"
+      ]
+    },
+    {
+      "titulo": "2026 fue año récord para la venta de motos en Argentina",
+      "link": "https://eleconomista.com.ar/autos/2026-fue-ano-record-venta-motos-argentina-n101002",
+      "fuente": "El Economista",
+      "fecha": "2026-12-31T22:14:00Z",
+      "resumen": "Con las 70.611 unidades patentadas en diciembre, el año finalizó con el mayor registro de motovehículos de la historia. Números finales y marcas y modelos más elegidas.",
+      "imagen": "https://statics.eleconomista.com.ar/2026/07/crop/6a4e3d4964228__950x512.webp",
+      "menciones": 1,
+      "fuentes": [
+        "El Economista"
+      ]
+    },
+    {
+      "titulo": "Volkswagen T-Roc: nuevas fotos anticipan el SUV híbrido regional",
+      "link": "https://www.megautos.com/volkswagen-t-roc-nuevas-fotos/",
+      "fuente": "Megautos",
+      "fecha": "2026-12-31T22:07:36Z",
+      "resumen": "Visto en pruebas en Brasil, el futuro modelo de la marca alemana estrenará mecánicas electrificadas y un diseño específico. Lanzamiento en el segundo semestre de 2027. La entrada Volkswagen T-Roc: nuevas fotos anticipan el SUV híbrido regional aparece primero en Mega Autos .",
+      "imagen": "https://www.megautos.com/wp-content/uploads/2026/12/nuevo-volkswagen-t-roc-brasil-fotos-espia.jpg",
+      "menciones": 1,
+      "fuentes": [
+        "Megautos"
       ]
     },
     {
@@ -272,30 +296,6 @@
       "menciones": 1,
       "fuentes": [
         "Autotest"
-      ]
-    },
-    {
-      "titulo": "El mayor fabricante de coches del mundo va a cerrar una de sus fábricas históricas durante casi cinco años",
-      "link": "https://www.motorpasion.com/toyota/mayor-fabricante-coches-mundo-va-a-cerrar-sus-fabricas-historicas-durante-casi-cinco-anos",
-      "fuente": "Motorpasión (ES)",
-      "fecha": "2026-12-31T12:00:00Z",
-      "resumen": "Cuando una marca anuncia el cierre de una fábrica nunca es una buena noticia . Primero para los trabajadores y luego para la salud del fabricante. Y la noticia pesa todavía más cuando se trata del primer fabricante mundial de automóviles. Así, el número uno mundial del sector, Toyota, se dispone a cerrar una factoría, pero por razones bien distintas a los recortes económicos. Acaba de anunciar que…",
-      "imagen": "https://i.blogs.es/e718ac/gr-yaris-motomachi/1024_2000.jpeg",
-      "menciones": 1,
-      "fuentes": [
-        "Motorpasión (ES)"
-      ]
-    },
-    {
-      "titulo": "Autos eléctricos crecieron más de 500% en 2026 y BYD concentró el 70% del mercado",
-      "link": "https://www.iprofesional.com/autos/473863-autos-electricos-crecieron-mas-de-500-en-2026-y-una-marca-concentro-el-70-del-mercado",
-      "fuente": "iProfesional",
-      "fecha": "2026-12-31T11:45:00Z",
-      "resumen": "Mientras el mercado automotor general retrocedió 10,2%, los vehículos 100% eléctricos crecieron. Además, en diciembre, una marca nueva fue la sorpresa (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)…",
-      "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/617445.jpg",
-      "menciones": 1,
-      "fuentes": [
-        "iProfesional"
       ]
     }
   ]
